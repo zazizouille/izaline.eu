@@ -126,6 +126,9 @@
       var asin = link.getAttribute('data-amazon-asin') || DEFAULT_ASIN;
       link.href = 'https://www.' + market.domain + '/dp/' + asin;
       link.title = 'Opens on ' + market.label + ' (' + market.domain + ')';
+      link.setAttribute('data-umami-event', 'amazon-click');
+      link.setAttribute('data-umami-event-store', market.domain);
+      link.setAttribute('data-umami-event-page', window.location.pathname || '/');
     }
   }
 

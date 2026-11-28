@@ -36,6 +36,7 @@
     body { font-family: 'Inter', sans-serif; }
     h1, h2, h3, .font-cinzel { font-family: 'Cinzel', serif; }
   </style>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="88ba941c-6caf-44af-8091-10afe6b6e64d"></script>
 </head>
 <body class="bg-nordic-950 text-slate-100 antialiased min-h-screen pb-32">
 
@@ -229,6 +230,12 @@
       playlistContainer.appendChild(item);
     });
 
+    function trackAudioPlay(trackLabel) {
+      if (window.umami && typeof window.umami.track === 'function') {
+        window.umami.track('audio-play', { track: trackLabel });
+      }
+    }
+
     function playSpecial(mode) {
       document.querySelectorAll('.track-card').forEach(el => el.classList.remove('border-amber-500/50', 'bg-nordic-800'));
       if (mode === 'story') {
@@ -241,6 +248,7 @@
         audio.src = "vagn_op_complete_edition.mp3";
       }
       audio.playbackRate = speeds[speedIdx];
+      trackAudioPlay(mode);
       audio.play().then(() => updatePlayState(true)).catch(err => {
         console.log("Audio play err:", err);
         updatePlayState(true);
@@ -262,6 +270,7 @@
       // Point to local audio file
       audio.src = `chapter_${String(chapterNum).padStart(2, '0')}.mp3`;
       audio.playbackRate = speeds[speedIdx];
+      trackAudioPlay(`chapter-${chapterNum}`);
       audio.play().then(() => updatePlayState(true)).catch(err => {
         console.log("Audio play started:", err);
         updatePlayState(true);
