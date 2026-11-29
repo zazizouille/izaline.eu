@@ -8164,11 +8164,19 @@
       try { localStorage.setItem(HIGHSCORE_KEY, JSON.stringify(highScores)); } catch (_) {}
     }
 
-    function playWordAudio(wordId) {
+    function playWordAudio(wordId, btnEl) {
       const w = wordById.get(wordId);
       if (!w) return;
-      audioPlayer.src = w.audio;
+      document.querySelectorAll('.play-word-btn.ring-2').forEach(b => b.classList.remove('ring-2', 'ring-amber-400', 'scale-105'));
+      if (btnEl) btnEl.classList.add('ring-2', 'ring-amber-400', 'scale-105');
+      audioPlayer.pause();
+      audioPlayer.currentTime = 0;
+      audioPlayer.src = '/words/' + w.audio;
+      audioPlayer.onended = () => {
+        if (btnEl) btnEl.classList.remove('ring-2', 'ring-amber-400', 'scale-105');
+      };
       audioPlayer.play().catch(() => {
+        if (btnEl) btnEl.classList.remove('ring-2', 'ring-amber-400', 'scale-105');
         if ('speechSynthesis' in window) {
           const u = new SpeechSynthesisUtterance(w.lemma);
           u.lang = 'da-DK';
@@ -8303,7 +8311,7 @@
     document.getElementById('words-grid').addEventListener('click', e => {
       const playBtn = e.target.closest('.play-word-btn');
       if (playBtn) {
-        playWordAudio(playBtn.dataset.audioId);
+        playWordAudio(playBtn.dataset.audioId, playBtn);
         return;
       }
       const knowBtn = e.target.closest('.know-btn');
