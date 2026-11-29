@@ -129,6 +129,9 @@
       link.setAttribute('data-umami-event', 'amazon-click');
       link.setAttribute('data-umami-event-store', market.domain);
       link.setAttribute('data-umami-event-page', window.location.pathname || '/');
+      if (market.domain === 'amazon.com' && link.innerHTML.indexOf('€2.99') !== -1) {
+        link.innerHTML = link.innerHTML.replace('€2.99', '$2.99');
+      }
     }
   }
 

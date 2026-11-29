@@ -154,6 +154,27 @@
         <div class="w-full h-2.5 rounded-full bg-slate-900 overflow-hidden">
           <div id="progress-bar" class="h-full bg-gradient-to-r from-amber-500 to-emerald-400 transition-all duration-300" style="width: 0%"></div>
         </div>
+        <!-- 100% Milestone Celebration Card -->
+        <div id="milestone-card" class="hidden mt-3 p-4 rounded-xl bg-gradient-to-r from-emerald-950/70 to-nordic-900 border border-emerald-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <div id="milestone-card-title" class="text-sm font-bold text-emerald-300">🏆 Top 100 Core Danish Words Mastered!</div>
+            <p id="milestone-card-desc" class="text-xs text-slate-300">You know all 100 survival Danish words. Ready to level up to the full 300-word vocabulary of Vågn op?</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 flex-shrink-0">
+            <button type="button" id="milestone-primary-btn" class="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition-all">
+              Unlock Top 300 →
+            </button>
+            <a id="milestone-book-link" href="https://www.amazon.com/dp/B0HRJF6DF4" data-amazon-asin="B0HRJF6DF4" target="_blank" rel="noopener noreferrer" class="hidden px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition-all">
+              Read Vågn op (€2.99)
+            </a>
+            <button type="button" id="milestone-share-btn" class="px-3 py-2 rounded-lg bg-nordic-950 hover:bg-nordic-800 border border-slate-700 text-slate-200 font-semibold text-xs transition-all">
+              Share Result
+            </button>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fizaline.eu%2Fwords%2F" target="_blank" rel="noopener noreferrer" data-umami-event="words-share-facebook" class="px-3 py-2 rounded-lg bg-nordic-950 hover:bg-nordic-800 border border-slate-700 text-slate-200 font-semibold text-xs transition-all">
+              Facebook
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -8098,7 +8119,7 @@
       </div>
       <div class="flex flex-wrap gap-3 flex-shrink-0">
         <a href="https://www.amazon.com/dp/B0HRJF6DF4" data-amazon-asin="B0HRJF6DF4" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all">
-          Read Vågn op ($2.99)
+          Read Vågn op (€2.99)
         </a>
         <a href="/news/" class="px-5 py-3 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs transition-all">
           Read Daily News →
@@ -8232,6 +8253,29 @@
 
       const browseTabBtn = document.getElementById('browse-tab-btn');
       if (browseTabBtn) browseTabBtn.textContent = `Word List (${pool.length})`;
+
+      const msCard = document.getElementById('milestone-card');
+      if (msCard) {
+        const completed = pool.length > 0 && knownInPool >= pool.length;
+        msCard.classList.toggle('hidden', !completed);
+        if (completed) {
+          const titleEl = document.getElementById('milestone-card-title');
+          const descEl = document.getElementById('milestone-card-desc');
+          const primaryBtn = document.getElementById('milestone-primary-btn');
+          const bookLink = document.getElementById('milestone-book-link');
+          if (activeTier === 100) {
+            titleEl.textContent = '🏆 Top 100 Core Danish Words Mastered!';
+            descEl.textContent = 'You know all 100 survival Danish words. Ready to level up to the full 300-word vocabulary of Vågn op?';
+            primaryBtn.classList.remove('hidden');
+            bookLink.classList.add('hidden');
+          } else {
+            titleEl.textContent = '🎉 All 300 Core Words Mastered!';
+            descEl.textContent = 'You now know every core word behind Book 1 (Vågn op). Start reading the full Copenhagen mystery!';
+            primaryBtn.classList.add('hidden');
+            bookLink.classList.remove('hidden');
+          }
+        }
+      }
 
       document.querySelectorAll('.know-btn').forEach(btn => {
         const id = btn.dataset.knowId;
@@ -8629,6 +8673,40 @@
       });
     }
 
+    function shareTextResult(text, btnEl) {
+      if (window.umami && typeof window.umami.track === 'function') {
+        window.umami.track('words-share-click', { tier: activeTier, mode: activeMode });
+      }
+      if (navigator.share) {
+        navigator.share({
+          title: 'Izaline — Core Danish Words',
+          text: text,
+          url: 'https://izaline.eu/words/'
+        }).catch(() => {});
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(`${text} https://izaline.eu/words/`).then(() => {
+          if (btnEl) {
+            const orig = btnEl.textContent;
+            btnEl.textContent = 'Copied ✓';
+            setTimeout(() => { btnEl.textContent = orig; }, 1800);
+          }
+        }).catch(() => {});
+      }
+    }
+
+    document.getElementById('milestone-primary-btn').addEventListener('click', () => {
+      const btn300 = document.querySelector('.tier-btn[data-tier="300"]');
+      if (btn300) btn300.click();
+    });
+
+    document.getElementById('milestone-share-btn').addEventListener('click', function () {
+      const poolLen = getTierPool().length;
+      const msg = `🇩🇰 I just mastered ${poolLen}/${poolLen} core Danish words on Izaline! Try the interactive trainer:`;
+      shareTextResult(msg, this);
+    });
+
     function finishGame() {
       if (gameScore > (highScores[activeGame] || 0)) {
         highScores[activeGame] = gameScore;
@@ -8650,16 +8728,28 @@
           <div class="text-3xl font-bold text-white">Score: ${gameScore}${activeGame === 'listen' ? ' / 10' : ''}</div>
           ${masteryLine}
           <p class="text-sm text-slate-300">Ready to see these words in a real Danish mystery? Try <em>Vågn op</em> or read today's Easy Danish News.</p>
-          <div class="flex flex-wrap justify-center gap-3 pt-2">
+          <div class="flex flex-wrap justify-center gap-2.5 pt-2">
             <button type="button" id="play-again-btn" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">
               Play Again
             </button>
-            <a href="/news/" class="px-5 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs">
-              Read Easy Danish News →
+            <button type="button" id="share-game-btn" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs">
+              Share Score
+            </button>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fizaline.eu%2Fwords%2F" target="_blank" rel="noopener noreferrer" data-umami-event="words-share-facebook" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs">
+              Facebook
+            </a>
+            <a href="/news/" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs">
+              Daily News →
             </a>
           </div>
         </div>`;
       document.getElementById('play-again-btn').addEventListener('click', startGame);
+      document.getElementById('share-game-btn').addEventListener('click', function () {
+        const label = activeGame === 'sprint'
+          ? `${gameScore} in the 60s Danish Word Sprint (Top ${activeTier})`
+          : `${gameScore}/10 in Danish Listen & Pick (Top ${activeTier})`;
+        shareTextResult(`🇩🇰 I scored ${label} on Izaline! Can you beat it?`, this);
+      });
     }
 
     // Initialize
