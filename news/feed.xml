@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Izaline — Easy Danish News &amp; Stories</title>
+    <link>https://izaline.eu/news/</link>
+    <description>Beginner-friendly Danish news stories with English translations, slow audio, grammar notes, and quizzes.</description>
+    <language>da</language>
+    <atom:link href="https://izaline.eu/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Uventet gæst: Sibirisk fugl invaderer danske skove — Unexpected Guest: Siberian Bird Invades Danish Forests</title>
+      <link>https://izaline.eu/news/2026-11-29-sibirisk-fugl-invaderer-danske-skove/</link>
+      <guid isPermaLink="true">https://izaline.eu/news/2026-11-29-sibirisk-fugl-invaderer-danske-skove/</guid>
+      <pubDate>Sun, 29 Nov 2026 08:30:00 +0100</pubDate>
+      <category>NATUR &amp; DANMARK</category>
+      <description>Practice easy Danish reading and listening with a story about rare Siberian nutcrackers invading Danish forests, featuring English translations, audio, and a quiz.</description>
+    </item>
+    <item>
+      <title>Skjult risiko: Danske malerier kan bruges til hvidvask — Hidden Risk: Danish Paintings May Be Used for Money Laundering</title>
+      <link>https://izaline.eu/news/2026-11-28-danske-malerier-bruges-hvidvask/</link>
+      <guid isPermaLink="true">https://izaline.eu/news/2026-11-28-danske-malerier-bruges-hvidvask/</guid>
+      <pubDate>Sat, 28 Nov 2026 08:30:00 +0100</pubDate>
+      <category>KULTUR &amp; KUNSTMYSTERIUM</category>
+      <description>Learn Danish with a real cultural mystery story about money laundering risks in Danish art galleries, complete with slow audio, vocabulary notes, and a quiz.</description>
+    </item>
+    <item>
+      <title>Skatte fra dybet: Titanic-passagerers ejendele solgt for millioner — Treasures from the Deep: Titanic Passengers&#x27; Belongings Sold for Millions</title>
+      <link>https://izaline.eu/news/2026-11-27-titanic-passagerers-ejendele-solgt-millioner/</link>
+      <guid isPermaLink="true">https://izaline.eu/news/2026-11-27-titanic-passagerers-ejendele-solgt-millioner/</guid>
+      <pubDate>Fri, 27 Nov 2026 08:30:00 +0100</pubDate>
+      <category>KULTUR &amp; AUKTION</category>
+      <description>Read an easy Danish news story with English translation, slow audio, and quiz about Titanic passengers&#x27; gold pocket watch and diamond ring auctioned for millions.</description>
+    </item>
+  </channel>
+</rss>

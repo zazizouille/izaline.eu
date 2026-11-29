@@ -58,6 +58,7 @@
 
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
         <a href="#books" class="hover:text-amber-400 transition-colors">Books</a>
+        <a href="/news/" class="hover:text-amber-400 transition-colors">Daily News</a>
         <a href="#method" class="hover:text-amber-400 transition-colors">The Method</a>
         <a href="/audio/vagn-op/" class="hover:text-amber-400 transition-colors flex items-center gap-1.5 text-amber-400/90">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
@@ -67,7 +68,10 @@
         <a href="#contact" class="hover:text-amber-400 transition-colors">Contact</a>
       </nav>
 
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2.5">
+        <a href="/news/" class="md:hidden px-3 py-2 rounded-lg bg-nordic-800 border border-slate-700 text-slate-200 hover:text-amber-400 text-xs font-medium transition-colors">
+          News
+        </a>
         <a href="/audio/vagn-op/" class="px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs tracking-wide transition-all shadow-md shadow-amber-500/20 hover:shadow-amber-500/30 flex items-center gap-1.5">
           <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
           <span>Listen Free</span>
@@ -149,6 +153,74 @@
           </div>
 
         </div>
+      </div>
+    </section>
+
+    <!-- Latest Easy Danish News Section -->
+    <section id="daily-news" class="py-16 border-b border-slate-800 bg-nordic-950/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div class="space-y-1.5">
+            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">Free Daily Practice</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white">Easy Danish News &amp; Stories</h2>
+            <p class="text-sm text-slate-400 max-w-2xl">Short, real stories from Denmark with slow audio, tap-to-reveal English translations, grammar notes, and quick quizzes.</p>
+          </div>
+          <a href="/news/" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-300 font-semibold text-xs transition-all flex-shrink-0">
+            Browse All Stories →
+          </a>
+        </div>
+        <!-- LATEST_NEWS_START -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <a href="/news/2026-11-29-sibirisk-fugl-invaderer-danske-skove/" class="rounded-2xl bg-nordic-900/90 border border-slate-800 hover:border-amber-500/40 overflow-hidden flex flex-col transition-all group">
+            <div class="aspect-[16/10] bg-nordic-950 overflow-hidden">
+              <img src="/news/2026-11-29-sibirisk-fugl-invaderer-danske-skove/hero.jpg" alt="Unexpected Guest: Siberian Bird Invades Danish Forests" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
+            </div>
+            <div class="p-5 space-y-2 flex-grow flex flex-col justify-between">
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-[11px]">
+                  <span class="text-amber-400 font-semibold uppercase tracking-wider">NATUR &amp; DANMARK</span>
+                  <span class="text-slate-500">29 Nov 2026</span>
+                </div>
+                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">Uventet gæst: Sibirisk fugl invaderer danske skove</h3>
+                <p class="text-xs text-slate-400">Unexpected Guest: Siberian Bird Invades Danish Forests</p>
+              </div>
+              <div class="pt-2 text-xs font-semibold text-amber-400">Read + Audio + Quiz →</div>
+            </div>
+          </a>
+          <a href="/news/2026-11-28-danske-malerier-bruges-hvidvask/" class="rounded-2xl bg-nordic-900/90 border border-slate-800 hover:border-amber-500/40 overflow-hidden flex flex-col transition-all group">
+            <div class="aspect-[16/10] bg-nordic-950 overflow-hidden">
+              <img src="/news/2026-11-28-danske-malerier-bruges-hvidvask/hero.jpg" alt="Hidden Risk: Danish Paintings May Be Used for Money Laundering" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
+            </div>
+            <div class="p-5 space-y-2 flex-grow flex flex-col justify-between">
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-[11px]">
+                  <span class="text-amber-400 font-semibold uppercase tracking-wider">KULTUR &amp; KUNSTMYSTERIUM</span>
+                  <span class="text-slate-500">28 Nov 2026</span>
+                </div>
+                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">Skjult risiko: Danske malerier kan bruges til hvidvask</h3>
+                <p class="text-xs text-slate-400">Hidden Risk: Danish Paintings May Be Used for Money Laundering</p>
+              </div>
+              <div class="pt-2 text-xs font-semibold text-amber-400">Read + Audio + Quiz →</div>
+            </div>
+          </a>
+          <a href="/news/2026-11-27-titanic-passagerers-ejendele-solgt-millioner/" class="rounded-2xl bg-nordic-900/90 border border-slate-800 hover:border-amber-500/40 overflow-hidden flex flex-col transition-all group">
+            <div class="aspect-[16/10] bg-nordic-950 overflow-hidden">
+              <img src="/news/2026-11-27-titanic-passagerers-ejendele-solgt-millioner/hero.jpg" alt="Treasures from the Deep: Titanic Passengers&#x27; Belongings Sold for Millions" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
+            </div>
+            <div class="p-5 space-y-2 flex-grow flex flex-col justify-between">
+              <div class="space-y-1.5">
+                <div class="flex items-center justify-between gap-2 text-[11px]">
+                  <span class="text-amber-400 font-semibold uppercase tracking-wider">KULTUR &amp; AUKTION</span>
+                  <span class="text-slate-500">27 Nov 2026</span>
+                </div>
+                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">Skatte fra dybet: Titanic-passagerers ejendele solgt for millioner</h3>
+                <p class="text-xs text-slate-400">Treasures from the Deep: Titanic Passengers&#x27; Belongings Sold for Millions</p>
+              </div>
+              <div class="pt-2 text-xs font-semibold text-amber-400">Read + Audio + Quiz →</div>
+            </div>
+          </a>
+        </div>
+        <!-- LATEST_NEWS_END -->
       </div>
     </section>
 
@@ -256,7 +328,8 @@
         <div class="text-slate-500">© 2026 Izaline Book Collection. All rights reserved. • Copenhagen, Denmark</div>
       </div>
 
-      <div class="flex items-center gap-6">
+      <div class="flex flex-wrap items-center justify-center gap-6">
+        <a href="/news/" class="hover:text-amber-400 transition-colors">Daily News</a>
         <a href="/audio/vagn-op/" class="hover:text-amber-400 transition-colors">Free Audio Companion</a>
         <a href="/privacy.html" class="hover:text-amber-400 transition-colors">Privacy Policy</a>
         <a href="mailto:contact@izaline.eu" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
