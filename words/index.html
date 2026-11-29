@@ -121,10 +121,10 @@
         <div class="space-y-2 flex-shrink-0">
           <div class="text-[11px] uppercase tracking-widest text-slate-400 font-semibold">Vocabulary Set</div>
           <div class="inline-flex flex-wrap gap-2" role="group" aria-label="Word list size selector">
-            <button type="button" data-tier="100" class="tier-btn px-3.5 py-2 rounded-xl bg-nordic-950 border border-slate-700 text-slate-200 text-xs font-semibold hover:border-amber-400 transition-all">
+            <button type="button" data-tier="100" class="tier-btn px-3.5 py-2 rounded-xl bg-amber-500 text-slate-950 border border-amber-400 text-xs font-bold transition-all shadow-md shadow-amber-500/20">
               Top 100
             </button>
-            <button type="button" data-tier="300" class="tier-btn px-3.5 py-2 rounded-xl bg-amber-500 text-slate-950 border border-amber-400 text-xs font-bold transition-all shadow-md shadow-amber-500/20">
+            <button type="button" data-tier="300" class="tier-btn px-3.5 py-2 rounded-xl bg-nordic-950 border border-slate-700 text-slate-200 text-xs font-semibold hover:border-amber-400 transition-all">
               Top 300 (Book 1)
             </button>
             <button type="button" data-tier="500" class="tier-btn px-3.5 py-2 rounded-xl bg-nordic-950/60 border border-slate-800 text-slate-400 text-xs font-medium hover:border-slate-600 transition-all">
@@ -148,7 +148,7 @@
       <!-- Progress Bar & Milestone -->
       <div class="p-4 rounded-2xl bg-nordic-950/80 border border-slate-800 space-y-2.5">
         <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
-          <span class="font-semibold text-white" id="progress-label">You know 0 / 300 core words (0%)</span>
+          <span class="font-semibold text-white" id="progress-label">You know 0 / 100 core words (0%)</span>
           <span class="text-amber-300 font-medium" id="milestone-label">Mark words you know as you go (saved in this browser)</span>
         </div>
         <div class="w-full h-2.5 rounded-full bg-slate-900 overflow-hidden">
@@ -160,28 +160,105 @@
     <!-- Mode Tabs -->
     <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800 pb-4">
       <div class="inline-flex rounded-xl bg-nordic-950 p-1 border border-slate-800" role="tablist">
-        <button type="button" data-mode="browse" class="mode-tab px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs transition-all">
-          Browse &amp; Track
+        <button type="button" data-mode="games" class="mode-tab px-4 py-2 rounded-lg bg-amber-500 text-slate-950 font-bold text-xs transition-all">
+          Mini-Games
         </button>
         <button type="button" data-mode="flashcards" class="mode-tab px-4 py-2 rounded-lg text-slate-300 hover:text-white font-semibold text-xs transition-all">
           Flashcards
         </button>
-        <button type="button" data-mode="games" class="mode-tab px-4 py-2 rounded-lg text-slate-300 hover:text-white font-semibold text-xs transition-all">
-          Mini-Games
+        <button type="button" data-mode="browse" id="browse-tab-btn" class="mode-tab px-4 py-2 rounded-lg text-slate-300 hover:text-white font-semibold text-xs transition-all">
+          Word List (100)
         </button>
       </div>
-      <div class="text-xs text-slate-400" id="active-pool-count">Showing 300 words</div>
+      <div class="text-xs text-slate-400" id="active-pool-count">100 words in active deck</div>
     </div>
 
     <!-- Shared Category Filters -->
-    <section class="space-y-3">
-      <div class="flex flex-wrap items-center gap-2">
-        <button type="button" data-cat="ALL" class="word-cat-pill px-3 py-1.5 rounded-full bg-amber-500 text-slate-950 font-bold text-xs transition-all">All Categories</button><button type="button" data-cat="Essentials &amp; Grammar" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Essentials &amp; Grammar</button><button type="button" data-cat="Core Verbs" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Core Verbs</button><button type="button" data-cat="Food &amp; Drink" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Food &amp; Drink</button><button type="button" data-cat="Time &amp; Numbers" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Time &amp; Numbers</button><button type="button" data-cat="People &amp; Roles" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">People &amp; Roles</button><button type="button" data-cat="Home &amp; Rooms" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Home &amp; Rooms</button><button type="button" data-cat="City, Nature &amp; Weather" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">City, Nature &amp; Weather</button><button type="button" data-cat="Adjectives &amp; Adverbs" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Adjectives &amp; Adverbs</button><button type="button" data-cat="Body &amp; Senses" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Body &amp; Senses</button><button type="button" data-cat="Clothes &amp; Objects" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Clothes &amp; Objects</button><button type="button" data-cat="Mystery &amp; Suspense" class="word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Mystery &amp; Suspense</button>
+    <section class="space-y-2">
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible">
+        <button type="button" data-cat="ALL" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-amber-500 text-slate-950 font-bold text-xs transition-all">All Categories</button><button type="button" data-cat="Essentials &amp; Grammar" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Essentials &amp; Grammar</button><button type="button" data-cat="Core Verbs" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Core Verbs</button><button type="button" data-cat="Food &amp; Drink" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Food &amp; Drink</button><button type="button" data-cat="Time &amp; Numbers" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Time &amp; Numbers</button><button type="button" data-cat="People &amp; Roles" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">People &amp; Roles</button><button type="button" data-cat="Home &amp; Rooms" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Home &amp; Rooms</button><button type="button" data-cat="City, Nature &amp; Weather" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">City, Nature &amp; Weather</button><button type="button" data-cat="Adjectives &amp; Adverbs" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Adjectives &amp; Adverbs</button><button type="button" data-cat="Body &amp; Senses" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Body &amp; Senses</button><button type="button" data-cat="Clothes &amp; Objects" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Clothes &amp; Objects</button><button type="button" data-cat="Mystery &amp; Suspense" class="word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">Mystery &amp; Suspense</button>
       </div>
     </section>
 
-    <!-- MODE 1: BROWSE & TRACK -->
-    <section id="panel-browse" class="space-y-6">
+    <!-- MODE 1: MINI-GAMES (DEFAULT) -->
+    <section id="panel-games" class="max-w-2xl mx-auto space-y-6 py-2">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <button type="button" data-game="sprint" class="game-select-btn p-4 rounded-2xl bg-amber-500/15 border border-amber-500 text-left space-y-1 transition-all">
+          <div class="text-sm font-bold text-amber-300">⚡ 60-Second Word Sprint</div>
+          <div class="text-xs text-slate-300">Match Danish words to English before the timer hits zero.</div>
+        </button>
+        <button type="button" data-game="listen" class="game-select-btn p-4 rounded-2xl bg-nordic-800/70 border border-slate-700 text-left space-y-1 transition-all">
+          <div class="text-sm font-bold text-white">🎧 Listen &amp; Pick (10 Rounds)</div>
+          <div class="text-xs text-slate-400">Hear spoken Danish and pick the exact word you heard.</div>
+        </button>
+      </div>
+
+      <div class="rounded-3xl bg-nordic-800/80 border border-slate-700/80 p-6 sm:p-8 space-y-5 shadow-xl">
+        <div class="flex flex-wrap items-center justify-between gap-3 text-xs">
+          <div class="flex items-center gap-3">
+            <span id="game-stat-1" class="px-3 py-1 rounded-full bg-nordic-950 border border-slate-700 text-amber-300 font-semibold">Ready</span>
+            <span id="game-stat-2" class="px-3 py-1 rounded-full bg-nordic-950 border border-slate-700 text-slate-300 font-semibold">Streak: 0</span>
+          </div>
+          <span id="game-best" class="text-slate-400 font-mono">Best: 0</span>
+        </div>
+
+        <div id="game-stage" class="space-y-5 text-center">
+          <div class="space-y-2 py-4">
+            <h2 id="game-title" class="text-2xl font-bold text-white">60-Second Word Sprint</h2>
+            <p id="game-subtitle" class="text-sm text-slate-300">Uses your active word filter (Top 100 / Top 300 &amp; selected category).</p>
+          </div>
+          <button type="button" id="game-start-btn" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-lg shadow-amber-500/20 transition-all">
+            Start Game
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODE 2: FLASHCARDS -->
+    <section id="panel-flashcards" class="hidden max-w-xl mx-auto space-y-5 py-4">
+      <div class="flex items-center justify-between text-xs text-slate-400">
+        <span id="fc-counter">Card 1 of 100</span>
+        <label class="inline-flex items-center gap-2 cursor-pointer">
+          <input id="fc-unknown-only" type="checkbox" class="rounded border-slate-600 bg-nordic-950 text-amber-500">
+          <span>Only words I'm learning</span>
+        </label>
+      </div>
+
+      <div id="fc-card" class="rounded-3xl bg-gradient-to-br from-nordic-800 to-nordic-950 border border-slate-700 p-8 sm:p-10 min-h-[270px] flex flex-col items-center justify-center text-center space-y-4 cursor-pointer shadow-2xl select-none" title="Tap to flip">
+        <div class="flex items-center gap-2 text-xs text-slate-400">
+          <span id="fc-rank" class="font-mono text-amber-400">#1</span>
+          <span>•</span>
+          <span id="fc-cat">Essentials</span>
+        </div>
+        <div id="fc-front" class="space-y-3">
+          <div id="fc-danish" class="text-3xl sm:text-4xl font-bold text-white font-cinzel">være</div>
+          <div class="text-xs text-slate-400">Tap card to reveal English</div>
+        </div>
+        <div id="fc-back" class="hidden space-y-2 pt-3 border-t border-slate-800 w-full">
+          <div id="fc-english" class="text-xl sm:text-2xl font-semibold text-amber-300">to be</div>
+          <div id="fc-meta" class="text-xs text-slate-400">Verb</div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <button type="button" id="fc-audio-btn" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-300 text-xs font-semibold flex items-center gap-2">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
+          <span>Listen</span>
+        </button>
+        <button type="button" id="fc-flip-btn" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 text-xs font-semibold">
+          Flip Card
+        </button>
+        <button type="button" id="fc-skip-btn" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-800 border border-slate-700 text-slate-300 text-xs font-semibold">
+          Next →
+        </button>
+        <button type="button" id="fc-know-btn" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+          Got It ✓
+        </button>
+      </div>
+    </section>
+
+    <!-- MODE 3: WORD LIST & TRACKER -->
+    <section id="panel-browse" class="hidden space-y-6">
       <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
         <input id="word-search" type="search" placeholder="Search Danish or English word..." class="px-4 py-2.5 rounded-xl bg-nordic-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amber-400 flex-grow max-w-md">
         <div class="flex items-center gap-3">
@@ -8000,83 +8077,6 @@
       </div>
     </section>
 
-    <!-- MODE 2: FLASHCARDS -->
-    <section id="panel-flashcards" class="hidden max-w-xl mx-auto space-y-5 py-4">
-      <div class="flex items-center justify-between text-xs text-slate-400">
-        <span id="fc-counter">Card 1 of 300</span>
-        <label class="inline-flex items-center gap-2 cursor-pointer">
-          <input id="fc-unknown-only" type="checkbox" class="rounded border-slate-600 bg-nordic-950 text-amber-500">
-          <span>Only words I'm learning</span>
-        </label>
-      </div>
-
-      <div id="fc-card" class="rounded-3xl bg-gradient-to-br from-nordic-800 to-nordic-950 border border-slate-700 p-8 sm:p-10 min-h-[270px] flex flex-col items-center justify-center text-center space-y-4 cursor-pointer shadow-2xl select-none" title="Tap to flip">
-        <div class="flex items-center gap-2 text-xs text-slate-400">
-          <span id="fc-rank" class="font-mono text-amber-400">#1</span>
-          <span>•</span>
-          <span id="fc-cat">Essentials</span>
-        </div>
-        <div id="fc-front" class="space-y-3">
-          <div id="fc-danish" class="text-3xl sm:text-4xl font-bold text-white font-cinzel">være</div>
-          <div class="text-xs text-slate-400">Tap card to reveal English</div>
-        </div>
-        <div id="fc-back" class="hidden space-y-2 pt-3 border-t border-slate-800 w-full">
-          <div id="fc-english" class="text-xl sm:text-2xl font-semibold text-amber-300">to be</div>
-          <div id="fc-meta" class="text-xs text-slate-400">Verb</div>
-        </div>
-      </div>
-
-      <div class="flex flex-wrap items-center justify-center gap-3">
-        <button type="button" id="fc-audio-btn" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-300 text-xs font-semibold flex items-center gap-2">
-          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></svg>
-          <span>Listen</span>
-        </button>
-        <button type="button" id="fc-flip-btn" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 text-xs font-semibold">
-          Flip Card
-        </button>
-        <button type="button" id="fc-skip-btn" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-800 border border-slate-700 text-slate-300 text-xs font-semibold">
-          Next →
-        </button>
-        <button type="button" id="fc-know-btn" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
-          Got It ✓
-        </button>
-      </div>
-    </section>
-
-    <!-- MODE 3: MINI-GAMES -->
-    <section id="panel-games" class="hidden max-w-2xl mx-auto space-y-6 py-2">
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <button type="button" data-game="sprint" class="game-select-btn p-4 rounded-2xl bg-amber-500/15 border border-amber-500 text-left space-y-1 transition-all">
-          <div class="text-sm font-bold text-amber-300">⚡ 60-Second Word Sprint</div>
-          <div class="text-xs text-slate-300">Match Danish words to English before the timer hits zero.</div>
-        </button>
-        <button type="button" data-game="listen" class="game-select-btn p-4 rounded-2xl bg-nordic-800/70 border border-slate-700 text-left space-y-1 transition-all">
-          <div class="text-sm font-bold text-white">🎧 Listen &amp; Pick (10 Rounds)</div>
-          <div class="text-xs text-slate-400">Hear spoken Danish and pick the exact word you heard.</div>
-        </button>
-      </div>
-
-      <div class="rounded-3xl bg-nordic-800/80 border border-slate-700/80 p-6 sm:p-8 space-y-5 shadow-xl">
-        <div class="flex flex-wrap items-center justify-between gap-3 text-xs">
-          <div class="flex items-center gap-3">
-            <span id="game-stat-1" class="px-3 py-1 rounded-full bg-nordic-950 border border-slate-700 text-amber-300 font-semibold">Ready</span>
-            <span id="game-stat-2" class="px-3 py-1 rounded-full bg-nordic-950 border border-slate-700 text-slate-300 font-semibold">Streak: 0</span>
-          </div>
-          <span id="game-best" class="text-slate-400 font-mono">Best: 0</span>
-        </div>
-
-        <div id="game-stage" class="space-y-5 text-center">
-          <div class="space-y-2 py-4">
-            <h2 id="game-title" class="text-2xl font-bold text-white">60-Second Word Sprint</h2>
-            <p id="game-subtitle" class="text-sm text-slate-300">Uses your active word filter (Top 100 / Top 300 &amp; selected category).</p>
-          </div>
-          <button type="button" id="game-start-btn" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm shadow-lg shadow-amber-500/20 transition-all">
-            Start Game
-          </button>
-        </div>
-      </div>
-    </section>
-
     <!-- Book 1 + Daily News Funnel -->
     <section class="rounded-3xl bg-gradient-to-br from-nordic-800 to-nordic-900 border border-amber-500/30 p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-5">
@@ -8138,9 +8138,9 @@
     const STORAGE_KEY = 'izaline_known_words_v1';
     const HIGHSCORE_KEY = 'izaline_words_highscores_v1';
 
-    let activeTier = 300;
+    let activeTier = 100;
     let activeCategory = 'ALL';
-    let activeMode = 'browse';
+    let activeMode = 'games';
     let knownSet = new Set();
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
@@ -8204,11 +8204,16 @@
       const msEl = document.getElementById('milestone-label');
       if (knownInPool >= 150) {
         msEl.textContent = '🎉 150+ words! You are ready to read Book 1: Vågn op';
-      } else if (knownInPool >= 50) {
-        msEl.textContent = '✨ 50+ words! Try reading Easy Danish Daily News';
+      } else if (activeTier === 100 && knownInPool >= 80) {
+        msEl.textContent = '🔥 Top 100 nearly complete! Switch to Top 300 when ready';
+      } else if (knownInPool >= 40) {
+        msEl.textContent = '✨ 40+ words! Try reading Easy Danish Daily News';
       } else {
         msEl.textContent = 'Mark words you know as you go (saved in this browser)';
       }
+
+      const browseTabBtn = document.getElementById('browse-tab-btn');
+      if (browseTabBtn) browseTabBtn.textContent = `Word List (${pool.length})`;
 
       document.querySelectorAll('.know-btn').forEach(btn => {
         const id = btn.dataset.knowId;
@@ -8278,8 +8283,8 @@
         activeCategory = btn.dataset.cat || 'ALL';
         document.querySelectorAll('.word-cat-pill').forEach(b => {
           b.className = b.dataset.cat === activeCategory
-            ? 'word-cat-pill px-3 py-1.5 rounded-full bg-amber-500 text-slate-950 font-bold text-xs transition-all'
-            : 'word-cat-pill px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all';
+            ? 'word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-amber-500 text-slate-950 font-bold text-xs transition-all'
+            : 'word-cat-pill flex-shrink-0 px-3 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all';
         });
         applyBrowseFilters();
         if (activeMode === 'flashcards') rebuildFlashcards();
@@ -8583,6 +8588,7 @@
     // Initialize
     updateProgressUI();
     applyBrowseFilters();
+    updateGameHeader();
   </script>
   <script src="/js/amazon-router.js"></script>
 </body>
