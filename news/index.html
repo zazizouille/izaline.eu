@@ -127,7 +127,7 @@
       <div class="flex flex-wrap items-center justify-between gap-4">
         <h2 class="text-2xl font-bold text-white">Recent Stories</h2>
         <div class="flex flex-wrap items-center gap-2">
-          <button type="button" onclick="filterCategory('ALL', this)" class="cat-pill px-3.5 py-1.5 rounded-full bg-amber-500 text-slate-950 font-bold text-xs transition-all">All Stories</button><button type="button" onclick="filterCategory("KULTUR & AUKTION", this)" class="cat-pill px-3.5 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">KULTUR &amp; AUKTION</button><button type="button" onclick="filterCategory("KULTUR & KUNSTMYSTERIUM", this)" class="cat-pill px-3.5 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">KULTUR &amp; KUNSTMYSTERIUM</button><button type="button" onclick="filterCategory("NATUR & DANMARK", this)" class="cat-pill px-3.5 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">NATUR &amp; DANMARK</button>
+          <button type="button" data-filter="ALL" class="cat-pill px-3.5 py-1.5 rounded-full bg-amber-500 text-slate-950 font-bold text-xs transition-all">All Stories</button><button type="button" data-filter="KULTUR &amp; AUKTION" class="cat-pill px-3.5 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">KULTUR &amp; AUKTION</button><button type="button" data-filter="KULTUR &amp; KUNSTMYSTERIUM" class="cat-pill px-3.5 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">KULTUR &amp; KUNSTMYSTERIUM</button><button type="button" data-filter="NATUR &amp; DANMARK" class="cat-pill px-3.5 py-1.5 rounded-full bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-300 text-xs font-medium transition-all">NATUR &amp; DANMARK</button>
         </div>
       </div>
 
@@ -252,6 +252,10 @@
         card.classList.toggle('hidden', !show);
       });
     }
+
+    document.querySelectorAll('.cat-pill').forEach(btn => {
+      btn.addEventListener('click', () => filterCategory(btn.dataset.filter || 'ALL', btn));
+    });
   </script>
   <script src="/js/amazon-router.js"></script>
 </body>
