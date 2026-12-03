@@ -3,9 +3,17 @@
   <channel>
     <title>Izaline — Easy Danish News &amp; Stories</title>
     <link>https://izaline.eu/news/</link>
-    <description>Beginner-friendly Danish news stories with English translations, slow audio, grammar notes, and quizzes.</description>
+    <description>Real Danish news stories in clear, slow Danish with English translations, audio, grammar notes, and quizzes.</description>
     <language>da</language>
     <atom:link href="https://izaline.eu/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Pokémon-kup i Lyngby: 71-årig sigtet i mystisk sag — Pokémon Heist in Lyngby: 71-Year-Old Charged in Strange Case</title>
+      <link>https://izaline.eu/news/2026-12-03-71-aarig-sigtet-mystisk-sag/</link>
+      <guid isPermaLink="true">https://izaline.eu/news/2026-12-03-71-aarig-sigtet-mystisk-sag/</guid>
+      <pubDate>Thu, 03 Dec 2026 08:30:00 +0100</pubDate>
+      <category>KRIMI &amp; MYSTERIUM</category>
+      <description>Read a quirky Danish crime mystery in easy Danish: a 71-year-old man and a 67-year-old woman were released as suspects in a Pokémon trading card robbery north of Copenhagen.</description>
+    </item>
     <item>
       <title>292 millioner mangler: Politi undersøger dansk elselskab — 292 Million Missing: Police Investigate Danish Power Company</title>
       <link>https://izaline.eu/news/2026-12-02-politi-undersoger-dansk-elselskab/</link>
