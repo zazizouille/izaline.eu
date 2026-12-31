@@ -53,6 +53,9 @@
       </div>
 
       <div class="flex items-center gap-4">
+        <a href="/audio/" class="text-xs text-slate-400 hover:text-amber-400 transition-colors">
+          All Audio
+        </a>
         <a href="/words/" class="text-xs text-slate-400 hover:text-amber-400 transition-colors">
           Core Words
         </a>
@@ -109,17 +112,17 @@
 
         <!-- Actions -->
         <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 pt-2">
-          <span class="px-4 py-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-300 font-semibold text-xs flex items-center gap-2 cursor-default">
+          <a href="https://www.amazon.com/dp/B0HYLDTL5C" data-amazon-asin="B0HYLDTL5C" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs flex items-center gap-1.5 shadow-lg shadow-amber-500/20 transition-all">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+            <span>Kindle eBook (€2.99)</span>
+          </a>
+          <span class="px-3.5 py-2.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 font-semibold text-xs flex items-center gap-2 cursor-default">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             <span>Tracks Publishing Shortly</span>
           </span>
           <a href="/audio/vagn-op/" class="px-3.5 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-white font-medium text-xs flex items-center gap-1.5 transition-all">
             <span>🎧</span>
-            <span>Listen to Book 1 (Vågn op)</span>
-          </a>
-          <a href="/words/" class="px-3.5 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-medium text-xs flex items-center gap-1.5 transition-all">
-            <span>📚</span>
-            <span>Core Words Trainer</span>
+            <span>Book 1 Audio (Vågn op)</span>
           </a>
         </div>
       </div>
@@ -153,6 +156,7 @@
       <div>© 2027 Izaline Book Collection • Copenhagen, Denmark</div>
       <div class="flex items-center gap-4">
         <a href="/" class="hover:text-slate-300 transition-colors">Home</a>
+        <a href="/audio/" class="hover:text-slate-300 transition-colors">All Audio</a>
         <a href="/audio/vagn-op/" class="hover:text-slate-300 transition-colors">Book 1 Audio</a>
         <a href="/privacy.html" class="hover:text-slate-300 transition-colors">Privacy</a>
         <a href="mailto:contact@izaline.eu" class="hover:text-slate-300 transition-colors">contact@izaline.eu</a>
@@ -198,5 +202,6 @@
       playlistContainer.appendChild(item);
     });
   </script>
+  <script src="/js/amazon-router.js"></script>
 </body>
 </html>

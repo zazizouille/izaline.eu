@@ -127,10 +127,11 @@
       link.href = 'https://www.' + market.domain + '/dp/' + asin;
       link.title = 'Opens on ' + market.label + ' (' + market.domain + ')';
       link.setAttribute('data-umami-event', 'amazon-click');
+      link.setAttribute('data-umami-event-asin', asin);
       link.setAttribute('data-umami-event-store', market.domain);
       link.setAttribute('data-umami-event-page', window.location.pathname || '/');
-      if (market.domain === 'amazon.com' && link.innerHTML.indexOf('€2.99') !== -1) {
-        link.innerHTML = link.innerHTML.replace('€2.99', '$2.99');
+      if (market.domain === 'amazon.com' && link.innerHTML.indexOf('€') !== -1) {
+        link.innerHTML = link.innerHTML.replace(/€(\d+\.\d{2})/g, '$$$1');
       }
     }
   }
