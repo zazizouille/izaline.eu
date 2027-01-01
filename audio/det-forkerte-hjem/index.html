@@ -201,9 +201,10 @@
   </div>
 
   <!-- Audio Element -->
-  <audio id="audio-engine" preload="metadata"></audio>
+  <audio id="audio-engine" preload="metadata" crossorigin="anonymous"></audio>
 
   <script>
+    const AUDIO_BASE_URL = "https://media.izaline-studios.workers.dev/audio/det-forkerte-hjem";
     const chapters = [
       { id: 1, title: "Kapitel 1: Farvel til værelse 214", dur: "8:39", desc: "Freja prepares to leave Rigshospitalet with Lukas while hiding her growing doubts." },
       { id: 2, title: "Kapitel 2: Bilen gennem byen", dur: "8:17", desc: "A quiet drive through rain-swept Copenhagen toward an apartment she cannot remember." },
@@ -271,11 +272,11 @@
       if (mode === 'story') {
         playerTitle.textContent = "Det forkerte hjem: Story Only Edition";
         totalDurationEl.textContent = "55:24";
-        audio.src = "det_forkerte_hjem_full_story.mp3";
+        audio.src = `${AUDIO_BASE_URL}/det_forkerte_hjem_full_story.mp3`;
       } else {
         playerTitle.textContent = "Det forkerte hjem: Complete Edition (Story & Vocab Drills)";
         totalDurationEl.textContent = "79:32";
-        audio.src = "det_forkerte_hjem_complete_edition.mp3";
+        audio.src = `${AUDIO_BASE_URL}/det_forkerte_hjem_complete_edition.mp3`;
       }
       audio.playbackRate = speeds[speedIdx];
       trackAudioPlay(mode);
@@ -294,7 +295,7 @@
       const activeEl = document.getElementById(`track-item-${ch.id}`);
       if (activeEl) activeEl.classList.add('border-amber-500/50', 'bg-nordic-800');
 
-      audio.src = `chapter_${String(chapterNum).padStart(2, '0')}.mp3`;
+      audio.src = `${AUDIO_BASE_URL}/chapter_${String(chapterNum).padStart(2, '0')}.mp3`;
       audio.playbackRate = speeds[speedIdx];
       trackAudioPlay(`chapter-${chapterNum}`);
       audio.play().then(() => updatePlayState(true)).catch(() => updatePlayState(false));

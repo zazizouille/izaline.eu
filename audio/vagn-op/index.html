@@ -206,9 +206,10 @@
   </div>
 
   <!-- Audio Element -->
-  <audio id="audio-engine" preload="metadata"></audio>
+  <audio id="audio-engine" preload="metadata" crossorigin="anonymous"></audio>
 
   <script>
+    const AUDIO_BASE_URL = "https://media.izaline-studios.workers.dev/audio/vagn-op";
     const chapters = [
       { id: 1, title: "Kapitel 1: Mørke og lys", dur: "7:52", desc: "Freja wakes up in Rigshospitalet and meets nurse Hanne." },
       { id: 2, title: "Kapitel 2: Det hvide værelse", dur: "6:53", desc: "Dr. Christian Møller explains the police found her near the harbor." },
@@ -274,11 +275,11 @@
       if (mode === 'story') {
         playerTitle.textContent = "Vågn op: Story Only Edition";
         totalDurationEl.textContent = "37:32";
-        audio.src = "vagn_op_full_story.mp3";
+        audio.src = `${AUDIO_BASE_URL}/vagn_op_full_story.mp3`;
       } else {
         playerTitle.textContent = "Vågn op: Complete Edition (Story & Vocab Drills)";
         totalDurationEl.textContent = "60:57";
-        audio.src = "vagn_op_complete_edition.mp3";
+        audio.src = `${AUDIO_BASE_URL}/vagn_op_complete_edition.mp3`;
       }
       audio.playbackRate = speeds[speedIdx];
       trackAudioPlay(mode);
@@ -300,8 +301,8 @@
       const activeEl = document.getElementById(`track-item-${ch.id}`);
       if (activeEl) activeEl.classList.add('border-amber-500/50', 'bg-nordic-800');
 
-      // Point to local audio file
-      audio.src = `chapter_${String(chapterNum).padStart(2, '0')}.mp3`;
+      // Stream from Cloudflare R2 audio CDN
+      audio.src = `${AUDIO_BASE_URL}/chapter_${String(chapterNum).padStart(2, '0')}.mp3`;
       audio.playbackRate = speeds[speedIdx];
       trackAudioPlay(`chapter-${chapterNum}`);
       audio.play().then(() => updatePlayState(true)).catch(err => {
