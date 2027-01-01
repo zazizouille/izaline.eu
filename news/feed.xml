@@ -7,6 +7,14 @@
     <language>da</language>
     <atom:link href="https://izaline.eu/news/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Danske østers er klar – men forbudt at sælge — Danish Oysters Are Ready to Eat—Yet Banned From Sale</title>
+      <link>https://izaline.eu/news/2027-01-01-danske-osters-er-klar-men-forbudt/</link>
+      <guid isPermaLink="true">https://izaline.eu/news/2027-01-01-danske-osters-er-klar-men-forbudt/</guid>
+      <pubDate>Fri, 01 Jan 2027 08:30:00 +0100</pubDate>
+      <category>MAD &amp; MYSTERIUM</category>
+      <description>Read an easy Danish food and bureaucracy story: 10,000 ready-to-eat oysters farmed in Denmark&#x27;s Limfjord cannot be sold because of a six-year permit freeze.</description>
+    </item>
+    <item>
       <title>Fælles shows: Flere byer dropper privat fyrværkeri — Shared Shows: Danish Towns Ditch Private Backyard Fireworks</title>
       <link>https://izaline.eu/news/2026-12-31-flere-byer-dropper-privat-fyrvaerkeri/</link>
       <guid isPermaLink="true">https://izaline.eu/news/2026-12-31-flere-byer-dropper-privat-fyrvaerkeri/</guid>
@@ -157,14 +165,6 @@
       <pubDate>Sun, 13 Dec 2026 08:30:00 +0100</pubDate>
       <category>HISTORIE &amp; KULTUR</category>
       <description>Read an easy Danish cultural history story: how Lucie Ingemann&#x27;s 1824 flower painting lay hidden for 52 years before drawing crowds at Sorø Art Museum.</description>
-    </item>
-    <item>
-      <title>Nyt sikkerhedshul: Dansk styrelse advarer for anden gang — New Security Flaw: Danish Agency Warns for a Second Time</title>
-      <link>https://izaline.eu/news/2026-12-12-dansk-styrelse-advarer-anden-gang/</link>
-      <guid isPermaLink="true">https://izaline.eu/news/2026-12-12-dansk-styrelse-advarer-anden-gang/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:30:00 +0100</pubDate>
-      <category>CYBER &amp; SIKKERHED</category>
-      <description>Practice easy Danish with real cybersecurity news: Denmark&#x27;s Agency for Societal Security issues its second urgent warning in one week over a critical Microsoft flaw.</description>
     </item>
   </channel>
 </rss>
