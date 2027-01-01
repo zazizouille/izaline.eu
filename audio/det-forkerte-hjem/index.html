@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Det forkerte hjem — Free Audio Companion & Pronunciation Practice | Izaline Book Collection</title>
-  <meta name="description" content="Free companion audiobook and 3-step Acoustic Zooming pronunciation drills for Det forkerte hjem (Book 2 of Hvem er jeg?) from Izaline Book Collection.">
+  <meta name="description" content="Listen for free to the complete Danish audio companion and 3-step Acoustic Zooming pronunciation drills for Det forkerte hjem (Book 2 of Hvem er jeg?) from Izaline Book Collection.">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -38,7 +38,7 @@
   </style>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="88ba941c-6caf-44af-8091-10afe6b6e64d"></script>
 </head>
-<body class="bg-nordic-950 text-slate-100 antialiased min-h-screen pb-16">
+<body class="bg-nordic-950 text-slate-100 antialiased min-h-screen pb-32">
 
   <!-- Top Navigation Bar -->
   <header class="border-b border-slate-800 bg-nordic-900/90 backdrop-blur-md sticky top-0 z-40">
@@ -72,26 +72,6 @@
   <!-- Main Content Container -->
   <main class="max-w-3xl mx-auto px-4 pt-8 space-y-8">
 
-    <!-- Coming Soon Launch Banner -->
-    <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-amber-500/15 via-amber-500/10 to-nordic-900 border border-amber-500/40 shadow-lg shadow-amber-500/5">
-      <div class="flex items-start gap-3.5">
-        <div class="w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-300 flex items-center justify-center flex-shrink-0 mt-0.5">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
-          </svg>
-        </div>
-        <div class="space-y-1">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="text-xs sm:text-sm font-bold text-amber-300 tracking-wide uppercase">Audio Companion Launching Soon</span>
-            <span class="px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-500/30 text-[10px] font-semibold text-amber-200">Final Mastering</span>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            The complete companion audiobook for <em class="text-white">Det forkerte hjem</em> — all 10 chapters, 3-step Acoustic Zooming pronunciation drills, and continuous listening editions — is currently in final audio mastering and will stream free right here shortly. Bookmark this page (no app or login required).
-          </p>
-        </div>
-      </div>
-    </div>
-
     <!-- Hero / Album Header -->
     <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 p-6 rounded-2xl bg-nordic-900 border border-slate-800 shadow-xl">
       <!-- Real Master Cover Artwork -->
@@ -107,22 +87,26 @@
         </div>
         <h1 class="text-2xl sm:text-3xl font-bold font-cinzel text-white">Det forkerte hjem: Audio Companion</h1>
         <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-          Clear Danish audio companion for Book 2 of the <em class="text-slate-300">Hvem er jeg?</em> series, featuring complete slow-paced story narration and 3-step chapter vocabulary drills at adjustable speeds.
+          Clear Danish audio companion featuring the complete slow-paced story narration and 3-step Acoustic Zooming vocabulary drills at adjustable speeds.
         </p>
 
         <!-- Actions -->
         <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 pt-2">
-          <a href="https://www.amazon.com/dp/B0HYLDTL5C" data-amazon-asin="B0HYLDTL5C" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs flex items-center gap-1.5 shadow-lg shadow-amber-500/20 transition-all">
+          <button onclick="playTrack(1)" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg shadow-amber-500/20 transition-all">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <span>Start from Ch. 1</span>
+          </button>
+          <button onclick="playSpecial('story')" class="px-3.5 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-white font-medium text-xs flex items-center gap-1.5 transition-all">
+            <span>🚗</span>
+            <span>Story Only (55 min)</span>
+          </button>
+          <button onclick="playSpecial('complete')" class="px-3.5 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-white font-medium text-xs flex items-center gap-1.5 transition-all">
+            <span>🎧</span>
+            <span>Complete Edition (80 min)</span>
+          </button>
+          <a href="https://www.amazon.com/dp/B0HYLDTL5C" data-amazon-asin="B0HYLDTL5C" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-300 font-semibold text-xs flex items-center gap-1.5 transition-all">
             <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
             <span>Kindle eBook (€2.99)</span>
-          </a>
-          <span class="px-3.5 py-2.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-300 font-semibold text-xs flex items-center gap-2 cursor-default">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <span>Tracks Publishing Shortly</span>
-          </span>
-          <a href="/audio/vagn-op/" class="px-3.5 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-white font-medium text-xs flex items-center gap-1.5 transition-all">
-            <span>🎧</span>
-            <span>Book 1 Audio (Vågn op)</span>
           </a>
         </div>
       </div>
@@ -132,75 +116,249 @@
     <div class="p-4 rounded-xl bg-nordic-900/60 border border-slate-800 text-xs text-slate-300 space-y-2">
       <div class="font-semibold text-amber-400 flex items-center gap-2">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-        <span>What Will Be Available on This Page:</span>
+        <span>About the Audio Companion:</span>
       </div>
       <p class="text-slate-400 leading-relaxed">
-        Stream all 10 individual chapters with integrated 3-step Acoustic Zooming pronunciation drills (slow pronunciation, native speed with shadowing pause, and full contextual sentence), plus continuous <strong class="text-slate-300">Story Only</strong> and <strong class="text-slate-300">Complete Edition</strong> tracks with built-in speed controls (0.75x, 0.85x, 1.0x).
+        Listen to individual chapters (story + 3-step Acoustic Zooming vocabulary drills), play the continuous Story Only edition (55 min), or stream the full Complete Edition (80 min). Default playback (1.0x) is already calibrated at a clear, learner-friendly pace—tap the speed button in the bottom player (1.0x, 0.85x, 0.75x, 1.15x) to fine-tune it to your ear.
       </p>
     </div>
 
-    <!-- Tracklist Preview -->
+    <!-- Tracklist -->
     <div class="space-y-3">
-      <div class="flex items-center justify-between px-1">
-        <h2 class="text-xs uppercase tracking-widest text-slate-400 font-semibold">Chapter Tracklist Preview (10 Chapters)</h2>
-        <span class="text-[11px] text-amber-400/90 font-medium">Mastering in progress</span>
-      </div>
+      <h2 class="text-xs uppercase tracking-widest text-slate-400 font-semibold px-1">Chapter Tracklist (10 Chapters • Story + Vocab Drills)</h2>
 
       <div class="space-y-2" id="playlist">
-        <!-- Track preview items populated below -->
+        <!-- Track items populated dynamically via JS -->
       </div>
     </div>
 
-    <!-- Footer -->
-    <footer class="pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
-      <div>© 2027 Izaline Book Collection • Copenhagen, Denmark</div>
-      <div class="flex items-center gap-4">
-        <a href="/" class="hover:text-slate-300 transition-colors">Home</a>
-        <a href="/audio/" class="hover:text-slate-300 transition-colors">All Audio</a>
-        <a href="/audio/vagn-op/" class="hover:text-slate-300 transition-colors">Book 1 Audio</a>
-        <a href="/privacy.html" class="hover:text-slate-300 transition-colors">Privacy</a>
-        <a href="mailto:contact@izaline.eu" class="hover:text-slate-300 transition-colors">contact@izaline.eu</a>
+    <!-- Series Navigation Card -->
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 p-5 rounded-2xl bg-nordic-900/80 border border-slate-800">
+      <div class="text-center sm:text-left space-y-1">
+        <div class="text-[11px] uppercase tracking-widest text-amber-400 font-semibold">Hvem er jeg? Series</div>
+        <div class="text-sm font-bold text-white">Need a quick refresher on Book 1 or ready for Book 3?</div>
+        <p class="text-xs text-slate-400">Revisit <em>Vågn op</em>'s audio player or join the release list for <em>Book 3: Avisen</em>.</p>
       </div>
-    </footer>
+      <div class="flex flex-wrap justify-center gap-2.5 flex-shrink-0">
+        <a href="/audio/vagn-op/" class="px-3.5 py-2 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs transition-all">
+          Book 1 Audio
+        </a>
+        <a href="/#waitlist-form" class="px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 font-semibold text-xs transition-all">
+          Book 3 Alerts →
+        </a>
+      </div>
+    </div>
 
   </main>
 
+  <!-- Sticky Bottom Audio Player Bar -->
+  <div class="fixed bottom-0 inset-x-0 bg-nordic-900/95 backdrop-blur-md border-t border-slate-800 z-50 p-3 sm:p-4 shadow-2xl">
+    <div class="max-w-3xl mx-auto flex flex-col gap-2">
+
+      <!-- Progress Bar & Time -->
+      <div class="flex items-center gap-3 text-[11px] text-slate-400 font-mono">
+        <span id="current-time">0:00</span>
+        <input type="range" id="seek-bar" value="0" min="0" max="100" class="flex-grow h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-amber-500">
+        <span id="total-duration">8:39</span>
+      </div>
+
+      <!-- Controls Row -->
+      <div class="flex items-center justify-between gap-4">
+        <!-- Track Info -->
+        <div class="truncate flex-grow sm:flex-grow-0 sm:w-1/3">
+          <div id="player-title" class="text-xs font-bold text-white truncate">Kapitel 1: Farvel til værelse 214</div>
+          <div id="player-subtitle" class="text-[10px] text-slate-400 truncate">Det forkerte hjem • Izaline Book Collection</div>
+        </div>
+
+        <!-- Center Buttons -->
+        <div class="flex items-center gap-3">
+          <!-- Skip -15s -->
+          <button onclick="skipTime(-15)" class="p-2 text-slate-400 hover:text-white transition-colors" title="15 seconds back">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.334 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
+          </button>
+
+          <!-- Play/Pause Button -->
+          <button id="play-btn" onclick="togglePlay()" class="w-11 h-11 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 flex items-center justify-center shadow-lg shadow-amber-500/25 transition-all">
+            <svg id="play-icon" class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <svg id="pause-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+          </button>
+
+          <!-- Skip +15s -->
+          <button onclick="skipTime(15)" class="p-2 text-slate-400 hover:text-white transition-colors" title="15 seconds forward">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.333-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.333-4z"/></svg>
+          </button>
+        </div>
+
+        <!-- Right Side: Speed Selector -->
+        <div class="flex items-center justify-end sm:w-1/3">
+          <button id="speed-btn" onclick="cycleSpeed()" class="px-2.5 py-1 rounded-lg bg-nordic-800 border border-slate-700 text-[11px] font-mono text-amber-400 hover:border-amber-500 transition-all" title="Adjust playback speed">
+            1.0x
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Audio Element -->
+  <audio id="audio-engine" preload="metadata"></audio>
+
   <script>
     const chapters = [
-      { id: 1, title: "Kapitel 1: Farvel til værelse 214", desc: "Freja prepares to leave Rigshospitalet with Lukas while hiding her growing doubts." },
-      { id: 2, title: "Kapitel 2: Bilen gennem byen", desc: "A quiet drive through rain-swept Copenhagen toward an apartment she cannot remember." },
-      { id: 3, title: "Kapitel 3: Den stille gade på Østerbro", desc: "Freja climbs the stairs to the third floor of an elegant Østerbro building." },
-      { id: 4, title: "Kapitel 4: Stuen og køkkenet", desc: "The apartment feels warm and tidy, yet small details in the kitchen seem strangely off." },
-      { id: 5, title: "Kapitel 5: Billederne på væggen", desc: "Framed photographs on the living room wall raise more questions than they answer." },
-      { id: 6, title: "Kapitel 6: Et fremmed skab", desc: "Inside the bedroom closet, the clothes hang neatly — but none of them feel like hers." },
-      { id: 7, title: "Kapitel 7: Naboen på trappen", desc: "An unexpected conversation with a neighbor on the stairs cracks Lukas's story wide open." },
-      { id: 8, title: "Kapitel 8: Den låste skuffe", desc: "Alone in the apartment, Freja discovers a locked drawer beneath the desk." },
-      { id: 9, title: "Kapitel 9: Det brændte pas", desc: "A half-burnt passport and a coded black notebook reveal a hidden trail in Copenhagen." },
-      { id: 10, title: "Kapitel 10: En ny plan", desc: "As footsteps echo on the staircase, Freja hides the evidence and plans her next move." }
+      { id: 1, title: "Kapitel 1: Farvel til værelse 214", dur: "8:39", desc: "Freja prepares to leave Rigshospitalet with Lukas while hiding her growing doubts." },
+      { id: 2, title: "Kapitel 2: Bilen gennem byen", dur: "8:17", desc: "A quiet drive through rain-swept Copenhagen toward an apartment she cannot remember." },
+      { id: 3, title: "Kapitel 3: Den stille gade på Østerbro", dur: "8:37", desc: "Freja climbs the stairs to the third floor of an elegant Østerbro building." },
+      { id: 4, title: "Kapitel 4: Stuen og køkkenet", dur: "8:21", desc: "The apartment feels warm and tidy, yet small details in the kitchen seem strangely off." },
+      { id: 5, title: "Kapitel 5: Billederne på væggen", dur: "7:50", desc: "Framed photographs on the living room wall raise more questions than they answer." },
+      { id: 6, title: "Kapitel 6: Et fremmed skab", dur: "7:39", desc: "Inside the bedroom closet, the clothes hang neatly — but none of them feel like hers." },
+      { id: 7, title: "Kapitel 7: Naboen på trappen", dur: "7:23", desc: "An unexpected conversation with a neighbor on the stairs cracks Lukas's story wide open." },
+      { id: 8, title: "Kapitel 8: Den låste skuffe", dur: "6:58", desc: "Alone in the apartment, Freja discovers a locked drawer beneath the desk." },
+      { id: 9, title: "Kapitel 9: Det brændte pas", dur: "7:05", desc: "A half-burnt passport and a coded black notebook reveal a hidden trail in Copenhagen." },
+      { id: 10, title: "Kapitel 10: En ny plan", dur: "8:14", desc: "As footsteps echo on the staircase, Freja hides the evidence and plans her next move." }
     ];
 
+    let currentTrackIdx = -1;
+    let playingSpecial = false;
+    const speeds = [1.0, 0.85, 0.75, 1.15];
+    let speedIdx = 0;
+
+    const audio = document.getElementById('audio-engine');
+    const playIcon = document.getElementById('play-icon');
+    const pauseIcon = document.getElementById('pause-icon');
+    const seekBar = document.getElementById('seek-bar');
+    const currentTimeEl = document.getElementById('current-time');
+    const totalDurationEl = document.getElementById('total-duration');
+    const playerTitle = document.getElementById('player-title');
+    const speedBtn = document.getElementById('speed-btn');
+
+    // Render Tracklist
     const playlistContainer = document.getElementById('playlist');
     chapters.forEach((ch) => {
       const item = document.createElement('div');
-      item.className = 'p-4 rounded-xl bg-nordic-900/80 border border-slate-800/80 flex items-center justify-between gap-4';
+      item.id = `track-item-${ch.id}`;
+      item.className = 'track-card p-4 rounded-xl bg-nordic-900 border border-slate-800/80 hover:border-slate-700 transition-all flex items-center justify-between gap-4 cursor-pointer group';
+      item.onclick = () => playTrack(ch.id);
       item.innerHTML = `
         <div class="flex items-center gap-3.5 min-w-0">
-          <div class="w-8 h-8 rounded-lg bg-nordic-800 border border-slate-700/80 text-slate-400 flex items-center justify-center text-xs font-bold flex-shrink-0">
+          <div class="w-8 h-8 rounded-lg bg-nordic-800 border border-slate-700 text-slate-400 group-hover:text-amber-400 group-hover:border-amber-500/40 flex items-center justify-center text-xs font-bold flex-shrink-0 transition-colors">
             ${ch.id}
           </div>
           <div class="min-w-0">
-            <div class="text-xs sm:text-sm font-semibold text-slate-100 truncate">${ch.title}</div>
+            <div class="text-xs sm:text-sm font-semibold text-white group-hover:text-amber-400 transition-colors truncate">${ch.title}</div>
             <div class="text-[11px] text-slate-400 truncate">${ch.desc}</div>
           </div>
         </div>
-        <div class="flex items-center gap-2 flex-shrink-0">
-          <span class="px-2.5 py-1 rounded-full bg-nordic-800 border border-slate-700/80 text-[10px] font-medium text-amber-300/90 whitespace-nowrap">
-            Coming soon
-          </span>
+        <div class="flex items-center gap-3 flex-shrink-0">
+          <span class="text-[10px] font-mono text-slate-500">${ch.dur}</span>
+          <div class="w-7 h-7 rounded-full bg-slate-800 group-hover:bg-amber-500 group-hover:text-slate-950 text-slate-300 flex items-center justify-center transition-all">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </div>
         </div>
       `;
       playlistContainer.appendChild(item);
     });
+
+    function trackAudioPlay(trackLabel) {
+      if (window.umami && typeof window.umami.track === 'function') {
+        window.umami.track('audio-play', { book: 'det-forkerte-hjem', track: trackLabel });
+      }
+    }
+
+    function playSpecial(mode) {
+      playingSpecial = true;
+      currentTrackIdx = -1;
+      document.querySelectorAll('.track-card').forEach(el => el.classList.remove('border-amber-500/50', 'bg-nordic-800'));
+      if (mode === 'story') {
+        playerTitle.textContent = "Det forkerte hjem: Story Only Edition";
+        totalDurationEl.textContent = "55:24";
+        audio.src = "det_forkerte_hjem_full_story.mp3";
+      } else {
+        playerTitle.textContent = "Det forkerte hjem: Complete Edition (Story & Vocab Drills)";
+        totalDurationEl.textContent = "79:32";
+        audio.src = "det_forkerte_hjem_complete_edition.mp3";
+      }
+      audio.playbackRate = speeds[speedIdx];
+      trackAudioPlay(mode);
+      audio.play().then(() => updatePlayState(true)).catch(() => updatePlayState(false));
+    }
+
+    function playTrack(chapterNum) {
+      playingSpecial = false;
+      currentTrackIdx = chapterNum - 1;
+      const ch = chapters[currentTrackIdx];
+
+      playerTitle.textContent = ch.title;
+      totalDurationEl.textContent = ch.dur;
+
+      document.querySelectorAll('.track-card').forEach(el => el.classList.remove('border-amber-500/50', 'bg-nordic-800'));
+      const activeEl = document.getElementById(`track-item-${ch.id}`);
+      if (activeEl) activeEl.classList.add('border-amber-500/50', 'bg-nordic-800');
+
+      audio.src = `chapter_${String(chapterNum).padStart(2, '0')}.mp3`;
+      audio.playbackRate = speeds[speedIdx];
+      trackAudioPlay(`chapter-${chapterNum}`);
+      audio.play().then(() => updatePlayState(true)).catch(() => updatePlayState(false));
+    }
+
+    function togglePlay() {
+      if (audio.paused) {
+        if (!audio.src) {
+          playTrack(1);
+        } else {
+          audio.play().then(() => updatePlayState(true)).catch(() => updatePlayState(false));
+        }
+      } else {
+        audio.pause();
+        updatePlayState(false);
+      }
+    }
+
+    function updatePlayState(isPlaying) {
+      if (isPlaying) {
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+      } else {
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+      }
+    }
+
+    function skipTime(secs) {
+      if (audio.duration) {
+        audio.currentTime = Math.max(0, Math.min(audio.duration, audio.currentTime + secs));
+      }
+    }
+
+    function cycleSpeed() {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      const newSpeed = speeds[speedIdx];
+      audio.playbackRate = newSpeed;
+      speedBtn.textContent = newSpeed + 'x';
+    }
+
+    audio.ontimeupdate = () => {
+      if (audio.duration) {
+        const pct = (audio.currentTime / audio.duration) * 100;
+        seekBar.value = pct;
+        const curM = Math.floor(audio.currentTime / 60);
+        const curS = Math.floor(audio.currentTime % 60);
+        currentTimeEl.textContent = `${curM}:${String(curS).padStart(2, '0')}`;
+      }
+    };
+
+    audio.onended = () => {
+      if (!playingSpecial && currentTrackIdx >= 0 && currentTrackIdx < chapters.length - 1) {
+        playTrack(currentTrackIdx + 2);
+      } else {
+        updatePlayState(false);
+      }
+    };
+
+    seekBar.oninput = () => {
+      if (audio.duration) {
+        audio.currentTime = (seekBar.value / 100) * audio.duration;
+      }
+    };
   </script>
   <script src="/js/amazon-router.js"></script>
 </body>
