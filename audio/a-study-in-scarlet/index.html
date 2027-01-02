@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>En studie i rødt (A Study in Scarlet) — Free Danish Audio Companion | Izaline Book Collection</title>
-  <meta name="description" content="Free chapter-by-chapter Danish companion audio for En studie i rødt (Arthur Conan Doyle's A Study in Scarlet) from Izaline Book Collection.">
+  <meta name="description" content="Stream all 37 free chapters (4h 33m) of En studie i rødt — Arthur Conan Doyle's first Sherlock Holmes novel in clear upper-intermediate Danish (B1+) from Izaline Book Collection.">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -38,7 +38,7 @@
   </style>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="88ba941c-6caf-44af-8091-10afe6b6e64d"></script>
 </head>
-<body class="bg-nordic-950 text-slate-100 antialiased min-h-screen pb-16">
+<body class="bg-nordic-950 text-slate-100 antialiased min-h-screen pb-32">
 
   <!-- Top Navigation Bar -->
   <header class="border-b border-slate-800 bg-nordic-900/90 backdrop-blur-md sticky top-0 z-40">
@@ -72,87 +72,682 @@
   <!-- Main Content Container -->
   <main class="max-w-3xl mx-auto px-4 pt-8 space-y-8">
 
-    <!-- Coming Soon Launch Banner -->
-    <div class="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-amber-500/15 via-amber-500/10 to-nordic-900 border border-amber-500/40 shadow-lg shadow-amber-500/5">
-      <div class="flex items-start gap-3.5">
-        <div class="w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-300 flex items-center justify-center flex-shrink-0 mt-0.5">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/>
-          </svg>
-        </div>
-        <div class="space-y-1">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="text-xs sm:text-sm font-bold text-amber-300 tracking-wide uppercase">Audio Companion Coming Soon</span>
-            <span class="px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-500/30 text-[10px] font-semibold text-amber-200">In Production</span>
-          </div>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            The complete chapter-by-chapter Danish audiobook for <em class="text-white">En studie i rødt</em> (Arthur Conan Doyle's debut Sherlock Holmes novel) is currently in production and will stream free right here on launch. Bookmark this page—no app or login required.
-          </p>
-        </div>
-      </div>
-    </div>
-
     <!-- Hero / Album Header -->
     <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6 p-6 rounded-2xl bg-nordic-900 border border-slate-800 shadow-xl">
       <!-- Real Cover Artwork -->
-      <div class="w-32 sm:w-40 aspect-[1/1.5] rounded-xl overflow-hidden shadow-2xl border border-slate-700 bg-nordic-800 flex-shrink-0">
+      <div class="w-32 sm:w-40 aspect-[1/1.5] rounded-xl overflow-hidden shadow-2xl border border-amber-500/30 bg-nordic-800 flex-shrink-0">
         <img src="/images/cover_a_study_in_scarlet.jpg" alt="En studie i rødt — Sherlock Holmes Graded Reader Cover" class="w-full h-full object-cover">
       </div>
 
       <!-- Album Info -->
       <div class="space-y-3 text-center sm:text-left flex-grow">
-        <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-[11px] font-medium">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
-          Classic Literature in Graded Danish • Upper-Intermediate (B1+)
+        <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-[11px] font-medium">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          Official Audio Companion • Upper-Intermediate (B1+) • 37 Units (4h 33m)
         </div>
         <h1 class="text-2xl sm:text-3xl font-bold font-cinzel text-white">En studie i rødt</h1>
         <p class="text-xs text-amber-300/90 font-medium">A Study in Scarlet • Arthur Conan Doyle (1887)</p>
         <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
-          Unabridged Danish adaptation of the very first Sherlock Holmes mystery, narrated in clear, measured Standard Danish (<em>rigsdansk</em>) tailored for smooth listening and reading flow.
+          Complete unabridged Danish companion audiobook for the first Sherlock Holmes mystery, narrated in warm, measured Standard Danish (<em>rigsdansk</em>) calibrated for smooth read-along comprehension.
         </p>
 
         <!-- Actions -->
         <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 pt-2">
-          <a href="/#waitlist-form" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs flex items-center gap-1.5 shadow-lg shadow-amber-500/20 transition-all">
-            <span>Get Notified on Launch</span>
-          </a>
-          <a href="/audio/" class="px-3.5 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-white font-medium text-xs flex items-center gap-1.5 transition-all">
+          <button id="primary-play-btn" onclick="resumeOrStart()" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs flex items-center gap-2 shadow-lg shadow-amber-500/20 transition-all">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <span id="primary-play-label">Start from Unit 1</span>
+          </button>
+          <button onclick="playTrack(19)" class="px-3.5 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-white font-medium text-xs flex items-center gap-1.5 transition-all">
             <span>🎧</span>
-            <span>All Audio Companions</span>
+            <span>Jump to Part II</span>
+          </button>
+          <a href="https://www.amazon.com/dp/B0HYPH33YC" data-amazon-asin="B0HYPH33YC" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/30 text-amber-300 font-semibold text-xs flex items-center gap-1.5 transition-all">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+            <span>Kindle eBook (€2.99)</span>
           </a>
         </div>
       </div>
     </div>
 
-    <!-- Edition Structure Preview -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-      <div class="p-5 rounded-2xl bg-nordic-900/70 border border-slate-800 space-y-2">
-        <div class="text-[11px] uppercase tracking-widest text-amber-400 font-semibold">Part I</div>
-        <h2 class="text-base font-bold text-white">Uddrag af dr. John H. Watsons erindringer</h2>
-        <p class="text-xs text-slate-400 leading-relaxed">
-          Dr. Watson returns to Victorian London, moves into 221B Baker Street with the eccentric Sherlock Holmes, and enters the Lauriston Gardens murder investigation.
-        </p>
+    <!-- Audio Explainer Box -->
+    <div class="p-4 rounded-xl bg-nordic-900/60 border border-slate-800 text-xs text-slate-300 space-y-2">
+      <div class="font-semibold text-amber-400 flex items-center gap-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        <span>About this Companion Audiobook:</span>
       </div>
-      <div class="p-5 rounded-2xl bg-nordic-900/70 border border-slate-800 space-y-2">
-        <div class="text-[11px] uppercase tracking-widest text-amber-400 font-semibold">Part II</div>
-        <h2 class="text-base font-bold text-white">De helliges land</h2>
-        <p class="text-xs text-slate-400 leading-relaxed">
-          The story travels across the American frontier to uncover the decades-old tragedy behind the crime—before returning to Baker Street for Holmes's final revelation.
-        </p>
+      <p class="text-slate-400 leading-relaxed">
+        Every track matches its reading unit in the eBook word-for-word across all 37 units (4 hours 33 minutes total). Default playback (1.0x) is already calibrated at a calm, clear B1+ pace (~136 WPM)—use the speed button in the bottom player (1.0x, 0.9x, 0.8x, 1.15x) to fine-tune it. Your browser remembers your last played unit automatically.
+      </p>
+    </div>
+
+    <!-- Part Filter Tabs -->
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <h2 class="text-xs uppercase tracking-widest text-slate-400 font-semibold px-1">Complete Tracklist (37 Reading Units)</h2>
+      <div class="inline-flex rounded-xl bg-nordic-900 border border-slate-800 p-1 text-xs">
+        <button id="filter-all" onclick="setPartFilter('all')" class="part-tab px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold transition-all">All (37)</button>
+        <button id="filter-1" onclick="setPartFilter(1)" class="part-tab px-3 py-1.5 rounded-lg text-slate-300 hover:text-white font-medium transition-all">Part I (1–18)</button>
+        <button id="filter-2" onclick="setPartFilter(2)" class="part-tab px-3 py-1.5 rounded-lg text-slate-300 hover:text-white font-medium transition-all">Part II (19–37)</button>
       </div>
     </div>
 
-    <!-- Footer -->
-    <footer class="pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
-      <div>© 2027 Izaline Book Collection • Copenhagen, Denmark</div>
-      <div class="flex items-center gap-4">
-        <a href="/" class="hover:text-slate-300 transition-colors">Home</a>
-        <a href="/audio/" class="hover:text-slate-300 transition-colors">All Audio</a>
-        <a href="/privacy.html" class="hover:text-slate-300 transition-colors">Privacy</a>
-        <a href="mailto:contact@izaline.eu" class="hover:text-slate-300 transition-colors">contact@izaline.eu</a>
+    <!-- Tracklist -->
+    <div class="space-y-6" id="playlist">
+      <!-- Track sections populated dynamically via JS -->
+    </div>
+
+    <!-- Library Navigation Card -->
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 p-5 rounded-2xl bg-nordic-900/80 border border-slate-800">
+      <div class="text-center sm:text-left space-y-1">
+        <div class="text-[11px] uppercase tracking-widest text-amber-400 font-semibold">Izaline Audio Library</div>
+        <div class="text-sm font-bold text-white">Explore more Danish graded readers with free audio</div>
+        <p class="text-xs text-slate-400">Browse the <em>Hvem er jeg?</em> Copenhagen mystery series and upcoming classics.</p>
       </div>
-    </footer>
+      <div class="flex flex-wrap justify-center gap-2.5 flex-shrink-0">
+        <a href="/audio/" class="px-3.5 py-2 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs transition-all">
+          All Audio Books
+        </a>
+        <a href="/#waitlist-form" class="px-3.5 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 font-semibold text-xs transition-all">
+          Next Classic Alerts →
+        </a>
+      </div>
+    </div>
 
   </main>
+
+  <!-- Sticky Bottom Audio Player Bar -->
+  <div class="fixed bottom-0 inset-x-0 bg-nordic-900/95 backdrop-blur-md border-t border-slate-800 z-50 p-3 sm:p-4 shadow-2xl">
+    <div class="max-w-3xl mx-auto flex flex-col gap-2">
+
+      <!-- Progress Bar & Time -->
+      <div class="flex items-center gap-3 text-[11px] text-slate-400 font-mono">
+        <span id="current-time">0:00</span>
+        <input type="range" id="seek-bar" value="0" min="0" max="100" class="flex-grow h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-amber-500">
+        <span id="total-duration">7:18</span>
+      </div>
+
+      <!-- Controls Row -->
+      <div class="flex items-center justify-between gap-4">
+        <!-- Track Info -->
+        <div class="truncate flex-grow sm:flex-grow-0 sm:w-1/3">
+          <div id="player-title" class="text-xs font-bold text-white truncate">Kapitel 1: Hr. Sherlock Holmes (1/2)</div>
+          <div id="player-subtitle" class="text-[10px] text-slate-400 truncate">Chapter 1: Mr. Sherlock Holmes — Part 1 of 2</div>
+        </div>
+
+        <!-- Center Buttons -->
+        <div class="flex items-center gap-3">
+          <!-- Skip -15s -->
+          <button onclick="skipTime(-15)" class="p-2 text-slate-400 hover:text-white transition-colors" title="15 seconds back">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0019 16V8a1 1 0 00-1.6-.8l-5.334 4zM4.066 11.2a1 1 0 000 1.6l5.334 4A1 1 0 0011 16V8a1 1 0 00-1.6-.8l-5.334 4z"/></svg>
+          </button>
+
+          <!-- Play/Pause Button -->
+          <button id="play-btn" onclick="togglePlay()" class="w-11 h-11 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 flex items-center justify-center shadow-lg shadow-amber-500/25 transition-all">
+            <svg id="play-icon" class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <svg id="pause-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+          </button>
+
+          <!-- Skip +15s -->
+          <button onclick="skipTime(15)" class="p-2 text-slate-400 hover:text-white transition-colors" title="15 seconds forward">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.933 12.8a1 1 0 000-1.6L6.6 7.2A1 1 0 005 8v8a1 1 0 001.6.8l5.333-4zM19.933 12.8a1 1 0 000-1.6l-5.333-4A1 1 0 0013 8v8a1 1 0 001.6.8l5.333-4z"/></svg>
+          </button>
+        </div>
+
+        <!-- Right Side: Speed Selector -->
+        <div class="flex items-center justify-end sm:w-1/3">
+          <button id="speed-btn" onclick="cycleSpeed()" class="px-2.5 py-1 rounded-lg bg-nordic-800 border border-slate-700 text-[11px] font-mono text-amber-400 hover:border-amber-500 transition-all" title="Adjust playback speed">
+            1.0x
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Audio Element -->
+  <audio id="audio-engine" preload="metadata" crossorigin="anonymous"></audio>
+
+  <script>
+    const AUDIO_BASE_URL = "https://media.izaline-studios.workers.dev/audio/a-study-in-scarlet";
+    const STORAGE_KEY = "izaline_scarlet_last_unit";
+    const partHeaders = {
+      1: { da: "Del 1: Uddrag af dr. John H. Watsons erindringer", en: "Part I: Being a Reprint from the Reminiscences of John H. Watson, M.D. (Units 1–18)" },
+      2: { da: "Del 2: De helliges land", en: "Part II: The Country of the Saints (Units 19–37)" }
+    };
+    const chapters = [
+  {
+    "id": 1,
+    "uid": "01",
+    "part": 1,
+    "title": "Kapitel 1: Hr. Sherlock Holmes (1/2)",
+    "subtitle": "Chapter 1: Mr. Sherlock Holmes — Part 1 of 2",
+    "dur": "7:18",
+    "file": "unit-01.mp3"
+  },
+  {
+    "id": 2,
+    "uid": "02",
+    "part": 1,
+    "title": "Kapitel 1: Hr. Sherlock Holmes (2/2)",
+    "subtitle": "Chapter 1: Mr. Sherlock Holmes — Part 2 of 2",
+    "dur": "10:03",
+    "file": "unit-02.mp3"
+  },
+  {
+    "id": 3,
+    "uid": "03",
+    "part": 1,
+    "title": "Kapitel 2: Deduktionens videnskab (1/3)",
+    "subtitle": "Chapter 2: The Science of Deduction — Part 1 of 3",
+    "dur": "8:30",
+    "file": "unit-03.mp3"
+  },
+  {
+    "id": 4,
+    "uid": "04",
+    "part": 1,
+    "title": "Kapitel 2: Deduktionens videnskab (2/3)",
+    "subtitle": "Chapter 2: The Science of Deduction — Part 2 of 3",
+    "dur": "7:22",
+    "file": "unit-04.mp3"
+  },
+  {
+    "id": 5,
+    "uid": "05",
+    "part": 1,
+    "title": "Kapitel 2: Deduktionens videnskab (3/3)",
+    "subtitle": "Chapter 2: The Science of Deduction — Part 3 of 3",
+    "dur": "5:08",
+    "file": "unit-05.mp3"
+  },
+  {
+    "id": 6,
+    "uid": "06",
+    "part": 1,
+    "title": "Kapitel 3: Mysteriet i Lauriston Gardens (1/3)",
+    "subtitle": "Chapter 3: The Lauriston Gardens Mystery — Part 1 of 3",
+    "dur": "8:21",
+    "file": "unit-06.mp3"
+  },
+  {
+    "id": 7,
+    "uid": "07",
+    "part": 1,
+    "title": "Kapitel 3: Mysteriet i Lauriston Gardens (2/3)",
+    "subtitle": "Chapter 3: The Lauriston Gardens Mystery — Part 2 of 3",
+    "dur": "8:11",
+    "file": "unit-07.mp3"
+  },
+  {
+    "id": 8,
+    "uid": "08",
+    "part": 1,
+    "title": "Kapitel 3: Mysteriet i Lauriston Gardens (3/3)",
+    "subtitle": "Chapter 3: The Lauriston Gardens Mystery — Part 3 of 3",
+    "dur": "7:21",
+    "file": "unit-08.mp3"
+  },
+  {
+    "id": 9,
+    "uid": "09",
+    "part": 1,
+    "title": "Kapitel 4: Hvad John Rance havde at fortælle (1/2)",
+    "subtitle": "Chapter 4: What John Rance Had to Tell — Part 1 of 2",
+    "dur": "7:31",
+    "file": "unit-09.mp3"
+  },
+  {
+    "id": 10,
+    "uid": "10",
+    "part": 1,
+    "title": "Kapitel 4: Hvad John Rance havde at fortælle (2/2)",
+    "subtitle": "Chapter 4: What John Rance Had to Tell — Part 2 of 2",
+    "dur": "8:09",
+    "file": "unit-10.mp3"
+  },
+  {
+    "id": 11,
+    "uid": "11",
+    "part": 1,
+    "title": "Kapitel 5: Vores annonce bringer en gæst (1/2)",
+    "subtitle": "Chapter 5: Our Advertisement Brings a Visitor — Part 1 of 2",
+    "dur": "7:50",
+    "file": "unit-11.mp3"
+  },
+  {
+    "id": 12,
+    "uid": "12",
+    "part": 1,
+    "title": "Kapitel 5: Vores annonce bringer en gæst (2/2)",
+    "subtitle": "Chapter 5: Our Advertisement Brings a Visitor — Part 2 of 2",
+    "dur": "7:44",
+    "file": "unit-12.mp3"
+  },
+  {
+    "id": 13,
+    "uid": "13",
+    "part": 1,
+    "title": "Kapitel 6: Tobias Gregson viser, hvad han kan (1/3)",
+    "subtitle": "Chapter 6: Tobias Gregson Shows What He Can Do — Part 1 of 3",
+    "dur": "7:44",
+    "file": "unit-13.mp3"
+  },
+  {
+    "id": 14,
+    "uid": "14",
+    "part": 1,
+    "title": "Kapitel 6: Tobias Gregson viser, hvad han kan (2/3)",
+    "subtitle": "Chapter 6: Tobias Gregson Shows What He Can Do — Part 2 of 3",
+    "dur": "8:38",
+    "file": "unit-14.mp3"
+  },
+  {
+    "id": 15,
+    "uid": "15",
+    "part": 1,
+    "title": "Kapitel 6: Tobias Gregson viser, hvad han kan (3/3)",
+    "subtitle": "Chapter 6: Tobias Gregson Shows What He Can Do — Part 3 of 3",
+    "dur": "4:41",
+    "file": "unit-15.mp3"
+  },
+  {
+    "id": 16,
+    "uid": "16",
+    "part": 1,
+    "title": "Kapitel 7: Lys i mørket (1/3)",
+    "subtitle": "Chapter 7: Light in the Darkness — Part 1 of 3",
+    "dur": "8:11",
+    "file": "unit-16.mp3"
+  },
+  {
+    "id": 17,
+    "uid": "17",
+    "part": 1,
+    "title": "Kapitel 7: Lys i mørket (2/3)",
+    "subtitle": "Chapter 7: Light in the Darkness — Part 2 of 3",
+    "dur": "8:16",
+    "file": "unit-17.mp3"
+  },
+  {
+    "id": 18,
+    "uid": "18",
+    "part": 1,
+    "title": "Kapitel 7: Lys i mørket (3/3)",
+    "subtitle": "Chapter 7: Light in the Darkness — Part 3 of 3",
+    "dur": "3:58",
+    "file": "unit-18.mp3"
+  },
+  {
+    "id": 19,
+    "uid": "19",
+    "part": 2,
+    "title": "Kapitel 1: På den store alkalislette (1/3)",
+    "subtitle": "Chapter 1: On the Great Alkali Plain — Part 1 of 3",
+    "dur": "8:00",
+    "file": "unit-19.mp3"
+  },
+  {
+    "id": 20,
+    "uid": "20",
+    "part": 2,
+    "title": "Kapitel 1: På den store alkalislette (2/3)",
+    "subtitle": "Chapter 1: On the Great Alkali Plain — Part 2 of 3",
+    "dur": "8:19",
+    "file": "unit-20.mp3"
+  },
+  {
+    "id": 21,
+    "uid": "21",
+    "part": 2,
+    "title": "Kapitel 1: På den store alkalislette (3/3)",
+    "subtitle": "Chapter 1: On the Great Alkali Plain — Part 3 of 3",
+    "dur": "6:16",
+    "file": "unit-21.mp3"
+  },
+  {
+    "id": 22,
+    "uid": "22",
+    "part": 2,
+    "title": "Kapitel 2: Blomsten fra Utah (1/2)",
+    "subtitle": "Chapter 2: The Flower of Utah — Part 1 of 2",
+    "dur": "7:25",
+    "file": "unit-22.mp3"
+  },
+  {
+    "id": 23,
+    "uid": "23",
+    "part": 2,
+    "title": "Kapitel 2: Blomsten fra Utah (2/2)",
+    "subtitle": "Chapter 2: The Flower of Utah — Part 2 of 2",
+    "dur": "9:33",
+    "file": "unit-23.mp3"
+  },
+  {
+    "id": 24,
+    "uid": "24",
+    "part": 2,
+    "title": "Kapitel 3: John Ferrier taler med profeten (1/2)",
+    "subtitle": "Chapter 3: John Ferrier Talks with the Prophet — Part 1 of 2",
+    "dur": "8:28",
+    "file": "unit-24.mp3"
+  },
+  {
+    "id": 25,
+    "uid": "25",
+    "part": 2,
+    "title": "Kapitel 3: John Ferrier taler med profeten (2/2)",
+    "subtitle": "Chapter 3: John Ferrier Talks with the Prophet — Part 2 of 2",
+    "dur": "3:43",
+    "file": "unit-25.mp3"
+  },
+  {
+    "id": 26,
+    "uid": "26",
+    "part": 2,
+    "title": "Kapitel 4: En flugt for livet (1/3)",
+    "subtitle": "Chapter 4: A Flight for Life — Part 1 of 3",
+    "dur": "8:35",
+    "file": "unit-26.mp3"
+  },
+  {
+    "id": 27,
+    "uid": "27",
+    "part": 2,
+    "title": "Kapitel 4: En flugt for livet (2/3)",
+    "subtitle": "Chapter 4: A Flight for Life — Part 2 of 3",
+    "dur": "8:45",
+    "file": "unit-27.mp3"
+  },
+  {
+    "id": 28,
+    "uid": "28",
+    "part": 2,
+    "title": "Kapitel 4: En flugt for livet (3/3)",
+    "subtitle": "Chapter 4: A Flight for Life — Part 3 of 3",
+    "dur": "5:20",
+    "file": "unit-28.mp3"
+  },
+  {
+    "id": 29,
+    "uid": "29",
+    "part": 2,
+    "title": "Kapitel 5: Hævnens engle (1/3)",
+    "subtitle": "Chapter 5: The Avenging Angels — Part 1 of 3",
+    "dur": "7:40",
+    "file": "unit-29.mp3"
+  },
+  {
+    "id": 30,
+    "uid": "30",
+    "part": 2,
+    "title": "Kapitel 5: Hævnens engle (2/3)",
+    "subtitle": "Chapter 5: The Avenging Angels — Part 2 of 3",
+    "dur": "8:16",
+    "file": "unit-30.mp3"
+  },
+  {
+    "id": 31,
+    "uid": "31",
+    "part": 2,
+    "title": "Kapitel 5: Hævnens engle (3/3)",
+    "subtitle": "Chapter 5: The Avenging Angels — Part 3 of 3",
+    "dur": "6:21",
+    "file": "unit-31.mp3"
+  },
+  {
+    "id": 32,
+    "uid": "32",
+    "part": 2,
+    "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (1/4)",
+    "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 1 of 4",
+    "dur": "7:53",
+    "file": "unit-32.mp3"
+  },
+  {
+    "id": 33,
+    "uid": "33",
+    "part": 2,
+    "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (2/4)",
+    "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 2 of 4",
+    "dur": "7:23",
+    "file": "unit-33.mp3"
+  },
+  {
+    "id": 34,
+    "uid": "34",
+    "part": 2,
+    "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (3/4)",
+    "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 3 of 4",
+    "dur": "8:12",
+    "file": "unit-34.mp3"
+  },
+  {
+    "id": 35,
+    "uid": "35",
+    "part": 2,
+    "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (4/4)",
+    "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 4 of 4",
+    "dur": "4:20",
+    "file": "unit-35.mp3"
+  },
+  {
+    "id": 36,
+    "uid": "36",
+    "part": 2,
+    "title": "Kapitel 7: Slutningen (1/2)",
+    "subtitle": "Chapter 7: The Conclusion — Part 1 of 2",
+    "dur": "8:04",
+    "file": "unit-36.mp3"
+  },
+  {
+    "id": 37,
+    "uid": "37",
+    "part": 2,
+    "title": "Kapitel 7: Slutningen (2/2)",
+    "subtitle": "Chapter 7: The Conclusion — Part 2 of 2",
+    "dur": "5:16",
+    "file": "unit-37.mp3"
+  }
+];
+
+    let currentTrackIdx = -1;
+    let activeFilter = 'all';
+    const speeds = [1.0, 0.9, 0.8, 1.15];
+    let speedIdx = 0;
+
+    const audio = document.getElementById('audio-engine');
+    const playIcon = document.getElementById('play-icon');
+    const pauseIcon = document.getElementById('pause-icon');
+    const seekBar = document.getElementById('seek-bar');
+    const currentTimeEl = document.getElementById('current-time');
+    const totalDurationEl = document.getElementById('total-duration');
+    const playerTitle = document.getElementById('player-title');
+    const playerSubtitle = document.getElementById('player-subtitle');
+    const speedBtn = document.getElementById('speed-btn');
+    const playlistContainer = document.getElementById('playlist');
+    const primaryPlayLabel = document.getElementById('primary-play-label');
+
+    function getSavedUnit() {
+      try {
+        const v = parseInt(localStorage.getItem(STORAGE_KEY) || '', 10);
+        return (v >= 1 && v <= chapters.length) ? v : null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function saveUnit(id) {
+      try { localStorage.setItem(STORAGE_KEY, String(id)); } catch (e) {}
+    }
+
+    function renderPlaylist() {
+      playlistContainer.innerHTML = '';
+      const partsToShow = activeFilter === 'all' ? [1, 2] : [activeFilter];
+      partsToShow.forEach((pNum) => {
+        const section = document.createElement('div');
+        section.className = 'space-y-2.5';
+        const hdr = partHeaders[pNum];
+        const headerEl = document.createElement('div');
+        headerEl.className = 'px-1 pt-2 border-b border-slate-800/80 pb-2';
+        headerEl.innerHTML = `
+          <div class="text-sm font-cinzel font-bold text-amber-300">${hdr.da}</div>
+          <div class="text-[11px] text-slate-400">${hdr.en}</div>
+        `;
+        section.appendChild(headerEl);
+
+        const listEl = document.createElement('div');
+        listEl.className = 'space-y-2';
+        chapters.filter((c) => c.part === pNum).forEach((ch) => {
+          const isCurrent = currentTrackIdx === ch.id - 1;
+          const item = document.createElement('div');
+          item.id = `track-item-${ch.id}`;
+          item.className = 'track-card p-3.5 sm:p-4 rounded-xl bg-nordic-900 border transition-all flex items-center justify-between gap-4 cursor-pointer group ' +
+            (isCurrent ? 'border-amber-500/50 bg-nordic-800' : 'border-slate-800/80 hover:border-slate-700');
+          item.onclick = () => playTrack(ch.id);
+          item.innerHTML = `
+            <div class="flex items-center gap-3.5 min-w-0">
+              <div class="w-8 h-8 rounded-lg bg-nordic-800 border border-slate-700 text-slate-400 group-hover:text-amber-400 group-hover:border-amber-500/40 flex items-center justify-center text-xs font-bold flex-shrink-0 transition-colors">
+                ${ch.uid}
+              </div>
+              <div class="min-w-0">
+                <div class="text-xs sm:text-sm font-semibold text-white group-hover:text-amber-400 transition-colors truncate">${ch.title}</div>
+                <div class="text-[11px] text-slate-400 truncate">${ch.subtitle}</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 flex-shrink-0">
+              <span class="text-[10px] font-mono text-slate-500">${ch.dur}</span>
+              <div class="w-7 h-7 rounded-full bg-slate-800 group-hover:bg-amber-500 group-hover:text-slate-950 text-slate-300 flex items-center justify-center transition-all">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+            </div>
+          `;
+          listEl.appendChild(item);
+        });
+        section.appendChild(listEl);
+        playlistContainer.appendChild(section);
+      });
+    }
+
+    function setPartFilter(part) {
+      activeFilter = part;
+      document.querySelectorAll('.part-tab').forEach((btn) => {
+        btn.className = 'part-tab px-3 py-1.5 rounded-lg text-slate-300 hover:text-white font-medium transition-all';
+      });
+      const activeBtn = document.getElementById(part === 'all' ? 'filter-all' : `filter-${part}`);
+      if (activeBtn) {
+        activeBtn.className = 'part-tab px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-bold transition-all';
+      }
+      renderPlaylist();
+    }
+
+    function trackAudioPlay(trackLabel) {
+      if (window.umami && typeof window.umami.track === 'function') {
+        window.umami.track('audio-play', { book: 'a-study-in-scarlet', track: trackLabel });
+      }
+    }
+
+    function playTrack(unitNum) {
+      currentTrackIdx = unitNum - 1;
+      const ch = chapters[currentTrackIdx];
+      if (!ch) return;
+
+      saveUnit(ch.id);
+      primaryPlayLabel.textContent = `Resume Unit ${ch.id}`;
+      playerTitle.textContent = ch.title;
+      playerSubtitle.textContent = ch.subtitle;
+      totalDurationEl.textContent = ch.dur;
+
+      if (activeFilter !== 'all' && activeFilter !== ch.part) {
+        setPartFilter(ch.part);
+      } else {
+        document.querySelectorAll('.track-card').forEach((el) => el.classList.remove('border-amber-500/50', 'bg-nordic-800'));
+        const activeEl = document.getElementById(`track-item-${ch.id}`);
+        if (activeEl) {
+          activeEl.classList.add('border-amber-500/50', 'bg-nordic-800');
+        }
+      }
+
+      audio.src = `${AUDIO_BASE_URL}/${ch.file}`;
+      audio.playbackRate = speeds[speedIdx];
+      trackAudioPlay(`unit-${ch.uid}`);
+      audio.play().then(() => updatePlayState(true)).catch(() => updatePlayState(false));
+    }
+
+    function resumeOrStart() {
+      const saved = getSavedUnit();
+      playTrack(saved || 1);
+    }
+
+    function togglePlay() {
+      if (audio.paused) {
+        if (!audio.src) {
+          resumeOrStart();
+        } else {
+          audio.play().then(() => updatePlayState(true)).catch(() => updatePlayState(false));
+        }
+      } else {
+        audio.pause();
+        updatePlayState(false);
+      }
+    }
+
+    function updatePlayState(isPlaying) {
+      if (isPlaying) {
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+      } else {
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+      }
+    }
+
+    function skipTime(secs) {
+      if (audio.duration) {
+        audio.currentTime = Math.max(0, Math.min(audio.duration, audio.currentTime + secs));
+      }
+    }
+
+    function cycleSpeed() {
+      speedIdx = (speedIdx + 1) % speeds.length;
+      const newSpeed = speeds[speedIdx];
+      audio.playbackRate = newSpeed;
+      speedBtn.textContent = newSpeed + 'x';
+    }
+
+    audio.ontimeupdate = () => {
+      if (audio.duration) {
+        const pct = (audio.currentTime / audio.duration) * 100;
+        seekBar.value = pct;
+        const curM = Math.floor(audio.currentTime / 60);
+        const curS = Math.floor(audio.currentTime % 60);
+        currentTimeEl.textContent = `${curM}:${String(curS).padStart(2, '0')}`;
+      }
+    };
+
+    audio.onended = () => {
+      if (currentTrackIdx >= 0 && currentTrackIdx < chapters.length - 1) {
+        playTrack(currentTrackIdx + 2);
+      } else {
+        updatePlayState(false);
+      }
+    };
+
+    seekBar.oninput = () => {
+      if (audio.duration) {
+        audio.currentTime = (seekBar.value / 100) * audio.duration;
+      }
+    };
+
+    // Initialize playlist and resume badge if returning visitor
+    const savedInitial = getSavedUnit();
+    if (savedInitial && savedInitial > 1) {
+      primaryPlayLabel.textContent = `Resume Unit ${savedInitial}`;
+      const savedCh = chapters[savedInitial - 1];
+      playerTitle.textContent = savedCh.title;
+      playerSubtitle.textContent = savedCh.subtitle;
+      totalDurationEl.textContent = savedCh.dur;
+    }
+    renderPlaylist();
+  </script>
+  <script src="/js/amazon-router.js"></script>
 </body>
 </html>
