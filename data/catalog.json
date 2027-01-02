@@ -3,7 +3,7 @@
     "name": "Izaline Book Collection",
     "short_name": "Izaline",
     "base_url": "https://izaline.eu",
-    "media_base_url": "https://media.izaline-studios.workers.dev",
+    "media_base_url": "https://media.izaline.eu",
     "umami_website_id": "88ba941c-6caf-44af-8091-10afe6b6e64d",
     "formspree_endpoint": "https://formspree.io/f/xljbkbny",
     "contact_email": "contact@izaline.eu",

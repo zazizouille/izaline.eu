@@ -4,7 +4,7 @@ Single source of truth for **https://izaline.eu** (GitHub Pages from `git@github
 
 ## Core Architecture
 - `data/catalog.json` — Single source of truth for all books, editions (`en`, future `de`/`fr`), ASINs, level badges, previews, and cross-sell links.
-- `data/audio/<slug>.json` — Normalized track manifests pointing to Cloudflare R2 (`media.izaline-studios.workers.dev/audio/<slug>/`, ready for `media.izaline.eu`).
+- `data/audio/<slug>.json` — Normalized track manifests pointing to Cloudflare R2 (`https://media.izaline.eu/audio/<slug>/`).
 - `data/words_catalog.json` — Cleaned 300-word core Danish dataset.
 - `scripts/site_partials.py` — Shared `<head>` (compiled CSS, self-hosted fonts, CSP, OG/canonical, favicons), unified responsive header/mobile drawer, footer, Store Switcher, inline signup card, and auto-discovered `sitemap.xml`.
 - `scripts/build_site.py` — Builds `index.html`, `/audio/`, `/audio/<slug>/`, `/books/<book_slug>/`, `/privacy.html`, `/404.html`, and `sitemap.xml`.
