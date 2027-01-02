@@ -51,6 +51,7 @@ class TestIzalineSiteBuild(unittest.TestCase):
             fp = SITE_ROOT / rel
             self.assertTrue(fp.is_file() and fp.stat().st_size > 0, f"Missing or empty: {rel}")
 
+        self.assertTrue((SITE_ROOT / ".nojekyll").is_file(), "Missing .nojekyll (needed for /.well-known/ on GitHub Pages)")
         self.assertFalse((SITE_ROOT / "dist" / "daily_news").exists(), "Staged MP4 reels should not exist in repo")
         self.assertLess((SITE_ROOT / "css" / "site.min.css").stat().st_size, 80_000)
 
