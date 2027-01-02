@@ -1,0 +1,278 @@
+{
+  "site": {
+    "name": "Izaline Book Collection",
+    "short_name": "Izaline",
+    "base_url": "https://izaline.eu",
+    "media_base_url": "https://media.izaline-studios.workers.dev",
+    "umami_website_id": "88ba941c-6caf-44af-8091-10afe6b6e64d",
+    "formspree_endpoint": "https://formspree.io/f/xljbkbny",
+    "contact_email": "contact@izaline.eu",
+    "location": "Copenhagen, Denmark",
+    "dbc_note": "DBC-registered publisher (Dansk Bibliotekscenter, København)",
+    "copyright_year": 2027,
+    "og_image": "/images/og-izaline-catalog.jpg",
+    "social_brand": "@easydanishmysteries",
+    "socials": {
+      "facebook": "https://www.facebook.com/1385044434700051",
+      "instagram": "https://www.instagram.com/easydanishmysteries/",
+      "tiktok": "https://www.tiktok.com/@easydanishmysteries",
+      "youtube": "https://www.youtube.com/@EasyDanishMysteries"
+    }
+  },
+  "books": [
+    {
+      "slug": "vagn-op",
+      "book_slug": "vagn-op",
+      "shelf": "original",
+      "series_name": "Hvem er jeg?",
+      "series_order": 1,
+      "badge": "Book 1 • Start Here",
+      "is_new": false,
+      "status": "live",
+      "danish_title": "Vågn op!",
+      "english_title": "Wake Up!",
+      "author": "Izaline",
+      "original_author": null,
+      "cefr_badge": "A1",
+      "level_pill": "A1 Beginner • ~300 Core Words",
+      "du_module": "Danish School Modul 1–2",
+      "accent": "amber",
+      "chapters_summary": "10 chapters • ~3,150 words",
+      "audio_summary": "10 chapters + 2 full editions (~61m)",
+      "audio_note": "Clear beginner pacing with optional chapter vocabulary drills.",
+      "cover_webp": "/images/cover-vagn-op.webp",
+      "cover_jpg": "/images/cover.jpg",
+      "cover_alt": "Vågn op! — Easy Danish Mystery Book 1 cover",
+      "short_desc": "A woman wakes up alone in Rigshospitalet in Copenhagen with a bandage on her forehead, zero memories, and a brass key stamped 4B hidden in her jacket pocket.",
+      "long_desc": "Written specifically for learners building their first 300 high-frequency Danish words, Vågn op! delivers a real Nordic Noir mystery without textbook dialogues. Every chapter pairs atmospheric storytelling with instant tap-to-translate Kindle glosses, a chapter vocabulary review, and free companion Danish audio.",
+      "highlights": [
+        "Built around ~300 core high-frequency Danish words (matching our Top 300 trainer)",
+        "10 atmospheric Copenhagen mystery chapters (~3,150 Danish words)",
+        "Instant tap-to-translate Kindle glossary + chapter summaries",
+        "Free browser companion audio — 10 chapters, Story-Only, and Full Study Course"
+      ],
+      "editions": {
+        "en": {
+          "label": "English glosses",
+          "asin": "B0HRJF6DF4",
+          "paperback_asin": null
+        }
+      },
+      "book_page_path": "/books/vagn-op/",
+      "audio_page_path": "/audio/vagn-op/",
+      "audio_manifest": "data/audio/vagn-op.json",
+      "preview_track": "audio/vagn-op/chapter_01.mp3",
+      "preview_label": "Ch. 1: Mørke og lys (45s preview)",
+      "cross_sell_slugs": ["det-forkerte-hjem", "a-study-in-scarlet"],
+      "sample_excerpt": {
+        "chapter_title": "Kapitel 1: Mørke og lys",
+        "chapter_subtitle": "Chapter 1: Darkness and Light",
+        "lines": [
+          {
+            "da": "Alt er mørkt. Alt er stille.",
+            "en": "Everything is dark. Everything is quiet.",
+            "glosses": [
+              {"word": "mørkt", "meaning": "dark (neuter)"},
+              {"word": "stille", "meaning": "quiet / still"}
+            ]
+          },
+          {
+            "da": "Langsomt mærker hun sin krop. Sengen under hende er blød, men kold. Luften i rummet er kølig og ren.",
+            "en": "Slowly she feels her body. The bed beneath her is soft, yet cold. The air in the room is cool and clean.",
+            "glosses": [
+              {"word": "mærker", "meaning": "feels / senses"},
+              {"word": "blød", "meaning": "soft"},
+              {"word": "kølig", "meaning": "cool"}
+            ]
+          },
+          {
+            "da": "Hvor er hun? Pludselig gør det ondt. Hovedet. Det gør ondt i hovedet. Meget ondt.",
+            "en": "Where is she? Suddenly it hurts. Her head. Her head hurts. It hurts a lot.",
+            "glosses": [
+              {"word": "pludselig", "meaning": "suddenly"},
+              {"word": "gør det ondt", "meaning": "it hurts"}
+            ]
+          },
+          {
+            "da": "En hånd finder vej op til panden. Fingrene rører ved noget blødt. En bandage. Om hovedet sidder en hvid bandage.",
+            "en": "A hand finds its way up to her forehead. Her fingers touch something soft. A bandage. Around her head sits a white bandage.",
+            "glosses": [
+              {"word": "panden", "meaning": "the forehead"},
+              {"word": "rører ved", "meaning": "touches"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "det-forkerte-hjem",
+      "book_slug": "det-forkerte-hjem",
+      "shelf": "original",
+      "series_name": "Hvem er jeg?",
+      "series_order": 2,
+      "badge": "Book 2 • New Release",
+      "is_new": true,
+      "status": "live",
+      "danish_title": "Det forkerte hjem",
+      "english_title": "The Wrong Home",
+      "author": "Izaline",
+      "original_author": null,
+      "cefr_badge": "A1–A2",
+      "level_pill": "A1–A2 Beginner+ • ~580 Core Words",
+      "du_module": "Danish School Modul 2–3",
+      "accent": "amber",
+      "chapters_summary": "10 chapters • ~6,400 words",
+      "audio_summary": "10 chapters + 2 full editions (~80m)",
+      "audio_note": "Includes 3-step Acoustic Zooming drills (normal pace → slow pace → pause to repeat).",
+      "cover_webp": "/images/cover-det-forkerte-hjem.webp",
+      "cover_jpg": "/images/cover_book_02.jpg",
+      "cover_alt": "Det forkerte hjem — Easy Danish Mystery Book 2 cover",
+      "short_desc": "Freja leaves Rigshospitalet with Lukas, who claims to be her boyfriend—but inside his quiet Østerbro apartment, nothing in the closet, kitchen, or locked desk drawer feels like her life.",
+      "long_desc": "The direct sequel to Vågn op! expands your Danish reading vocabulary from ~300 to ~580 everyday words across 10 longer suspense chapters (~6,400 words). Natural Danish word order (V2), everyday dialogue, tap-to-translate Kindle glosses, and a complete 80-minute free audiobook with Acoustic Zooming pronunciation drills.",
+      "highlights": [
+        "Expands naturally from Book 1's 300 words to ~580 core Danish words",
+        "10 longer suspense chapters (~6,400 words) set in Østerbro & Copenhagen",
+        "Tap-to-translate Kindle glosses + chapter summaries & A–Å glossary",
+        "Free 80-minute companion audio with 3-step Acoustic Zooming drills (normal → slow → repeat)"
+      ],
+      "editions": {
+        "en": {
+          "label": "English glosses",
+          "asin": "B0HYLDTL5C",
+          "paperback_asin": null
+        }
+      },
+      "book_page_path": "/books/det-forkerte-hjem/",
+      "audio_page_path": "/audio/det-forkerte-hjem/",
+      "audio_manifest": "data/audio/det-forkerte-hjem.json",
+      "preview_track": "audio/det-forkerte-hjem/chapter_01.mp3",
+      "preview_label": "Ch. 1: Farvel til værelse 214 (45s preview)",
+      "cross_sell_slugs": ["a-study-in-scarlet", "vagn-op"],
+      "sample_excerpt": {
+        "chapter_title": "Kapitel 1: Farvel til værelse 214",
+        "chapter_subtitle": "Chapter 1: Goodbye to Room 214",
+        "lines": [
+          {
+            "da": "Værelse 214 er helt stille. Freja står ved den åbne dør. Hendes hånd er nede i lommen. Den rører ved den tunge nøgle med mærket 4B.",
+            "en": "Room 214 is completely quiet. Freja stands by the open door. Her hand is down in her pocket. It touches the heavy key marked 4B.",
+            "glosses": [
+              {"word": "lommen", "meaning": "the pocket"},
+              {"word": "tunge", "meaning": "heavy"},
+              {"word": "nøgle", "meaning": "key"}
+            ]
+          },
+          {
+            "da": "Foran hende står Lukas. Han ser på hende med varme, brune øjne, og på sengen ligger de store, røde blomster.",
+            "en": "In front of her stands Lukas. He looks at her with warm brown eyes, and on the bed lie the big red flowers.",
+            "glosses": [
+              {"word": "foran", "meaning": "in front of"},
+              {"word": "blomster", "meaning": "flowers"}
+            ]
+          },
+          {
+            "da": "»Jeg er din kæreste, Freja,« siger Lukas stille. »Jeg tager dig med hjem nu. Du skal sove og have det godt i vores hjem.«",
+            "en": "\"I am your boyfriend, Freja,\" Lukas says quietly. \"I'm taking you home now. You should sleep and feel well in our home.\"",
+            "glosses": [
+              {"word": "kæreste", "meaning": "boyfriend / partner"},
+              {"word": "vores", "meaning": "our"}
+            ]
+          },
+          {
+            "da": "Kan hun stole på ham? Nej, tænker hun. Jeg kan ikke stole på nogen. Nu må hun være meget forsigtig.",
+            "en": "Can she trust him? No, she thinks. I cannot trust anyone. Now she must be very careful.",
+            "glosses": [
+              {"word": "stole på", "meaning": "to trust"},
+              {"word": "forsigtig", "meaning": "careful"}
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "slug": "a-study-in-scarlet",
+      "book_slug": "en-studie-i-roedt",
+      "shelf": "classic",
+      "series_name": "Classic Literature in Graded Danish",
+      "series_order": 1,
+      "badge": "Classic #1 • New Release",
+      "is_new": true,
+      "status": "live",
+      "danish_title": "En studie i rødt",
+      "english_title": "A Study in Scarlet (Sherlock Holmes)",
+      "author": "Sir Arthur Conan Doyle (adapted by Izaline)",
+      "original_author": "Sir Arthur Conan Doyle",
+      "cefr_badge": "B1+",
+      "level_pill": "B1+ Upper-Intermediate • Unabridged Classic",
+      "du_module": "Danish School Modul 3–4 / PD2–PD3",
+      "accent": "emerald",
+      "chapters_summary": "14 unabridged chapters (37 reading units)",
+      "audio_summary": "37 reading units • 4h 33m full audiobook",
+      "audio_note": "Full unabridged Danish narration organized across Part I (Units 1–18) and Part II (Units 19–37).",
+      "cover_webp": "/images/cover-a-study-in-scarlet.webp",
+      "cover_jpg": "/images/cover_a_study_in_scarlet.jpg",
+      "cover_alt": "En studie i rødt — Sherlock Holmes B1+ Danish Graded Reader cover",
+      "short_desc": "The debut Sherlock Holmes novel—adapted unabridged into clear, natural B1+ Danish. Follow Dr. John Watson as he meets Holmes at 221B Baker Street and investigates a chilling London murder.",
+      "long_desc": "Experience 100% of Sir Arthur Conan Doyle's original 1887 mystery without a single cut scene—carefully adapted into fluid, natural B1+ Danish and divided into 37 digestible reading units across all 14 chapters. Includes inline tap-to-translate English glosses, cultural/historical notes, an A–Å Master Glossary, and 4 hours 33 minutes of free narrated Danish companion audio.",
+      "highlights": [
+        "100% unabridged Sherlock Holmes debut novel — all 14 chapters across 37 manageable reading units",
+        "Calibrated for Upper-Intermediate (B1+) learners bridging from easy readers to native Danish fiction",
+        "Inline tap-to-translate English glosses, unit summaries, cultural notes & A–Å Master Glossary",
+        "Free 4h 33m companion audiobook with Part I & Part II filtering and auto-saved progress"
+      ],
+      "editions": {
+        "en": {
+          "label": "English glosses",
+          "asin": "B0HYPH33YC",
+          "paperback_asin": null
+        }
+      },
+      "book_page_path": "/books/en-studie-i-roedt/",
+      "audio_page_path": "/audio/a-study-in-scarlet/",
+      "audio_manifest": "data/audio/a-study-in-scarlet.json",
+      "preview_track": "audio/a-study-in-scarlet/unit-01.mp3",
+      "preview_label": "Unit 1: Hr. Sherlock Holmes (45s preview)",
+      "cross_sell_slugs": ["vagn-op", "det-forkerte-hjem"],
+      "sample_excerpt": {
+        "chapter_title": "Kapitel 1: Hr. Sherlock Holmes (Del 1)",
+        "chapter_subtitle": "Chapter 1: Mr. Sherlock Holmes — Unit 1",
+        "lines": [
+          {
+            "da": "I året 1878 tog jeg min eksamen som læge ved universitetet i London. Derefter rejste jeg til Netley for at gennemgå den særlige uddannelse for militærlæger.",
+            "en": "In the year 1878 I took my degree of Doctor of Medicine at the University of London, and proceeded to Netley to go through the course prescribed for surgeons in the army.",
+            "glosses": [
+              {"word": "gennemgå", "meaning": "to go through / complete"},
+              {"word": "uddannelse", "meaning": "training / education"}
+            ]
+          },
+          {
+            "da": "Inden jeg nåede frem, brød den anden afghanske krig ud. Skibet lagde til i Bombay. Der hørte jeg, at mit korps allerede var rykket gennem bjergpassene.",
+            "en": "Before I could arrive, the second Afghan war had broken out. On landing at Bombay, I learned that my corps had already advanced through the passes.",
+            "glosses": [
+              {"word": "brød ud", "meaning": "broke out"},
+              {"word": "lagde til", "meaning": "docked / landed"},
+              {"word": "rykket", "meaning": "advanced / moved"}
+            ]
+          },
+          {
+            "da": "Krigen bragte mange ære og forfremmelse. For mig førte den kun uheld og ulykke med sig.",
+            "en": "The campaign brought honours and promotion to many, but for me it had nothing but misfortune and disaster.",
+            "glosses": [
+              {"word": "ære", "meaning": "honour"},
+              {"word": "forfremmelse", "meaning": "promotion"},
+              {"word": "uheld", "meaning": "misfortune / bad luck"}
+            ]
+          },
+          {
+            "da": "Heldigvis viste min oppasser, Murray, stor trofasthed og ægte tapperhed. Gennem fare og kaos bragte han mig sikkert tilbage til de britiske linjer.",
+            "en": "Fortunately my orderly, Murray, showed great loyalty and true courage. Through danger and chaos he brought me safely back to the British lines.",
+            "glosses": [
+              {"word": "oppasser", "meaning": "orderly / attendant"},
+              {"word": "trofasthed", "meaning": "loyalty / faithfulness"},
+              {"word": "tapperhed", "meaning": "courage / bravery"}
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

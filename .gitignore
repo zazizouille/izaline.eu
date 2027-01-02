@@ -1,0 +1,17 @@
+# Security & OS hygiene (public GitHub Pages repo)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.log
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+__pycache__/
+*.pyc
+node_modules/
+.cache/
+# Ephemeral social reels are hosted on Cloudflare R2 (media/daily_news/), never committed to git
+dist/daily_news/

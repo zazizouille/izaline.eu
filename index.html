@@ -3,354 +3,461 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Izaline Book Collection | Danish Graded Readers for Language Learners</title>
-  <meta name="description" content="Izaline Book Collection publishes original Danish mysteries and unabridged world classics in graded Danish across multiple reading levels, each paired with free companion audio.">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            nordic: {
-              950: '#0a0d14',
-              900: '#0f141c',
-              800: '#171f2c',
-              700: '#222d3d',
-              600: '#334155',
-              100: '#e2e8f0',
-              50: '#f8fafc'
-            },
-            amber: {
-              400: '#fbbf24',
-              500: '#f59e0b',
-              600: '#d97706'
-            }
-          }
-        }
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://cloud.umami.is; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data: https://izaline.eu https://media.izaline-studios.workers.dev https://media.izaline.eu; media-src &#x27;self&#x27; https://media.izaline-studios.workers.dev https://media.izaline.eu; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27; https://cloud.umami.is https://*.umami.is https://*.umami.dev https://formspree.io https://media.izaline-studios.workers.dev https://media.izaline.eu; form-action &#x27;self&#x27; https://formspree.io; base-uri &#x27;self&#x27;; object-src &#x27;none&#x27;">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Izaline Book Collection — Danish Graded Readers, Easy Mysteries &amp; Free Audio</title>
+  <meta name="description" content="Learn Danish by reading gripping Nordic Noir mysteries and unabridged graded classics (A1 to B1+) on Kindle, paired with free full Danish companion audiobooks, daily easy news, and Top 300 core words.">
+  <meta name="keywords" content="Danish graded readers, easy Danish books, learn Danish by reading, easy Danish mysteries, Danish audiobooks for learners, Sherlock Holmes in Danish">
+  <link rel="canonical" href="https://izaline.eu/">
+  <link rel="alternate" type="application/rss+xml" title="Izaline Easy Danish News" href="https://izaline.eu/news/feed.xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0a0d14">
+
+  <meta property="og:site_name" content="Izaline Book Collection">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Izaline Book Collection — Danish Graded Readers, Easy Mysteries &amp; Free Audio">
+  <meta property="og:description" content="Learn Danish by reading gripping Nordic Noir mysteries and unabridged graded classics (A1 to B1+) on Kindle, paired with free full Danish companion audiobooks, daily easy news, and Top 300 core words.">
+  <meta property="og:url" content="https://izaline.eu/">
+  <meta property="og:image" content="https://izaline.eu/images/og-izaline-catalog.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Izaline Book Collection — Danish Graded Readers, Easy Mysteries &amp; Free Audio">
+  <meta name="twitter:description" content="Learn Danish by reading gripping Nordic Noir mysteries and unabridged graded classics (A1 to B1+) on Kindle, paired with free full Danish companion audiobooks, daily easy news, and Top 300 core words.">
+  <meta name="twitter:image" content="https://izaline.eu/images/og-izaline-catalog.jpg">
+
+  <link rel="stylesheet" href="/css/site.min.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="88ba941c-6caf-44af-8091-10afe6b6e64d"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Izaline Book Collection",
+  "url": "https://izaline.eu",
+  "email": "contact@izaline.eu",
+  "logo": "https://izaline.eu/apple-touch-icon.png",
+  "sameAs": [
+    "https://www.facebook.com/1385044434700051",
+    "https://www.instagram.com/easydanishmysteries/",
+    "https://www.tiktok.com/@easydanishmysteries",
+    "https://www.youtube.com/@EasyDanishMysteries"
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Izaline Danish Graded Readers Catalog",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Book",
+        "name": "Vågn op! (Wake Up!)",
+        "url": "https://izaline.eu/books/vagn-op/",
+        "inLanguage": "da",
+        "author": {
+          "@type": "Person",
+          "name": "Izaline"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Izaline Book Collection"
+        },
+        "image": "https://izaline.eu/images/cover.jpg"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Book",
+        "name": "Det forkerte hjem (The Wrong Home)",
+        "url": "https://izaline.eu/books/det-forkerte-hjem/",
+        "inLanguage": "da",
+        "author": {
+          "@type": "Person",
+          "name": "Izaline"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Izaline Book Collection"
+        },
+        "image": "https://izaline.eu/images/cover_book_02.jpg"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Book",
+        "name": "En studie i rødt (A Study in Scarlet (Sherlock Holmes))",
+        "url": "https://izaline.eu/books/en-studie-i-roedt/",
+        "inLanguage": "da",
+        "author": {
+          "@type": "Person",
+          "name": "Sir Arthur Conan Doyle (adapted by Izaline)"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Izaline Book Collection"
+        },
+        "image": "https://izaline.eu/images/cover_a_study_in_scarlet.jpg"
       }
     }
+  ]
+}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Inter', sans-serif; }
-    h1, h2, h3, .font-cinzel { font-family: 'Cinzel', serif; }
-    .font-serif-body { font-family: 'Lora', serif; }
-  </style>
-  <script defer src="https://cloud.umami.is/script.js" data-website-id="88ba941c-6caf-44af-8091-10afe6b6e64d"></script>
 </head>
 <body class="bg-nordic-900 text-slate-100 antialiased min-h-screen flex flex-col selection:bg-amber-500/30 selection:text-amber-300">
 
-  <!-- Header / Navigation -->
-  <header class="border-b border-slate-800/80 bg-nordic-900/90 backdrop-blur-md sticky top-0 z-50">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-cinzel font-bold text-slate-950 text-xl shadow-lg shadow-amber-500/10 group-hover:scale-105 transition-transform">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header class="border-b border-slate-800/80 bg-nordic-900/95 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <a href="/" class="flex items-center gap-2.5 sm:gap-3 group shrink-0 min-w-0">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-cinzel font-bold text-slate-950 text-lg sm:text-xl shadow-lg shadow-amber-500/10 group-hover:scale-105 transition-transform shrink-0" aria-hidden="true">
           I
         </div>
-        <div>
-          <span class="font-cinzel text-lg tracking-wider font-bold text-slate-100 block group-hover:text-amber-400 transition-colors">IZALINE</span>
-          <span class="text-[10px] tracking-widest uppercase text-slate-400 block -mt-1">Book Collection</span>
+        <div class="leading-tight">
+          <span class="font-cinzel text-base sm:text-lg tracking-wider font-bold text-slate-100 block whitespace-nowrap group-hover:text-amber-400 transition-colors">IZALINE</span>
+          <span class="text-[9px] sm:text-[10px] tracking-widest uppercase text-slate-400 block whitespace-nowrap -mt-0.5">Book Collection</span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
-        <a href="#books" class="hover:text-amber-400 transition-colors">Original Series</a>
-        <a href="#classics" class="hover:text-amber-400 transition-colors">Classics</a>
-        <a href="/news/" class="hover:text-amber-400 transition-colors">Daily News</a>
-        <a href="/words/" class="hover:text-amber-400 transition-colors">Core Words</a>
-        <a href="#method" class="hover:text-amber-400 transition-colors">The Method</a>
-        <a href="/audio/" class="hover:text-amber-400 transition-colors flex items-center gap-1.5 text-amber-400/90">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
-          Free Audio
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium" aria-label="Main navigation">
+        <a href="/#books" class="text-slate-300 hover:text-amber-400 transition-colors">Original Series</a>
+        <a href="/#classics" class="text-slate-300 hover:text-amber-400 transition-colors">Classics</a>
+        <a href="/audio/" class="text-slate-300 hover:text-amber-400 transition-colors flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"/></svg>
+          <span>Free Audio</span>
         </a>
-        <a href="#about" class="hover:text-amber-400 transition-colors">About</a>
+        <a href="/news/" class="text-slate-300 hover:text-amber-400 transition-colors">Daily News</a>
+        <a href="/words/" class="text-slate-300 hover:text-amber-400 transition-colors">Core Words</a>
+        <a href="/#about" class="text-slate-300 hover:text-amber-400 transition-colors">About</a>
       </nav>
 
-      <div class="flex items-center gap-2">
-        <a href="/words/" class="md:hidden px-2.5 py-1.5 rounded-lg bg-nordic-800 border border-slate-700 text-slate-200 hover:text-amber-400 text-xs font-medium transition-colors">
-          Words
-        </a>
-        <a href="/news/" class="md:hidden px-2.5 py-1.5 rounded-lg bg-nordic-800 border border-slate-700 text-slate-200 hover:text-amber-400 text-xs font-medium transition-colors">
-          News
-        </a>
-        <a href="/audio/" class="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs tracking-wide transition-all shadow-md shadow-amber-500/20 hover:shadow-amber-500/30 flex items-center gap-1.5">
-          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="/audio/" class="px-3 sm:px-4 py-2 min-h-[40px] rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold text-xs tracking-wide transition-all shadow-md shadow-amber-500/20 flex items-center gap-1.5 whitespace-nowrap">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
           <span>Listen Free</span>
         </a>
+        <button type="button" id="mobile-nav-toggle" class="lg:hidden min-w-[44px] min-h-[44px] rounded-lg bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 flex items-center justify-center transition-colors" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <svg id="mobile-nav-open-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="mobile-nav-close-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
       </div>
     </div>
+
+    <!-- Unified Mobile Drawer -->
+    <nav id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-800 bg-nordic-950/95 px-4 py-4 space-y-1.5" aria-label="Mobile navigation">
+      <a href="/#books" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors hover:bg-nordic-800">Original Series (A1–A2)</a>
+      <a href="/#classics" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors hover:bg-nordic-800">Graded Classics (B1+)</a>
+      <a href="/audio/" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors hover:bg-nordic-800">Free Audio Companion Library</a>
+      <a href="/news/" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors hover:bg-nordic-800">Easy Danish Daily News</a>
+      <a href="/words/" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-amber-400 transition-colors hover:bg-nordic-800">Top 300 Core Danish Words</a>
+      <a href="/#about" class="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-amber-400 hover:bg-nordic-800">About Izaline</a>
+    </nav>
   </header>
 
-  <main class="flex-grow">
-    <!-- Publisher Hero Section -->
-    <section class="relative overflow-hidden pt-12 pb-20 border-b border-slate-800">
-      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-800/45 via-nordic-900 to-nordic-900 pointer-events-none"></div>
-
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 relative">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
-          <!-- Left Copy Column -->
-          <div class="lg:col-span-7 space-y-6">
-            <a href="#book-2" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-medium hover:bg-amber-500/20 transition-colors">
-              <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-              New Release: Book 2 — Det forkerte hjem is Now Out on Kindle →
+  <main id="main-content" class="flex-grow">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-b from-nordic-950 via-nordic-900 to-nordic-900">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+            <a href="#classics" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 hover:bg-amber-500/20 text-xs font-semibold transition-colors">
+              <span class="w-2 h-2 rounded-full bg-amber-400 shrink-0" aria-hidden="true"></span>
+              <span>Just Released: Book 2 &amp; Sherlock Holmes (B1+) →</span>
             </a>
+          </div>
 
-            <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-white leading-tight">
-              Stories That Teach You Danish Naturally
+          <div class="space-y-3">
+            <p class="text-xs uppercase tracking-widest text-slate-400 font-semibold">Home of Easy Danish Mysteries (<span class="text-amber-400">@easydanishmysteries</span>) &amp; Graded Classics</p>
+            <h1 class="text-3xl sm:text-5xl font-bold text-white leading-tight">
+              Stories That Teach You <span class="text-amber-400">Danish Naturally</span>
             </h1>
-
-            <p class="text-base sm:text-lg text-slate-300 leading-relaxed font-serif-body">
-              From original Copenhagen mysteries to unabridged world classics in clear Danish—crafted across multiple reading levels, with tap-to-translate glossaries and free streaming audio companions.
+            <p class="text-base sm:text-lg text-slate-300 font-serif-body leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Page-turning Copenhagen mysteries and unabridged world classics written in clear, graded Danish—every book paired with tap-to-translate Kindle glosses and a free full companion audiobook.
             </p>
-
-            <!-- Value Pillars -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-1">
-              <div class="p-4 rounded-xl bg-nordic-800/80 border border-slate-700/60">
-                <div class="text-amber-400 font-bold text-sm">Carefully Graded</div>
-                <div class="text-[12px] text-slate-400 mt-1 leading-snug">Clear, natural Danish across a range of levels—each book clearly labeled so you pick your fit.</div>
-              </div>
-              <div class="p-4 rounded-xl bg-nordic-800/80 border border-slate-700/60">
-                <div class="text-amber-400 font-bold text-sm">Tap-to-Translate</div>
-                <div class="text-[12px] text-slate-400 mt-1 leading-snug">Built-in pop-up glosses, chapter study lists, and reference tools keep you in reading flow.</div>
-              </div>
-              <div class="p-4 rounded-xl bg-nordic-800/80 border border-slate-700/60">
-                <div class="text-amber-400 font-bold text-sm">Free Companion Audio</div>
-                <div class="text-[12px] text-slate-400 mt-1 leading-snug">Stream chapter narration and pronunciation drills free in any browser at your own pace.</div>
-              </div>
-            </div>
-
-            <!-- Primary Actions -->
-            <div class="flex flex-wrap items-center gap-3.5 pt-2">
-              <a href="#books" class="px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm tracking-wide transition-all shadow-lg shadow-amber-500/25">
-                Explore Original Mysteries
-              </a>
-              <a href="#classics" class="px-5 py-3.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 text-slate-200 border border-slate-700 font-semibold text-sm tracking-wide transition-all">
-                Graded Classics
-              </a>
-              <a href="/audio/" class="px-5 py-3.5 rounded-xl bg-nordic-950 hover:bg-nordic-800 text-amber-300 border border-amber-500/30 font-semibold text-sm tracking-wide transition-all flex items-center gap-2">
-                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                <span>Audio Library</span>
-              </a>
-            </div>
           </div>
 
-          <!-- Right Visual: 3-Cover Catalog Showcase -->
-          <div class="lg:col-span-5 flex justify-center">
-            <div class="relative w-full max-w-md pt-4 pb-2">
-              <div class="absolute inset-0 bg-gradient-to-tr from-amber-500/15 via-transparent to-cyan-500/15 rounded-3xl blur-2xl pointer-events-none"></div>
-              <div class="relative grid grid-cols-3 gap-3 items-end">
-                <a href="#book-1" class="group rounded-xl overflow-hidden shadow-xl border border-slate-700/80 bg-nordic-800 transform -rotate-2 hover:rotate-0 hover:scale-105 transition-all duration-300">
-                  <img src="/images/cover.jpg" alt="Vågn op — Book 1" class="w-full aspect-[2/3] object-cover">
-                </a>
-                <a href="#book-2" class="group relative rounded-xl overflow-hidden shadow-2xl border-2 border-amber-500/60 bg-nordic-800 transform -translate-y-3 hover:scale-105 transition-all duration-300 z-10">
-                  <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-amber-500 text-slate-950 font-bold text-[9px] uppercase tracking-wider shadow">New</span>
-                  <img src="/images/cover_book_02.jpg" alt="Det forkerte hjem — Book 2" class="w-full aspect-[2/3] object-cover">
-                </a>
-                <a href="#classic-scarlet" class="group relative rounded-xl overflow-hidden shadow-2xl border border-amber-500/40 bg-nordic-800 transform rotate-2 hover:rotate-0 hover:scale-105 transition-all duration-300">
-                  <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-amber-500 text-slate-950 font-bold text-[9px] uppercase tracking-wider shadow">New</span>
-                  <img src="/images/cover_a_study_in_scarlet.jpg" alt="En studie i rødt — Sherlock Holmes Classic" class="w-full aspect-[2/3] object-cover">
-                </a>
-              </div>
-              <p class="text-center text-[11px] text-slate-400 mt-4">
-                Original Danish Mysteries &amp; Unabridged World Classics • Izaline Book Collection
-              </p>
-            </div>
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1">
+            <a href="#level-guide" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm tracking-wide transition-all shadow-lg shadow-amber-500/20 min-h-[44px] inline-flex items-center">
+              Find Your Level →
+            </a>
+            <a href="/news/" class="px-4 py-3 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-100 font-semibold text-xs sm:text-sm transition-all min-h-[44px] inline-flex items-center">
+              Free Daily News
+            </a>
+            <a href="/words/" class="px-4 py-3 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-100 font-semibold text-xs sm:text-sm transition-all min-h-[44px] inline-flex items-center">
+              Top 300 Words
+            </a>
           </div>
 
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-1.5 text-xs text-slate-400 pt-1">
+            <span>✓ Tap-to-translate Kindle glosses</span>
+            <span>✓ Free zero-login audio</span>
+            <span>✓ Copenhagen DBC imprint</span>
+          </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Shelf 1: Original Danish Fiction Series -->
-    <section id="books" class="py-20 border-b border-slate-800 bg-nordic-950/40">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
-        <div class="flex flex-wrap items-end justify-between gap-4">
-          <div class="space-y-2 max-w-2xl">
-            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">Original Fiction Series</span>
-            <h2 class="text-2xl sm:text-4xl font-bold text-white">Hvem er jeg? — A Copenhagen Mystery</h2>
-            <p class="text-sm sm:text-base text-slate-400 font-serif-body">
-              Follow Freja across Copenhagen in an original Nordic noir series crafted specifically for Danish learners—growing step by step in vocabulary, grammar, and suspense across each volume.
-            </p>
-          </div>
-          <a href="/audio/" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-300 font-semibold text-xs transition-all flex-shrink-0">
-            All Series Audio →
+        <div class="lg:col-span-5">
+          <div class="grid grid-cols-3 gap-3 sm:gap-4 items-center max-w-md mx-auto">
+          <a href="/books/vagn-op/" class="group relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-700 shadow-2xl bg-nordic-950 block">
+            <picture><source srcset="/images/cover-vagn-op.webp" type="image/webp"><img src="/images/cover.jpg" alt="Vågn op! — Easy Danish Mystery Book 1 cover" width="480" height="720" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" decoding="async"></picture>
+            <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-nordic-950/90 text-amber-300 border border-amber-500/40 text-[10px] font-bold">A1</span>
           </a>
-        </div>
-
-        <!-- 2-Column Book Cards -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-
-          <!-- Book 1 Card -->
-          <article id="book-1" class="rounded-2xl bg-nordic-900 border border-slate-800 hover:border-slate-700 p-6 sm:p-7 flex flex-col sm:flex-row gap-6 shadow-xl transition-all">
-            <div class="w-40 sm:w-44 mx-auto sm:mx-0 self-start rounded-xl overflow-hidden shadow-2xl border border-slate-700 bg-nordic-800 flex-shrink-0">
-              <img src="/images/cover.jpg" alt="Vågn op — Hvem er jeg? Book 1 Cover" class="w-full h-auto block">
-            </div>
-            <div class="flex flex-col justify-between space-y-4 flex-grow">
-              <div class="space-y-2.5">
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <span class="px-2.5 py-0.5 rounded-full bg-nordic-800 border border-slate-700 text-amber-300 text-[10px] font-semibold uppercase tracking-wider">Book 1</span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-nordic-800 border border-slate-700 text-slate-300 text-[10px] font-medium">Beginner • ~300 Core Words</span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-nordic-800 border border-slate-700 text-slate-400 text-[10px]">Present Tense</span>
-                </div>
-                <div>
-                  <h3 class="text-2xl font-bold text-white">VÅGN OP</h3>
-                  <p class="text-xs text-slate-400 mt-0.5">Wake Up • 10 Illustrated Chapters</p>
-                </div>
-                <p class="text-sm text-slate-300 font-serif-body leading-relaxed">
-                  A young woman wakes up at Rigshospitalet in Copenhagen with a head injury and no memory—not even her own name. Who can she trust in a cold, rain-swept city?
-                </p>
-              </div>
-              <div class="flex flex-wrap items-center gap-2.5 pt-1">
-                <a href="https://www.amazon.com/dp/B0HRJF6DF4" data-amazon-asin="B0HRJF6DF4" data-umami-event="amazon-click" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all shadow-lg shadow-amber-500/20 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
-                  <span>Read on Kindle (€2.99)</span>
-                </a>
-                <a href="/audio/vagn-op/" data-umami-event="cta-audio-companion" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 text-slate-200 border border-slate-700 font-semibold text-xs transition-all flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-amber-400" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                  <span>Free Audio</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Book 2 Card (NEW RELEASE) -->
-          <article id="book-2" class="rounded-2xl bg-gradient-to-br from-nordic-800/90 to-nordic-900 border border-amber-500/40 hover:border-amber-500/70 p-6 sm:p-7 flex flex-col sm:flex-row gap-6 shadow-2xl shadow-amber-500/5 transition-all">
-            <div class="w-40 sm:w-44 mx-auto sm:mx-0 self-start rounded-xl overflow-hidden shadow-2xl border border-amber-500/40 bg-nordic-800 flex-shrink-0">
-              <img src="/images/cover_book_02.jpg" alt="Det forkerte hjem — Hvem er jeg? Book 2 Cover" class="w-full h-auto block">
-            </div>
-            <div class="flex flex-col justify-between space-y-4 flex-grow">
-              <div class="space-y-2.5">
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <span class="px-2.5 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[10px] font-bold uppercase tracking-wider">New Release</span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-nordic-800 border border-slate-700 text-amber-300 text-[10px] font-semibold uppercase tracking-wider">Book 2</span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-nordic-800 border border-slate-700 text-slate-300 text-[10px] font-medium">Beginner+ • ~580 Core Words</span>
-                </div>
-                <div>
-                  <h3 class="text-2xl font-bold text-white">DET FORKERTE HJEM</h3>
-                  <p class="text-xs text-slate-400 mt-0.5">The Wrong Home • 10 Illustrated Chapters (~6,400 Words)</p>
-                </div>
-                <p class="text-sm text-slate-300 font-serif-body leading-relaxed">
-                  Lukas brings Freja to a bright Østerbro apartment he calls their shared home. Her clothes are in the closet and their photos are on the wall—yet her instincts warn her something is deeply wrong.
-                </p>
-              </div>
-              <div class="flex flex-wrap items-center gap-2.5 pt-1">
-                <a href="https://www.amazon.com/dp/B0HYLDTL5C" data-amazon-asin="B0HYLDTL5C" data-umami-event="amazon-click" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all shadow-lg shadow-amber-500/25 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
-                  <span>Read on Kindle (€2.99)</span>
-                </a>
-                <a href="/audio/det-forkerte-hjem/" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 text-amber-300 border border-amber-500/30 font-semibold text-xs transition-all flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                  <span>Free Audio</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-
-        <!-- Book 3 Compact Teaser Strip -->
-        <div class="rounded-2xl bg-nordic-900/70 border border-slate-800 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="space-y-1">
-            <div class="text-[11px] font-semibold uppercase tracking-widest text-amber-400">Coming Next in Hvem er jeg?</div>
-            <h3 class="text-base sm:text-lg font-bold text-white">Book 3: <em>Avisen</em> (The Newspaper)</h3>
-            <p class="text-xs sm:text-sm text-slate-400">
-              Freja follows a hidden press card to <em>Dagbladet København</em> in Indre By—only to discover she hasn't filed an article in six months.
-            </p>
-          </div>
-          <a href="#waitlist-form" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-300 font-semibold text-xs whitespace-nowrap text-center transition-all">
-            Notify Me on Release →
+          <a href="/books/det-forkerte-hjem/" class="group relative aspect-[2/3] rounded-2xl overflow-hidden border border-amber-500/60 scale-[1.03] z-10 shadow-2xl bg-nordic-950 block">
+            <picture><source srcset="/images/cover-det-forkerte-hjem.webp" type="image/webp"><img src="/images/cover_book_02.jpg" alt="Det forkerte hjem — Easy Danish Mystery Book 2 cover" width="480" height="720" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" decoding="async"></picture>
+            <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[10px] font-bold">New</span>
           </a>
+          <a href="/books/en-studie-i-roedt/" class="group relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-700 shadow-2xl bg-nordic-950 block">
+            <picture><source srcset="/images/cover-a-study-in-scarlet.webp" type="image/webp"><img src="/images/cover_a_study_in_scarlet.jpg" alt="En studie i rødt — Sherlock Holmes B1+ Danish Graded Reader cover" width="480" height="720" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" decoding="async"></picture>
+            <span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-500 text-slate-950 text-[10px] font-bold">New</span>
+          </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Shelf 2: Classic Literature in Graded Danish -->
-    <section id="classics" class="py-20 border-b border-slate-800 bg-nordic-900">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
-        <div class="flex flex-wrap items-end justify-between gap-4">
-          <div class="space-y-2 max-w-2xl">
-            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">Classic Editions</span>
-            <h2 class="text-2xl sm:text-4xl font-bold text-white">Classic Literature in Graded Danish</h2>
-            <p class="text-sm sm:text-base text-slate-400 font-serif-body">
-              Timeless, unabridged stories from world literature adapted into clear, authentic Danish across a variety of reading levels—complete with tap-to-translate English glosses, cultural notes, and free chapter-by-chapter audio.
-            </p>
+    <!-- Which Level Fits You? Chooser -->
+    <section id="level-guide" class="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-6 space-y-6">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Start at the Right Difficulty</div>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Which Level Fits Your Danish?</h2>
+        <p class="text-sm text-slate-300">Pick your current comfort zone—you can preview Chapter 1 and listen to 45 seconds of audio right on this page before buying.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="rounded-2xl bg-nordic-800/70 border border-slate-700/80 p-5 space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 text-xs font-bold">A1 • Complete Beginner</span>
+            <h3 class="text-lg font-bold text-white">Building Your First 300 Words</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Short sentences, present tense, everyday vocabulary. Ideal for Danish School Modul 1–2.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <a href="/books/vagn-op/" class="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Book 1: Vågn op!</a>
+            <a href="/words/" class="px-3.5 py-2 rounded-lg bg-nordic-950 border border-slate-700 text-slate-200 hover:text-amber-400 font-medium text-xs">Top 300 Words</a>
           </div>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-
-          <!-- En studie i rødt Card (NEW RELEASE) -->
-          <article id="classic-scarlet" class="rounded-2xl bg-gradient-to-br from-nordic-800/80 to-nordic-950/80 border border-amber-500/40 hover:border-amber-500/70 p-6 sm:p-7 flex flex-col sm:flex-row gap-6 shadow-2xl shadow-amber-500/5 transition-all">
-            <div class="w-40 sm:w-44 mx-auto sm:mx-0 self-start rounded-xl overflow-hidden shadow-2xl border border-amber-500/40 bg-nordic-800 flex-shrink-0">
-              <img src="/images/cover_a_study_in_scarlet.jpg" alt="En studie i rødt — Arthur Conan Doyle Sherlock Holmes Graded Danish Cover" class="w-full h-auto block">
-            </div>
-            <div class="flex flex-col justify-between space-y-4 flex-grow">
-              <div class="space-y-2.5">
-                <div class="flex flex-wrap items-center gap-1.5">
-                  <span class="px-2.5 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[10px] font-bold uppercase tracking-wider">New Release</span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-nordic-800 border border-slate-700 text-slate-300 text-[10px] font-medium">Upper-Intermediate (B1+)</span>
-                  <span class="px-2.5 py-0.5 rounded-full bg-nordic-800 border border-slate-700 text-slate-400 text-[10px]">Unabridged • 4h 33m Audio</span>
-                </div>
-                <div>
-                  <h3 class="text-2xl font-bold text-white">EN STUDIE I RØDT</h3>
-                  <p class="text-xs text-slate-400 mt-0.5">A Study in Scarlet • Arthur Conan Doyle (1887)</p>
-                </div>
-                <p class="text-sm text-slate-300 font-serif-body leading-relaxed">
-                  Step into Victorian London with Dr. John H. Watson as he meets Sherlock Holmes for the very first time—every chapter, clue, and twist preserved in natural graded Danish with tap-to-translate English glosses, notes, and 37 free audio chapters.
-                </p>
-              </div>
-              <div class="flex flex-wrap items-center gap-2.5 pt-1">
-                <a href="https://www.amazon.com/dp/B0HYPH33YC" data-amazon-asin="B0HYPH33YC" data-umami-event="amazon-click" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all shadow-lg shadow-amber-500/25 flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
-                  <span>Read on Kindle (€2.99)</span>
-                </a>
-                <a href="/audio/a-study-in-scarlet/" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 text-amber-300 border border-amber-500/30 font-semibold text-xs transition-all flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                  <span>Free Audio (4h 33m)</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Growing Classics Shelf Card -->
-          <div class="rounded-2xl bg-gradient-to-br from-nordic-800/40 to-nordic-950/60 border border-dashed border-slate-700/80 p-7 flex flex-col justify-between space-y-6">
-            <div class="space-y-3">
-              <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-slate-800 text-slate-300 text-[10px] font-semibold uppercase tracking-wider">
-                Growing Collection
-              </div>
-              <h3 class="text-xl sm:text-2xl font-bold text-white">More Graded Classics Across Every Level</h3>
-              <p class="text-sm text-slate-400 font-serif-body leading-relaxed">
-                We are building a curated library of classic detective fiction, adventure, and short novels adapted into clear, natural Danish across beginner, intermediate, and upper-intermediate tiers—always unabridged and paired with free audio.
-              </p>
-            </div>
-            <div class="flex flex-wrap items-center gap-3">
-              <a href="#waitlist-form" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-300 font-semibold text-xs transition-all">
-                Join Release Notifications →
-              </a>
-              <a href="mailto:contact@izaline.eu?subject=Danish%20Classic%20Suggestion" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-800 border border-slate-800 text-slate-300 font-medium text-xs transition-all">
-                Suggest a Classic
-              </a>
-            </div>
+        <div class="rounded-2xl bg-nordic-800/70 border border-slate-700/80 p-5 space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 text-xs font-bold">A1–A2 • Elementary / Beginner+</span>
+            <h3 class="text-lg font-bold text-white">Ready for Real Suspense &amp; News</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">~580 core words, longer chapters, natural V2 word order, and real Danish news stories. Ideal for Modul 2–3.</p>
           </div>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <a href="/books/det-forkerte-hjem/" class="px-3.5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs">Book 2: Det forkerte hjem</a>
+            <a href="/news/" class="px-3.5 py-2 rounded-lg bg-nordic-950 border border-slate-700 text-slate-200 hover:text-amber-400 font-medium text-xs">Daily News</a>
+          </div>
+        </div>
 
+        <div class="rounded-2xl bg-nordic-800/70 border border-emerald-500/30 p-5 space-y-3 flex flex-col justify-between">
+          <div class="space-y-2">
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 text-xs font-bold">B1+ • Upper-Intermediate</span>
+            <h3 class="text-lg font-bold text-white">Bridging to Full-Length Novels</h3>
+            <p class="text-xs text-slate-300 leading-relaxed">Unabridged classic literature in rich, natural Danish with inline glosses and 4.5 hours of audio. Ideal for Modul 3–4 / PD2–PD3.</p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <a href="/books/en-studie-i-roedt/" class="px-3.5 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs">Sherlock Holmes (B1+)</a>
+            <a href="/audio/a-study-in-scarlet/" class="px-3.5 py-2 rounded-lg bg-nordic-950 border border-slate-700 text-slate-200 hover:text-emerald-300 font-medium text-xs">Free 4h 33m Audio</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Latest Easy Danish News Section -->
-    <section id="daily-news" class="py-16 border-b border-slate-800 bg-nordic-950/60">
+    <!-- Persistent Amazon Store Switcher -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-4">
+    <div class="rounded-2xl bg-nordic-800/80 border border-slate-700/70 px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs">
+      <div class="text-slate-300 leading-relaxed">
+        <span class="font-semibold text-amber-400">Amazon Kindle Store:</span>
+        <span>In Denmark? Pick the store where your Kindle account is registered (usually <strong class="text-white">.de</strong>, <strong class="text-white">.com</strong>, or <strong class="text-white">.co.uk</strong>).</span>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <label for="home-amazon-store-select" class="sr-only">Choose your Amazon Kindle marketplace</label>
+        <select id="home-amazon-store-select" data-amazon-store-select class="bg-nordic-950 border border-slate-700 hover:border-amber-500/60 text-slate-100 text-xs font-medium rounded-lg px-3 py-2 min-h-[38px] cursor-pointer"></select>
+      </div>
+    </div>
+    </div>
+
+    <!-- Original Mystery Series -->
+    <section id="books" class="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-6 py-12 space-y-6">
+      <div class="space-y-2">
+        <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Original Fiction Series</div>
+        <h2 class="text-2xl sm:text-4xl font-bold text-white">The <em lang="da">Hvem er jeg?</em> Copenhagen Mysteries</h2>
+        <p class="text-sm sm:text-base text-slate-300 max-w-3xl">Follow Freja's search for her missing identity across rain-swept Copenhagen. Each book builds systematically on the previous vocabulary—so you read real suspense from page one.</p>
+      </div>
+      <div class="space-y-6">
+        <article class="rounded-3xl bg-nordic-800/70 border border-slate-700/80 hover:border-amber-500/40 p-6 sm:p-8 transition-all shadow-xl flex flex-col sm:flex-row gap-6 items-start">
+          <div class="w-40 sm:w-44 mx-auto sm:mx-0 shrink-0 space-y-2.5">
+            <a href="/books/vagn-op/" class="block relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-700 shadow-2xl group">
+              <picture><source srcset="/images/cover-vagn-op.webp" type="image/webp"><img src="/images/cover.jpg" alt="Vågn op! — Easy Danish Mystery Book 1 cover" width="480" height="720" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy" decoding="async"></picture>
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider shadow bg-nordic-950/90 text-amber-300 border border-amber-500/40">Book 1 • Start Here</span>
+            </a>
+            <button type="button" data-preview-audio="https://media.izaline-studios.workers.dev/audio/vagn-op/chapter_01.mp3" data-preview-book="vagn-op" data-preview-idle="45s Audio Preview" aria-pressed="false" class="w-full px-3 py-2 rounded-xl bg-nordic-950 hover:bg-nordic-900 border border-amber-500/35 text-amber-300 text-xs font-semibold inline-flex items-center justify-center gap-1.5 min-h-[40px] transition-colors">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-preview-text>45s Audio Preview</span>
+            </button>
+          </div>
+
+          <div class="flex-grow min-w-0 space-y-4 text-center sm:text-left">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                <span class="px-2.5 py-1 rounded-full border text-[11px] font-semibold bg-amber-500/15 border-amber-500/35 text-amber-300">A1 Beginner • ~300 Core Words</span>
+                <span class="text-[11px] text-slate-400">Danish School Modul 1–2</span>
+              </div>
+              <h3 class="text-2xl sm:text-3xl font-bold text-white leading-tight">
+                <a href="/books/vagn-op/" class="hover:text-amber-400 transition-colors" lang="da">Vågn op!</a>
+              </h3>
+              <p class="text-sm text-amber-300/95 font-medium">Wake Up!</p>
+            </div>
+
+            <p class="text-sm text-slate-300 font-serif-body leading-relaxed">A woman wakes up alone in Rigshospitalet in Copenhagen with a bandage on her forehead, zero memories, and a brass key stamped 4B hidden in her jacket pocket.</p>
+
+            <div class="flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1 text-xs text-slate-400">
+              <span>📖 10 chapters • ~3,150 words</span>
+              <span>🎧 10 chapters + 2 full editions (~61m)</span>
+            </div>
+
+            <div class="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
+              <a href="https://www.amazon.com/dp/B0HRJF6DF4" data-amazon-asin="B0HRJF6DF4" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all shadow-lg shadow-amber-500/20 min-h-[42px] inline-flex items-center justify-center">
+                Read on Kindle →
+              </a>
+              
+              <button type="button" data-open-sample="vagn-op" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-100 font-semibold text-xs transition-all min-h-[42px] inline-flex items-center justify-center">
+                Read Ch. 1 Sample
+              </button>
+              <a href="/audio/vagn-op/" data-umami-event="cta-audio-companion" data-umami-event-book="vagn-op" class="px-4 py-2.5 rounded-xl bg-nordic-900 hover:bg-nordic-700 border border-amber-500/35 text-amber-300 font-semibold text-xs transition-all min-h-[42px] inline-flex items-center justify-center">
+                Free Audio
+              </a>
+              <a href="/books/vagn-op/" class="px-3 py-2.5 text-xs font-semibold text-slate-300 hover:text-amber-400 inline-flex items-center">
+                Details →
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="rounded-3xl bg-nordic-800/70 border border-slate-700/80 hover:border-amber-500/40 p-6 sm:p-8 transition-all shadow-xl flex flex-col sm:flex-row gap-6 items-start">
+          <div class="w-40 sm:w-44 mx-auto sm:mx-0 shrink-0 space-y-2.5">
+            <a href="/books/det-forkerte-hjem/" class="block relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-700 shadow-2xl group">
+              <picture><source srcset="/images/cover-det-forkerte-hjem.webp" type="image/webp"><img src="/images/cover_book_02.jpg" alt="Det forkerte hjem — Easy Danish Mystery Book 2 cover" width="480" height="720" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy" decoding="async"></picture>
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider shadow bg-amber-500 text-slate-950">Book 2 • New Release</span>
+            </a>
+            <button type="button" data-preview-audio="https://media.izaline-studios.workers.dev/audio/det-forkerte-hjem/chapter_01.mp3" data-preview-book="det-forkerte-hjem" data-preview-idle="45s Audio Preview" aria-pressed="false" class="w-full px-3 py-2 rounded-xl bg-nordic-950 hover:bg-nordic-900 border border-amber-500/35 text-amber-300 text-xs font-semibold inline-flex items-center justify-center gap-1.5 min-h-[40px] transition-colors">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-preview-text>45s Audio Preview</span>
+            </button>
+          </div>
+
+          <div class="flex-grow min-w-0 space-y-4 text-center sm:text-left">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                <span class="px-2.5 py-1 rounded-full border text-[11px] font-semibold bg-amber-500/15 border-amber-500/35 text-amber-300">A1–A2 Beginner+ • ~580 Core Words</span>
+                <span class="text-[11px] text-slate-400">Danish School Modul 2–3</span>
+              </div>
+              <h3 class="text-2xl sm:text-3xl font-bold text-white leading-tight">
+                <a href="/books/det-forkerte-hjem/" class="hover:text-amber-400 transition-colors" lang="da">Det forkerte hjem</a>
+              </h3>
+              <p class="text-sm text-amber-300/95 font-medium">The Wrong Home</p>
+            </div>
+
+            <p class="text-sm text-slate-300 font-serif-body leading-relaxed">Freja leaves Rigshospitalet with Lukas, who claims to be her boyfriend—but inside his quiet Østerbro apartment, nothing in the closet, kitchen, or locked desk drawer feels like her life.</p>
+
+            <div class="flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1 text-xs text-slate-400">
+              <span>📖 10 chapters • ~6,400 words</span>
+              <span>🎧 10 chapters + 2 full editions (~80m)</span>
+            </div>
+
+            <div class="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
+              <a href="https://www.amazon.com/dp/B0HYLDTL5C" data-amazon-asin="B0HYLDTL5C" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all shadow-lg shadow-amber-500/20 min-h-[42px] inline-flex items-center justify-center">
+                Read on Kindle →
+              </a>
+              
+              <button type="button" data-open-sample="det-forkerte-hjem" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-100 font-semibold text-xs transition-all min-h-[42px] inline-flex items-center justify-center">
+                Read Ch. 1 Sample
+              </button>
+              <a href="/audio/det-forkerte-hjem/" data-umami-event="cta-audio-companion" data-umami-event-book="det-forkerte-hjem" class="px-4 py-2.5 rounded-xl bg-nordic-900 hover:bg-nordic-700 border border-amber-500/35 text-amber-300 font-semibold text-xs transition-all min-h-[42px] inline-flex items-center justify-center">
+                Free Audio
+              </a>
+              <a href="/books/det-forkerte-hjem/" class="px-3 py-2.5 text-xs font-semibold text-slate-300 hover:text-amber-400 inline-flex items-center">
+                Details →
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Graded Classics Shelf -->
+    <section id="classics" class="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-6 border-t border-slate-800/70">
+      <div class="space-y-2">
+        <div class="text-xs uppercase tracking-widest text-emerald-400 font-semibold">Unabridged World Literature</div>
+        <h2 class="text-2xl sm:text-4xl font-bold text-white">Classic Literature in Graded Danish</h2>
+        <p class="text-sm sm:text-base text-slate-300 max-w-3xl">Timeless public-domain classics adapted 100% unabridged into fluid B1–B2 Danish—divided into manageable reading units with tap-to-translate glosses, cultural notes, and full companion audiobooks.</p>
+      </div>
+      <div class="space-y-6">
+        <article class="rounded-3xl bg-nordic-800/70 border border-slate-700/80 hover:border-amber-500/40 p-6 sm:p-8 transition-all shadow-xl flex flex-col sm:flex-row gap-6 items-start">
+          <div class="w-40 sm:w-44 mx-auto sm:mx-0 shrink-0 space-y-2.5">
+            <a href="/books/en-studie-i-roedt/" class="block relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-700 shadow-2xl group">
+              <picture><source srcset="/images/cover-a-study-in-scarlet.webp" type="image/webp"><img src="/images/cover_a_study_in_scarlet.jpg" alt="En studie i rødt — Sherlock Holmes B1+ Danish Graded Reader cover" width="480" height="720" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy" decoding="async"></picture>
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider shadow bg-emerald-500 text-slate-950">Classic #1 • New Release</span>
+            </a>
+            <button type="button" data-preview-audio="https://media.izaline-studios.workers.dev/audio/a-study-in-scarlet/unit-01.mp3" data-preview-book="a-study-in-scarlet" data-preview-idle="45s Audio Preview" aria-pressed="false" class="w-full px-3 py-2 rounded-xl bg-nordic-950 hover:bg-nordic-900 border border-amber-500/35 text-amber-300 text-xs font-semibold inline-flex items-center justify-center gap-1.5 min-h-[40px] transition-colors">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-preview-text>45s Audio Preview</span>
+            </button>
+          </div>
+
+          <div class="flex-grow min-w-0 space-y-4 text-center sm:text-left">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                <span class="px-2.5 py-1 rounded-full border text-[11px] font-semibold bg-emerald-500/15 border-emerald-500/35 text-emerald-300">B1+ Upper-Intermediate • Unabridged Classic</span>
+                <span class="text-[11px] text-slate-400">Danish School Modul 3–4 / PD2–PD3</span>
+              </div>
+              <h3 class="text-2xl sm:text-3xl font-bold text-white leading-tight">
+                <a href="/books/en-studie-i-roedt/" class="hover:text-amber-400 transition-colors" lang="da">En studie i rødt</a>
+              </h3>
+              <p class="text-sm text-amber-300/95 font-medium">A Study in Scarlet (Sherlock Holmes)</p>
+            </div>
+
+            <p class="text-sm text-slate-300 font-serif-body leading-relaxed">The debut Sherlock Holmes novel—adapted unabridged into clear, natural B1+ Danish. Follow Dr. John Watson as he meets Holmes at 221B Baker Street and investigates a chilling London murder.</p>
+
+            <div class="flex flex-wrap justify-center sm:justify-start gap-x-4 gap-y-1 text-xs text-slate-400">
+              <span>📖 14 unabridged chapters (37 reading units)</span>
+              <span>🎧 37 reading units • 4h 33m full audiobook</span>
+            </div>
+
+            <div class="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
+              <a href="https://www.amazon.com/dp/B0HYPH33YC" data-amazon-asin="B0HYPH33YC" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all shadow-lg shadow-amber-500/20 min-h-[42px] inline-flex items-center justify-center">
+                Read on Kindle →
+              </a>
+              
+              <button type="button" data-open-sample="a-study-in-scarlet" class="px-4 py-2.5 rounded-xl bg-nordic-950 hover:bg-nordic-700 border border-slate-700 text-slate-100 font-semibold text-xs transition-all min-h-[42px] inline-flex items-center justify-center">
+                Read Ch. 1 Sample
+              </button>
+              <a href="/audio/a-study-in-scarlet/" data-umami-event="cta-audio-companion" data-umami-event-book="a-study-in-scarlet" class="px-4 py-2.5 rounded-xl bg-nordic-900 hover:bg-nordic-700 border border-amber-500/35 text-amber-300 font-semibold text-xs transition-all min-h-[42px] inline-flex items-center justify-center">
+                Free Audio
+              </a>
+              <a href="/books/en-studie-i-roedt/" class="px-3 py-2.5 text-xs font-semibold text-slate-300 hover:text-amber-400 inline-flex items-center">
+                Details →
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Latest Daily News -->
+    <section id="daily-news" class="scroll-mt-24 border-y border-slate-800/80 bg-nordic-950/60 py-14">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-8">
-        <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div class="space-y-1.5">
-            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">Free Daily Practice</span>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white">Easy Danish News &amp; Stories</h2>
-            <p class="text-sm text-slate-400 max-w-2xl">Short, real stories from Denmark with slow audio, tap-to-reveal English translations, grammar notes, and quick quizzes.</p>
+            <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Free Daily Practice</div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white">Easy Danish Daily News</h2>
+            <p class="text-sm text-slate-300 max-w-2xl">Real stories from Denmark rewritten in clear, slow Danish—complete with native audio, tap-to-reveal English translations, grammar notes, and a 4-word quiz.</p>
           </div>
-          <a href="/news/" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-300 font-semibold text-xs transition-all flex-shrink-0">
+          <a href="/news/" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-amber-400 font-semibold text-xs whitespace-nowrap self-start sm:self-auto">
             Browse All Stories →
           </a>
         </div>
@@ -358,15 +465,18 @@
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <a href="/news/2027-01-02-papir-arkiver-hitter-igen/" class="rounded-2xl bg-nordic-900/90 border border-slate-800 hover:border-amber-500/40 overflow-hidden flex flex-col transition-all group">
             <div class="aspect-[16/10] bg-nordic-950 overflow-hidden">
-              <img src="/news/2027-01-02-papir-arkiver-hitter-igen/hero.jpg" alt="Cyberattack Wave: Paper &amp; Microfilm Make a Comeback" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
+              <picture>
+                <source srcset="/news/2027-01-02-papir-arkiver-hitter-igen/hero.webp" type="image/webp">
+                <img src="/news/2027-01-02-papir-arkiver-hitter-igen/hero.jpg" alt="Cyberattack Wave: Paper &amp; Microfilm Make a Comeback" width="800" height="500" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="p-5 space-y-2 flex-grow flex flex-col justify-between">
               <div class="space-y-1.5">
                 <div class="flex items-center justify-between gap-2 text-[11px]">
-                  <span class="text-amber-400 font-semibold uppercase tracking-wider">SIKKERHED &amp; ØKONOMI</span>
-                  <span class="text-slate-500">2 Jan 2027</span>
+                  <span class="text-amber-400 font-semibold">Security &amp; Tech</span>
+                  <span class="text-slate-400">2 Jan 2027</span>
                 </div>
-                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">Cyberangreb i verden: Papir og arkiver hitter igen</h3>
+                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug" lang="da">Cyberangreb i verden: Papir og arkiver hitter igen</h3>
                 <p class="text-xs text-slate-400">Cyberattack Wave: Paper &amp; Microfilm Make a Comeback</p>
               </div>
               <div class="pt-2 text-xs font-semibold text-amber-400">Read + Audio + Quiz →</div>
@@ -374,15 +484,18 @@
           </a>
           <a href="/news/2027-01-01-danske-osters-er-klar-men-forbudt/" class="rounded-2xl bg-nordic-900/90 border border-slate-800 hover:border-amber-500/40 overflow-hidden flex flex-col transition-all group">
             <div class="aspect-[16/10] bg-nordic-950 overflow-hidden">
-              <img src="/news/2027-01-01-danske-osters-er-klar-men-forbudt/hero.jpg" alt="Danish Oysters Are Ready to Eat—Yet Banned From Sale" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
+              <picture>
+                <source srcset="/news/2027-01-01-danske-osters-er-klar-men-forbudt/hero.webp" type="image/webp">
+                <img src="/news/2027-01-01-danske-osters-er-klar-men-forbudt/hero.jpg" alt="Danish Oysters Are Ready to Eat—Yet Banned From Sale" width="800" height="500" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="p-5 space-y-2 flex-grow flex flex-col justify-between">
               <div class="space-y-1.5">
                 <div class="flex items-center justify-between gap-2 text-[11px]">
-                  <span class="text-amber-400 font-semibold uppercase tracking-wider">MAD &amp; MYSTERIUM</span>
-                  <span class="text-slate-500">1 Jan 2027</span>
+                  <span class="text-amber-400 font-semibold">Mysteries &amp; Crime</span>
+                  <span class="text-slate-400">1 Jan 2027</span>
                 </div>
-                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">Danske østers er klar – men forbudt at sælge</h3>
+                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug" lang="da">Danske østers er klar – men forbudt at sælge</h3>
                 <p class="text-xs text-slate-400">Danish Oysters Are Ready to Eat—Yet Banned From Sale</p>
               </div>
               <div class="pt-2 text-xs font-semibold text-amber-400">Read + Audio + Quiz →</div>
@@ -390,15 +503,18 @@
           </a>
           <a href="/news/2026-12-31-flere-byer-dropper-privat-fyrvaerkeri/" class="rounded-2xl bg-nordic-900/90 border border-slate-800 hover:border-amber-500/40 overflow-hidden flex flex-col transition-all group">
             <div class="aspect-[16/10] bg-nordic-950 overflow-hidden">
-              <img src="/news/2026-12-31-flere-byer-dropper-privat-fyrvaerkeri/hero.jpg" alt="Shared Shows: Danish Towns Ditch Private Backyard Fireworks" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
+              <picture>
+                <source srcset="/news/2026-12-31-flere-byer-dropper-privat-fyrvaerkeri/hero.webp" type="image/webp">
+                <img src="/news/2026-12-31-flere-byer-dropper-privat-fyrvaerkeri/hero.jpg" alt="Shared Shows: Danish Towns Ditch Private Backyard Fireworks" width="800" height="500" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="p-5 space-y-2 flex-grow flex flex-col justify-between">
               <div class="space-y-1.5">
                 <div class="flex items-center justify-between gap-2 text-[11px]">
-                  <span class="text-amber-400 font-semibold uppercase tracking-wider">KULTUR &amp; TRADITION</span>
-                  <span class="text-slate-500">31 Dec 2026</span>
+                  <span class="text-amber-400 font-semibold">Culture &amp; History</span>
+                  <span class="text-slate-400">31 Dec 2026</span>
                 </div>
-                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">Fælles shows: Flere byer dropper privat fyrværkeri</h3>
+                <h3 class="text-base font-bold text-white group-hover:text-amber-400 transition-colors leading-snug" lang="da">Fælles shows: Flere byer dropper privat fyrværkeri</h3>
                 <p class="text-xs text-slate-400">Shared Shows: Danish Towns Ditch Private Backyard Fireworks</p>
               </div>
               <div class="pt-2 text-xs font-semibold text-amber-400">Read + Audio + Quiz →</div>
@@ -406,202 +522,353 @@
           </a>
         </div>
         <!-- LATEST_NEWS_END -->
+      </div>
+    </section>
 
-        <!-- Interactive Top 300 Words Promo Strip -->
-        <div class="rounded-2xl bg-gradient-to-r from-nordic-800 to-nordic-900 border border-amber-500/25 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div class="space-y-1">
-            <div class="text-xs font-semibold uppercase tracking-widest text-amber-400">Free Vocabulary Trainer</div>
-            <h3 class="text-lg sm:text-xl font-bold text-white">Master the Top 100 &amp; Top 300 Danish Words</h3>
-            <p class="text-xs sm:text-sm text-slate-300">Native Danish pronunciation audio, progress tracker, flashcards, and 60-second listening mini-games.</p>
-          </div>
-          <a href="/words/" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all whitespace-nowrap text-center shadow-lg shadow-amber-500/15">
-            Practice Core Words →
+    <!-- Top 300 Core Words + Method -->
+    <section id="method" class="scroll-mt-24 max-w-6xl mx-auto px-4 sm:px-6 py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+      <div class="lg:col-span-6 rounded-3xl bg-nordic-800/70 border border-slate-700/80 p-6 sm:p-8 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Free Interactive Trainer</div>
+          <h2 class="text-2xl font-bold text-white">Top 300 Core Danish Words</h2>
+          <p class="text-sm text-slate-300 leading-relaxed">Master the exact 300 words that unlock Book 1 (<em lang="da">Vågn op!</em>) and everyday Danish conversation. Includes native pronunciation clips, flashcards, 60-Second Word Sprint, and Listen &amp; Pick games—zero account needed.</p>
+        </div>
+        <div>
+          <a href="/words/" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-wide transition-all inline-flex items-center min-h-[44px]">
+            Launch Core Words Trainer →
           </a>
         </div>
       </div>
-    </section>
 
-    <!-- The Method Section -->
-    <section id="method" class="py-20 border-b border-slate-800 bg-nordic-800/40">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
-          <span class="text-xs font-semibold uppercase tracking-widest text-amber-400">The Approach</span>
-          <h2 class="text-3xl sm:text-4xl font-bold text-white">Learn Danish Through Stories, Not Drills</h2>
-          <p class="text-slate-400 font-serif-body">
-            Isolated word lists rarely stick. Whether you start with an original Copenhagen mystery or dive into a classic novel in clear Danish, Izaline books are engineered to keep you immersed in real stories.
+      <div id="about" class="scroll-mt-24 lg:col-span-6 rounded-3xl bg-nordic-800/50 border border-slate-800 p-6 sm:p-8 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">About Izaline Book Collection</div>
+          <h2 class="text-2xl font-bold text-white">Comprehensible Input, Crafted in Copenhagen</h2>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Published by <strong class="text-white">Izaline Book Collection</strong> (DBC-registered publisher (Dansk Bibliotekscenter, København)). We believe adults learn Danish fastest through gripping stories they actually want to finish—combining careful CEFR-guided vocabulary control, transparent AI-assisted drafting with thorough human editorial review, and free studio-clear Danish companion audio.
           </p>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div class="p-6 rounded-2xl bg-nordic-900/80 border border-slate-800 space-y-3">
-            <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 flex items-center justify-center text-xl font-bold">1</div>
-            <h3 class="text-lg font-bold text-white">Natural Comprehension</h3>
-            <p class="text-sm text-slate-400 leading-relaxed">
-              Clear sentence flow calibrated to each book's reading level lets you enjoy authentic Danish right away—without stopping on every line to wrestle with a dictionary.
-            </p>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-nordic-900/80 border border-slate-800 space-y-3">
-            <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex items-center justify-center text-xl font-bold">2</div>
-            <h3 class="text-lg font-bold text-white">Focused Vocabulary Support</h3>
-            <p class="text-sm text-slate-400 leading-relaxed">
-              Tap-to-translate glosses highlight non-obvious Danish words in context, paired with chapter vocabulary tables, summaries, quizzes, and master glossaries.
-            </p>
-          </div>
-
-          <div class="p-6 rounded-2xl bg-nordic-900/80 border border-slate-800 space-y-3">
-            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl font-bold">3</div>
-            <h3 class="text-lg font-bold text-white">Free Audio Editions</h3>
-            <p class="text-sm text-slate-400 leading-relaxed">
-              Every book includes a free browser-based Danish audio companion so you connect written Danish directly to natural spoken rhythm and pronunciation.
-            </p>
-          </div>
+        <div class="flex flex-wrap gap-3 text-xs">
+          <a href="/audio/" class="text-amber-400 hover:text-amber-300 font-semibold">Explore Free Audio Library →</a>
+          <span class="text-slate-600" aria-hidden="true">|</span>
+          <a href="mailto:contact@izaline.eu" class="text-slate-300 hover:text-amber-400">contact@izaline.eu</a>
         </div>
       </div>
     </section>
 
-    <!-- New Releases Waitlist Section -->
-    <section id="waitlist" class="py-20 border-b border-slate-800">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6">
-        <div class="rounded-3xl bg-gradient-to-br from-nordic-800 to-nordic-900 border border-slate-700/70 p-8 sm:p-12 space-y-6 relative overflow-hidden shadow-2xl">
-          <div class="space-y-2">
-            <span class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Upcoming Releases</span>
-            <h2 class="text-2xl sm:text-3xl font-bold text-white">Be First to Know When New Books Launch</h2>
-          </div>
-          <p class="text-slate-300 font-serif-body leading-relaxed">
-            Get a quick email when <em>Book 3: Avisen</em> in the <em>Hvem er jeg?</em> series, our next graded Sherlock Holmes &amp; world classics, and future Danish readers launch on Kindle with free companion audio.
-          </p>
-
-          <!-- Waitlist Email Signup Form -->
-          <div class="pt-2 space-y-3">
-            <div class="text-sm font-semibold text-white">Join the Izaline release list:</div>
-            <form id="waitlist-form" action="https://formspree.io/f/xljbkbny" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-lg">
-              <input type="hidden" name="_subject" value="New Release Waitlist Subscriber (izaline.eu)">
-              <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
-              <input type="email" id="waitlist-email" name="email" required placeholder="Enter your email address..." class="px-4 py-3 rounded-xl bg-nordic-950/90 border border-slate-700 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 flex-grow transition-all">
-              <button type="submit" id="waitlist-btn" class="px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs uppercase tracking-wider transition-all whitespace-nowrap shadow-lg shadow-amber-500/10">
-                Notify Me on Release
-              </button>
-            </form>
-            <div id="waitlist-success" class="hidden p-4 rounded-xl bg-emerald-950/60 border border-emerald-500/40 text-emerald-300 text-sm flex items-center gap-2">
-              <svg class="w-5 h-5 flex-shrink-0 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span><strong>Mange tak!</strong> You're on the release list. We will email you the moment our next Danish graded readers launch.</span>
-            </div>
-            <div id="waitlist-error" class="hidden p-4 rounded-xl bg-rose-950/60 border border-rose-500/40 text-rose-200 text-sm">
-              Could not reach the signup service right now. Please try again or email <a href="mailto:contact@izaline.eu?subject=New%20Releases%20Waitlist" class="underline text-amber-300 hover:text-amber-200">contact@izaline.eu</a> directly.
-            </div>
-            <p class="text-[11px] text-slate-500">We respect your privacy. No spam—only direct release announcements from Izaline Book Collection.</p>
-          </div>
-        </div>
+    <!-- Waitlist / Reader List -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
+    <section id="waitlist-form" class="scroll-mt-24 rounded-3xl bg-nordic-800/70 border border-slate-700/80 p-6 sm:p-8 space-y-4">
+      <div class="max-w-2xl space-y-1.5">
+        <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Reader List</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-white">Get Launch Alerts for Book 3 &amp; Upcoming Classics</h2>
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">Join the Izaline Reader List for free release notifications when Hvem er jeg? Book 3 (Avisen) and our next B1+ Graded Classic arrive on Kindle.</p>
       </div>
+      <form id="signup-form-homepage" action="https://formspree.io/f/xljbkbny" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-xl" data-izaline-signup="homepage">
+        <input type="hidden" name="_subject" value="Izaline Reader List (homepage)">
+        <input type="hidden" name="source" value="homepage">
+        <label for="signup-email-homepage" class="sr-only">Email address</label>
+        <input id="signup-email-homepage" name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="flex-grow px-4 py-3 rounded-xl bg-nordic-950 border border-slate-700 text-sm text-white placeholder-slate-400 focus:border-amber-500 min-h-[44px]">
+        <button type="submit" class="px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm tracking-wide transition-all shadow-lg shadow-amber-500/20 min-h-[44px] whitespace-nowrap">
+          Notify Me
+        </button>
+      </form>
+      <p id="signup-status-homepage" class="text-xs text-slate-400" aria-live="polite">
+        Processed via Formspree solely for Izaline release alerts. See our <a href="/privacy.html" class="text-amber-400 underline hover:text-amber-300">Privacy Policy</a>.
+      </p>
     </section>
-
-    <!-- About Publisher Section -->
-    <section id="about" class="py-16 border-b border-slate-800 bg-nordic-900">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-4">
-        <h2 class="text-2xl font-bold text-white font-cinzel">About Izaline Book Collection</h2>
-        <p class="text-slate-400 text-sm max-w-2xl mx-auto font-serif-body leading-relaxed">
-          Izaline Book Collection is an independent publisher based in Copenhagen. We create modern, accessible graded readers—both original Danish mysteries and unabridged world classics—for adult and young adult learners acquiring Danish as a foreign language.
-        </p>
-        <div class="pt-2 flex items-center justify-center gap-4">
-          <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-slate-400 text-xs">
-            Copenhagen, Denmark
-          </span>
-          <a href="mailto:contact@izaline.eu" class="text-xs text-amber-400/90 hover:text-amber-300 transition-colors flex items-center gap-1.5">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            <span>contact@izaline.eu</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
+    </div>
   </main>
 
-  <!-- Footer -->
-  <footer id="contact" class="border-t border-slate-800 bg-nordic-950 text-slate-400 text-xs py-10">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
-      <div class="space-y-1 text-center sm:text-left">
-        <div class="font-cinzel text-slate-200 font-bold text-sm tracking-wider">IZALINE BOOK COLLECTION</div>
-        <div class="text-slate-500">© 2027 Izaline Book Collection. All rights reserved. • Copenhagen, Denmark</div>
-      </div>
+  <footer id="contact" class="border-t border-slate-800 bg-nordic-950 text-slate-400 text-xs py-10 mt-auto">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="space-y-1 text-center md:text-left">
+          <div class="font-cinzel text-slate-100 font-bold text-sm tracking-wider">IZALINE BOOK COLLECTION</div>
+          <div class="text-slate-400">© 2027 Izaline Book Collection. DBC-registered publisher (Dansk Bibliotekscenter, København).</div>
+          <div class="text-slate-400">Daily Danish news &amp; learning reels on <span class="text-amber-400 font-medium">@easydanishmysteries</span>.</div>
+        </div>
 
-      <div class="flex flex-wrap items-center justify-center gap-6">
-        <a href="/#books" class="hover:text-amber-400 transition-colors">Books</a>
-        <a href="/news/" class="hover:text-amber-400 transition-colors">Daily News</a>
-        <a href="/words/" class="hover:text-amber-400 transition-colors">Core Words</a>
-        <a href="/audio/" class="hover:text-amber-400 transition-colors">Audio Library</a>
-        <a href="/privacy.html" class="hover:text-amber-400 transition-colors">Privacy Policy</a>
-        <a href="mailto:contact@izaline.eu" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          contact@izaline.eu
-        </a>
-        <div class="flex items-center gap-3 pl-2 border-l border-slate-800">
-          <a href="https://www.facebook.com/1385044434700051" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on Facebook" title="Facebook" data-umami-event="social-facebook" class="text-slate-400 hover:text-amber-400 transition-colors">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+        <nav class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5" aria-label="Footer navigation">
+          <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+          <a href="/#books" class="hover:text-amber-400 transition-colors">Books</a>
+          <a href="/audio/" class="hover:text-amber-400 transition-colors">Audio Library</a>
+          <a href="/news/" class="hover:text-amber-400 transition-colors">Daily News</a>
+          <a href="/words/" class="hover:text-amber-400 transition-colors">Core Words</a>
+          <a href="/news/feed.xml" class="hover:text-amber-400 transition-colors">RSS Feed</a>
+          <a href="/privacy.html" class="hover:text-amber-400 transition-colors">Privacy Policy</a>
+          <a href="mailto:contact@izaline.eu" class="hover:text-amber-400 transition-colors inline-flex items-center gap-1.5">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            contact@izaline.eu
           </a>
-          <a href="https://www.instagram.com/easydanishmysteries/" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on Instagram" title="Instagram" data-umami-event="social-instagram" class="text-slate-400 hover:text-amber-400 transition-colors">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="https://www.facebook.com/1385044434700051" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on Facebook" title="Facebook" data-umami-event="social-facebook" class="p-2 rounded-lg text-slate-400 hover:text-amber-400 hover:bg-nordic-900 transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
           </a>
-          <a href="https://www.tiktok.com/@easydanishmysteries" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on TikTok" title="TikTok" data-umami-event="social-tiktok" class="text-slate-400 hover:text-amber-400 transition-colors">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.81a8.26 8.26 0 004.76 1.5v-3.4a4.85 4.85 0 01-1-.22z"/></svg>
+          <a href="https://www.instagram.com/easydanishmysteries/" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on Instagram" title="Instagram" data-umami-event="social-instagram" class="p-2 rounded-lg text-slate-400 hover:text-amber-400 hover:bg-nordic-900 transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
           </a>
-          <a href="https://www.youtube.com/@EasyDanishMysteries" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on YouTube" title="YouTube" data-umami-event="social-youtube" class="text-slate-400 hover:text-amber-400 transition-colors">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          <a href="https://www.tiktok.com/@easydanishmysteries" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on TikTok" title="TikTok" data-umami-event="social-tiktok" class="p-2 rounded-lg text-slate-400 hover:text-amber-400 hover:bg-nordic-900 transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.81a8.26 8.26 0 004.76 1.5v-3.4a4.85 4.85 0 01-1-.22z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@EasyDanishMysteries" target="_blank" rel="noopener noreferrer" aria-label="Easy Danish Mysteries on YouTube" title="YouTube" data-umami-event="social-youtube" class="p-2 rounded-lg text-slate-400 hover:text-amber-400 hover:bg-nordic-900 transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
           </a>
         </div>
       </div>
     </div>
   </footer>
+  <div id="sample-modal-vagn-op" class="sample-modal-backdrop hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-sm p-4 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="sample-title-vagn-op">
+    <div class="w-full max-w-2xl max-h-[88vh] overflow-y-auto rounded-3xl bg-nordic-950 border border-slate-700 shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">A1 Beginner • ~300 Core Words</div>
+          <h3 id="sample-title-vagn-op" class="text-xl sm:text-2xl font-bold text-white" lang="da">Kapitel 1: Mørke og lys</h3>
+          <p class="text-xs text-slate-400">Chapter 1: Darkness and Light</p>
+        </div>
+        <button type="button" data-close-sample class="min-w-[40px] min-h-[40px] rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 flex items-center justify-center shrink-0" aria-label="Close sample preview">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
 
-  <script>
-    const waitlistForm = document.getElementById('waitlist-form');
-    if (waitlistForm) {
-      waitlistForm.addEventListener('submit', async function(e) {
-        e.preventDefault();
-        const emailInput = document.getElementById('waitlist-email');
-        const submitBtn = document.getElementById('waitlist-btn');
-        const successMsg = document.getElementById('waitlist-success');
-        const errorMsg = document.getElementById('waitlist-error');
-        const email = emailInput.value.trim();
-        if (!email) return;
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button type="button" data-preview-audio="https://media.izaline-studios.workers.dev/audio/vagn-op/chapter_01.mp3" data-preview-book="vagn-op" data-preview-idle="Listen 45s Audio Preview" aria-pressed="false" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-amber-500/40 text-amber-300 font-semibold text-xs inline-flex items-center gap-2 min-h-[42px]">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <span data-preview-text>Listen 45s Audio Preview</span>
+        </button>
+        <a href="/books/vagn-op/" class="text-xs font-semibold text-slate-300 hover:text-amber-400 underline">Full book details →</a>
+      </div>
 
-        errorMsg.classList.add('hidden');
-        submitBtn.disabled = true;
-        submitBtn.innerText = 'Sending...';
+      <div class="space-y-3">
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Alt er mørkt. Alt er stille.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">mørkt</strong><span class="text-slate-400">= dark (neuter)</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">stille</strong><span class="text-slate-400">= quiet / still</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-vagn-op-en-0" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-vagn-op-en-0" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">Everything is dark. Everything is quiet.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Langsomt mærker hun sin krop. Sengen under hende er blød, men kold. Luften i rummet er kølig og ren.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">mærker</strong><span class="text-slate-400">= feels / senses</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">blød</strong><span class="text-slate-400">= soft</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">kølig</strong><span class="text-slate-400">= cool</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-vagn-op-en-1" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-vagn-op-en-1" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">Slowly she feels her body. The bed beneath her is soft, yet cold. The air in the room is cool and clean.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Hvor er hun? Pludselig gør det ondt. Hovedet. Det gør ondt i hovedet. Meget ondt.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">pludselig</strong><span class="text-slate-400">= suddenly</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">gør det ondt</strong><span class="text-slate-400">= it hurts</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-vagn-op-en-2" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-vagn-op-en-2" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">Where is she? Suddenly it hurts. Her head. Her head hurts. It hurts a lot.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">En hånd finder vej op til panden. Fingrene rører ved noget blødt. En bandage. Om hovedet sidder en hvid bandage.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">panden</strong><span class="text-slate-400">= the forehead</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">rører ved</strong><span class="text-slate-400">= touches</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-vagn-op-en-3" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-vagn-op-en-3" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">A hand finds its way up to her forehead. Her fingers touch something soft. A bandage. Around her head sits a white bandage.</p>
+          </div>
+      </div>
 
-        try {
-          const res = await fetch('https://formspree.io/f/xljbkbny', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              'Accept': 'application/json'
-            },
-            body: JSON.stringify({
-              email: email,
-              _subject: 'New Release Waitlist Subscriber (Book 3 & Classics)',
-              interest: 'Izaline Book Collection release notifications (Book 3 Avisen & Graded Classics)'
-            })
-          });
-          if (res.ok) {
-            if (window.umami && typeof window.umami.track === 'function') {
-              window.umami.track('waitlist-signup');
-            }
-            waitlistForm.classList.add('hidden');
-            successMsg.classList.remove('hidden');
-          } else {
-            errorMsg.classList.remove('hidden');
-            submitBtn.disabled = false;
-            submitBtn.innerText = 'Notify Me on Release';
-          }
-        } catch (err) {
-          errorMsg.classList.remove('hidden');
-          submitBtn.disabled = false;
-          submitBtn.innerText = 'Notify Me on Release';
-        }
-      });
-    }
-  </script>
+      <div class="pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <p class="text-xs text-slate-400">Could you follow that? You are ready for the full book.</p>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.amazon.com/dp/B0HRJF6DF4" data-amazon-asin="B0HRJF6DF4" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs min-h-[42px] inline-flex items-center">
+            Read on Kindle (<span data-amazon-store-label>Amazon</span>) →
+          </a>
+          <a href="/audio/vagn-op/" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs min-h-[42px] inline-flex items-center">
+            Open Full Audio
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="sample-modal-det-forkerte-hjem" class="sample-modal-backdrop hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-sm p-4 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="sample-title-det-forkerte-hjem">
+    <div class="w-full max-w-2xl max-h-[88vh] overflow-y-auto rounded-3xl bg-nordic-950 border border-slate-700 shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">A1–A2 Beginner+ • ~580 Core Words</div>
+          <h3 id="sample-title-det-forkerte-hjem" class="text-xl sm:text-2xl font-bold text-white" lang="da">Kapitel 1: Farvel til værelse 214</h3>
+          <p class="text-xs text-slate-400">Chapter 1: Goodbye to Room 214</p>
+        </div>
+        <button type="button" data-close-sample class="min-w-[40px] min-h-[40px] rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 flex items-center justify-center shrink-0" aria-label="Close sample preview">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button type="button" data-preview-audio="https://media.izaline-studios.workers.dev/audio/det-forkerte-hjem/chapter_01.mp3" data-preview-book="det-forkerte-hjem" data-preview-idle="Listen 45s Audio Preview" aria-pressed="false" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-amber-500/40 text-amber-300 font-semibold text-xs inline-flex items-center gap-2 min-h-[42px]">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <span data-preview-text>Listen 45s Audio Preview</span>
+        </button>
+        <a href="/books/det-forkerte-hjem/" class="text-xs font-semibold text-slate-300 hover:text-amber-400 underline">Full book details →</a>
+      </div>
+
+      <div class="space-y-3">
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Værelse 214 er helt stille. Freja står ved den åbne dør. Hendes hånd er nede i lommen. Den rører ved den tunge nøgle med mærket 4B.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">lommen</strong><span class="text-slate-400">= the pocket</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">tunge</strong><span class="text-slate-400">= heavy</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">nøgle</strong><span class="text-slate-400">= key</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-det-forkerte-hjem-en-0" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-det-forkerte-hjem-en-0" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">Room 214 is completely quiet. Freja stands by the open door. Her hand is down in her pocket. It touches the heavy key marked 4B.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Foran hende står Lukas. Han ser på hende med varme, brune øjne, og på sengen ligger de store, røde blomster.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">foran</strong><span class="text-slate-400">= in front of</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">blomster</strong><span class="text-slate-400">= flowers</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-det-forkerte-hjem-en-1" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-det-forkerte-hjem-en-1" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">In front of her stands Lukas. He looks at her with warm brown eyes, and on the bed lie the big red flowers.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">»Jeg er din kæreste, Freja,« siger Lukas stille. »Jeg tager dig med hjem nu. Du skal sove og have det godt i vores hjem.«</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">kæreste</strong><span class="text-slate-400">= boyfriend / partner</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">vores</strong><span class="text-slate-400">= our</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-det-forkerte-hjem-en-2" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-det-forkerte-hjem-en-2" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">&quot;I am your boyfriend, Freja,&quot; Lukas says quietly. &quot;I&#x27;m taking you home now. You should sleep and feel well in our home.&quot;</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Kan hun stole på ham? Nej, tænker hun. Jeg kan ikke stole på nogen. Nu må hun være meget forsigtig.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">stole på</strong><span class="text-slate-400">= to trust</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">forsigtig</strong><span class="text-slate-400">= careful</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-det-forkerte-hjem-en-3" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-det-forkerte-hjem-en-3" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">Can she trust him? No, she thinks. I cannot trust anyone. Now she must be very careful.</p>
+          </div>
+      </div>
+
+      <div class="pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <p class="text-xs text-slate-400">Could you follow that? You are ready for the full book.</p>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.amazon.com/dp/B0HYLDTL5C" data-amazon-asin="B0HYLDTL5C" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs min-h-[42px] inline-flex items-center">
+            Read on Kindle (<span data-amazon-store-label>Amazon</span>) →
+          </a>
+          <a href="/audio/det-forkerte-hjem/" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs min-h-[42px] inline-flex items-center">
+            Open Full Audio
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="sample-modal-a-study-in-scarlet" class="sample-modal-backdrop hidden fixed inset-0 z-50 bg-slate-950/85 backdrop-blur-sm p-4 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="sample-title-a-study-in-scarlet">
+    <div class="w-full max-w-2xl max-h-[88vh] overflow-y-auto rounded-3xl bg-nordic-950 border border-slate-700 shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-xs uppercase tracking-widest text-amber-400 font-semibold">B1+ Upper-Intermediate • Unabridged Classic</div>
+          <h3 id="sample-title-a-study-in-scarlet" class="text-xl sm:text-2xl font-bold text-white" lang="da">Kapitel 1: Hr. Sherlock Holmes (Del 1)</h3>
+          <p class="text-xs text-slate-400">Chapter 1: Mr. Sherlock Holmes — Unit 1</p>
+        </div>
+        <button type="button" data-close-sample class="min-w-[40px] min-h-[40px] rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 flex items-center justify-center shrink-0" aria-label="Close sample preview">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button type="button" data-preview-audio="https://media.izaline-studios.workers.dev/audio/a-study-in-scarlet/unit-01.mp3" data-preview-book="a-study-in-scarlet" data-preview-idle="Listen 45s Audio Preview" aria-pressed="false" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-amber-500/40 text-amber-300 font-semibold text-xs inline-flex items-center gap-2 min-h-[42px]">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <span data-preview-text>Listen 45s Audio Preview</span>
+        </button>
+        <a href="/books/en-studie-i-roedt/" class="text-xs font-semibold text-slate-300 hover:text-amber-400 underline">Full book details →</a>
+      </div>
+
+      <div class="space-y-3">
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">I året 1878 tog jeg min eksamen som læge ved universitetet i London. Derefter rejste jeg til Netley for at gennemgå den særlige uddannelse for militærlæger.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">gennemgå</strong><span class="text-slate-400">= to go through / complete</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">uddannelse</strong><span class="text-slate-400">= training / education</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-a-study-in-scarlet-en-0" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-a-study-in-scarlet-en-0" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">In the year 1878 I took my degree of Doctor of Medicine at the University of London, and proceeded to Netley to go through the course prescribed for surgeons in the army.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Inden jeg nåede frem, brød den anden afghanske krig ud. Skibet lagde til i Bombay. Der hørte jeg, at mit korps allerede var rykket gennem bjergpassene.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">brød ud</strong><span class="text-slate-400">= broke out</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">lagde til</strong><span class="text-slate-400">= docked / landed</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">rykket</strong><span class="text-slate-400">= advanced / moved</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-a-study-in-scarlet-en-1" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-a-study-in-scarlet-en-1" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">Before I could arrive, the second Afghan war had broken out. On landing at Bombay, I learned that my corps had already advanced through the passes.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Krigen bragte mange ære og forfremmelse. For mig førte den kun uheld og ulykke med sig.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">ære</strong><span class="text-slate-400">= honour</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">forfremmelse</strong><span class="text-slate-400">= promotion</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">uheld</strong><span class="text-slate-400">= misfortune / bad luck</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-a-study-in-scarlet-en-2" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-a-study-in-scarlet-en-2" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">The campaign brought honours and promotion to many, but for me it had nothing but misfortune and disaster.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-nordic-900/90 border border-slate-800 space-y-2">
+            <p class="font-serif-body text-base text-slate-100 leading-relaxed" lang="da">Heldigvis viste min oppasser, Murray, stor trofasthed og ægte tapperhed. Gennem fare og kaos bragte han mig sikkert tilbage til de britiske linjer.</p>
+            <div class="flex flex-wrap gap-1.5 pt-0.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">oppasser</strong><span class="text-slate-400">= orderly / attendant</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">trofasthed</strong><span class="text-slate-400">= loyalty / faithfulness</span></span><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-nordic-950 border border-slate-700 text-[11px]"><strong class="text-amber-300" lang="da">tapperhed</strong><span class="text-slate-400">= courage / bravery</span></span></div>
+            <button type="button" data-toggle-sample-en="modal-a-study-in-scarlet-en-3" aria-expanded="false" class="text-[11px] font-semibold text-amber-400 hover:text-amber-300 transition-colors">
+              Show English
+            </button>
+            <p id="modal-a-study-in-scarlet-en-3" class="hidden text-xs sm:text-sm text-slate-300 pl-3 border-l-2 border-amber-500/40 leading-relaxed">Fortunately my orderly, Murray, showed great loyalty and true courage. Through danger and chaos he brought me safely back to the British lines.</p>
+          </div>
+      </div>
+
+      <div class="pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3">
+        <p class="text-xs text-slate-400">Could you follow that? You are ready for the full book.</p>
+        <div class="flex flex-wrap gap-2">
+          <a href="https://www.amazon.com/dp/B0HYPH33YC" data-amazon-asin="B0HYPH33YC" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs min-h-[42px] inline-flex items-center">
+            Read on Kindle (<span data-amazon-store-label>Amazon</span>) →
+          </a>
+          <a href="/audio/a-study-in-scarlet/" class="px-4 py-2.5 rounded-xl bg-nordic-800 hover:bg-nordic-700 border border-slate-700 text-slate-200 font-semibold text-xs min-h-[42px] inline-flex items-center">
+            Open Full Audio
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/site-nav.js"></script>
   <script src="/js/amazon-router.js"></script>
-
+  <script src="/js/audio-player.js"></script>
+  <script>
+    (function () {
+      document.querySelectorAll('[data-izaline-signup]').forEach(function (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var source = form.getAttribute('data-izaline-signup') || 'site';
+          var statusEl = document.getElementById('signup-status-' + source);
+          var btn = form.querySelector('button[type="submit"]');
+          if (btn) btn.disabled = true;
+          if (statusEl) {
+            statusEl.textContent = 'Sending...';
+            statusEl.className = 'text-xs text-amber-300';
+          }
+          fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { Accept: 'application/json' }
+          }).then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            form.reset();
+            if (statusEl) {
+              statusEl.textContent = 'You are on the list! We will email you when the next Danish book & audio release drops.';
+              statusEl.className = 'text-xs text-emerald-300 font-medium';
+            }
+            if (window.umami && typeof window.umami.track === 'function') {
+              window.umami.track('waitlist-signup', { source: source, page: window.location.pathname || '/' });
+            }
+          }).catch(function () {
+            if (statusEl) {
+              statusEl.textContent = 'Could not submit right now. Please try again or email contact@izaline.eu.';
+              statusEl.className = 'text-xs text-rose-300';
+            }
+          }).finally(function () {
+            if (btn) btn.disabled = false;
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

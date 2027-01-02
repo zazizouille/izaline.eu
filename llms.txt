@@ -1,0 +1,29 @@
+# Izaline Book Collection
+
+> Danish graded readers, easy Danish mysteries, free companion audiobooks, daily easy Danish news, and a 300-word core Danish trainer — published in Copenhagen, Denmark (DBC-registered imprint).
+
+## Core Website Sections
+- [Catalog & Home](https://izaline.eu/): Full Danish graded reader catalog organized by CEFR level (`A1` to `B1+`).
+- [Free Audio Companion Library](https://izaline.eu/audio/): Zero-login browser streaming of full companion audiobooks for every Izaline title.
+- [Easy Danish Daily News](https://izaline.eu/news/): Real Danish news stories in clear, slow Danish with tap-to-reveal English translations, slow audio, grammar spotlights, cultural context, and quizzes. ([RSS Feed](https://izaline.eu/news/feed.xml))
+- [Top 300 Core Danish Words](https://izaline.eu/words/): Interactive Danish vocabulary trainer with native pronunciation clips, flashcards, 60-second word sprint, and listening quizzes.
+
+## Published Books (Amazon Kindle + Free Companion Audio)
+1. **Vågn op!** (*Wake Up!*) — *Hvem er jeg?* Book 1 (Beginner / A1 • ~300 Core Words • 10 chapters)
+   - Book Page: https://izaline.eu/books/vagn-op/
+   - Free Audio Companion: https://izaline.eu/audio/vagn-op/
+   - Amazon ASIN: `B0HRJF6DF4`
+2. **Det forkerte hjem** (*The Wrong Home*) — *Hvem er jeg?* Book 2 (Beginner+ / A1–A2 • ~580 Core Words • 10 chapters)
+   - Book Page: https://izaline.eu/books/det-forkerte-hjem/
+   - Free Audio Companion: https://izaline.eu/audio/det-forkerte-hjem/
+   - Amazon ASIN: `B0HYLDTL5C`
+3. **En studie i rødt** (*A Study in Scarlet* by Sir Arthur Conan Doyle) — Classic Literature in Graded Danish (Upper-Intermediate / B1+ • 14 unabridged chapters across 37 reading units • 4h 33m audio)
+   - Book Page: https://izaline.eu/books/en-studie-i-roedt/
+   - Free Audio Companion: https://izaline.eu/audio/a-study-in-scarlet/
+   - Amazon ASIN: `B0HYPH33YC`
+
+## Imprint & Contact
+- Publisher: Izaline Book Collection (Registreret ved Dansk Bibliotekscenter — DBC), Copenhagen, Denmark
+- Social (`@easydanishmysteries`): Facebook, Instagram, TikTok, YouTube
+- Contact: contact@izaline.eu
+- Privacy Policy: https://izaline.eu/privacy.html

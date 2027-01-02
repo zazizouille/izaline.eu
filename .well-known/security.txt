@@ -1,0 +1,5 @@
+Contact: mailto:contact@izaline.eu
+Expires: 2028-01-01T00:00:00.000Z
+Preferred-Languages: en, da
+Canonical: https://izaline.eu/.well-known/security.txt
+Policy: https://izaline.eu/privacy.html

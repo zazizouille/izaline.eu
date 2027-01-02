@@ -1,0 +1,360 @@
+{
+  "slug": "a-study-in-scarlet",
+  "r2_prefix": "audio/a-study-in-scarlet",
+  "default_speed": 1.0,
+  "speeds": [
+    0.8,
+    0.9,
+    1.0,
+    1.15
+  ],
+  "unit_label": "Unit",
+  "parts": [
+    {
+      "part": 1,
+      "label": "Part I (1–18)",
+      "heading": "Del 1: Optegnelser fra dr. John H. Watson (Units 1–18)"
+    },
+    {
+      "part": 2,
+      "label": "Part II (19–37)",
+      "heading": "Del 2: De helliges land (Units 19–37)"
+    }
+  ],
+  "editions": [],
+  "tracks": [
+    {
+      "id": 1,
+      "uid": "01",
+      "part": 1,
+      "title": "Kapitel 1: Hr. Sherlock Holmes (1/2)",
+      "subtitle": "Chapter 1: Mr. Sherlock Holmes — Part 1 of 2",
+      "dur": "7:18",
+      "file": "unit-01.mp3"
+    },
+    {
+      "id": 2,
+      "uid": "02",
+      "part": 1,
+      "title": "Kapitel 1: Hr. Sherlock Holmes (2/2)",
+      "subtitle": "Chapter 1: Mr. Sherlock Holmes — Part 2 of 2",
+      "dur": "10:03",
+      "file": "unit-02.mp3"
+    },
+    {
+      "id": 3,
+      "uid": "03",
+      "part": 1,
+      "title": "Kapitel 2: Deduktionens videnskab (1/3)",
+      "subtitle": "Chapter 2: The Science of Deduction — Part 1 of 3",
+      "dur": "8:30",
+      "file": "unit-03.mp3"
+    },
+    {
+      "id": 4,
+      "uid": "04",
+      "part": 1,
+      "title": "Kapitel 2: Deduktionens videnskab (2/3)",
+      "subtitle": "Chapter 2: The Science of Deduction — Part 2 of 3",
+      "dur": "7:22",
+      "file": "unit-04.mp3"
+    },
+    {
+      "id": 5,
+      "uid": "05",
+      "part": 1,
+      "title": "Kapitel 2: Deduktionens videnskab (3/3)",
+      "subtitle": "Chapter 2: The Science of Deduction — Part 3 of 3",
+      "dur": "5:08",
+      "file": "unit-05.mp3"
+    },
+    {
+      "id": 6,
+      "uid": "06",
+      "part": 1,
+      "title": "Kapitel 3: Mysteriet i Lauriston Gardens (1/3)",
+      "subtitle": "Chapter 3: The Lauriston Gardens Mystery — Part 1 of 3",
+      "dur": "8:21",
+      "file": "unit-06.mp3"
+    },
+    {
+      "id": 7,
+      "uid": "07",
+      "part": 1,
+      "title": "Kapitel 3: Mysteriet i Lauriston Gardens (2/3)",
+      "subtitle": "Chapter 3: The Lauriston Gardens Mystery — Part 2 of 3",
+      "dur": "8:11",
+      "file": "unit-07.mp3"
+    },
+    {
+      "id": 8,
+      "uid": "08",
+      "part": 1,
+      "title": "Kapitel 3: Mysteriet i Lauriston Gardens (3/3)",
+      "subtitle": "Chapter 3: The Lauriston Gardens Mystery — Part 3 of 3",
+      "dur": "7:21",
+      "file": "unit-08.mp3"
+    },
+    {
+      "id": 9,
+      "uid": "09",
+      "part": 1,
+      "title": "Kapitel 4: Hvad John Rance havde at fortælle (1/2)",
+      "subtitle": "Chapter 4: What John Rance Had to Tell — Part 1 of 2",
+      "dur": "7:31",
+      "file": "unit-09.mp3"
+    },
+    {
+      "id": 10,
+      "uid": "10",
+      "part": 1,
+      "title": "Kapitel 4: Hvad John Rance havde at fortælle (2/2)",
+      "subtitle": "Chapter 4: What John Rance Had to Tell — Part 2 of 2",
+      "dur": "8:09",
+      "file": "unit-10.mp3"
+    },
+    {
+      "id": 11,
+      "uid": "11",
+      "part": 1,
+      "title": "Kapitel 5: Vores annonce bringer en gæst (1/2)",
+      "subtitle": "Chapter 5: Our Advertisement Brings a Visitor — Part 1 of 2",
+      "dur": "7:50",
+      "file": "unit-11.mp3"
+    },
+    {
+      "id": 12,
+      "uid": "12",
+      "part": 1,
+      "title": "Kapitel 5: Vores annonce bringer en gæst (2/2)",
+      "subtitle": "Chapter 5: Our Advertisement Brings a Visitor — Part 2 of 2",
+      "dur": "7:44",
+      "file": "unit-12.mp3"
+    },
+    {
+      "id": 13,
+      "uid": "13",
+      "part": 1,
+      "title": "Kapitel 6: Tobias Gregson viser, hvad han kan (1/3)",
+      "subtitle": "Chapter 6: Tobias Gregson Shows What He Can Do — Part 1 of 3",
+      "dur": "7:44",
+      "file": "unit-13.mp3"
+    },
+    {
+      "id": 14,
+      "uid": "14",
+      "part": 1,
+      "title": "Kapitel 6: Tobias Gregson viser, hvad han kan (2/3)",
+      "subtitle": "Chapter 6: Tobias Gregson Shows What He Can Do — Part 2 of 3",
+      "dur": "8:38",
+      "file": "unit-14.mp3"
+    },
+    {
+      "id": 15,
+      "uid": "15",
+      "part": 1,
+      "title": "Kapitel 6: Tobias Gregson viser, hvad han kan (3/3)",
+      "subtitle": "Chapter 6: Tobias Gregson Shows What He Can Do — Part 3 of 3",
+      "dur": "4:41",
+      "file": "unit-15.mp3"
+    },
+    {
+      "id": 16,
+      "uid": "16",
+      "part": 1,
+      "title": "Kapitel 7: Lys i mørket (1/3)",
+      "subtitle": "Chapter 7: Light in the Darkness — Part 1 of 3",
+      "dur": "8:11",
+      "file": "unit-16.mp3"
+    },
+    {
+      "id": 17,
+      "uid": "17",
+      "part": 1,
+      "title": "Kapitel 7: Lys i mørket (2/3)",
+      "subtitle": "Chapter 7: Light in the Darkness — Part 2 of 3",
+      "dur": "8:16",
+      "file": "unit-17.mp3"
+    },
+    {
+      "id": 18,
+      "uid": "18",
+      "part": 1,
+      "title": "Kapitel 7: Lys i mørket (3/3)",
+      "subtitle": "Chapter 7: Light in the Darkness — Part 3 of 3",
+      "dur": "3:58",
+      "file": "unit-18.mp3"
+    },
+    {
+      "id": 19,
+      "uid": "19",
+      "part": 2,
+      "title": "Kapitel 1: På den store alkalislette (1/3)",
+      "subtitle": "Chapter 1: On the Great Alkali Plain — Part 1 of 3",
+      "dur": "8:00",
+      "file": "unit-19.mp3"
+    },
+    {
+      "id": 20,
+      "uid": "20",
+      "part": 2,
+      "title": "Kapitel 1: På den store alkalislette (2/3)",
+      "subtitle": "Chapter 1: On the Great Alkali Plain — Part 2 of 3",
+      "dur": "8:19",
+      "file": "unit-20.mp3"
+    },
+    {
+      "id": 21,
+      "uid": "21",
+      "part": 2,
+      "title": "Kapitel 1: På den store alkalislette (3/3)",
+      "subtitle": "Chapter 1: On the Great Alkali Plain — Part 3 of 3",
+      "dur": "6:16",
+      "file": "unit-21.mp3"
+    },
+    {
+      "id": 22,
+      "uid": "22",
+      "part": 2,
+      "title": "Kapitel 2: Blomsten fra Utah (1/2)",
+      "subtitle": "Chapter 2: The Flower of Utah — Part 1 of 2",
+      "dur": "7:25",
+      "file": "unit-22.mp3"
+    },
+    {
+      "id": 23,
+      "uid": "23",
+      "part": 2,
+      "title": "Kapitel 2: Blomsten fra Utah (2/2)",
+      "subtitle": "Chapter 2: The Flower of Utah — Part 2 of 2",
+      "dur": "9:33",
+      "file": "unit-23.mp3"
+    },
+    {
+      "id": 24,
+      "uid": "24",
+      "part": 2,
+      "title": "Kapitel 3: John Ferrier taler med profeten (1/2)",
+      "subtitle": "Chapter 3: John Ferrier Talks with the Prophet — Part 1 of 2",
+      "dur": "8:28",
+      "file": "unit-24.mp3"
+    },
+    {
+      "id": 25,
+      "uid": "25",
+      "part": 2,
+      "title": "Kapitel 3: John Ferrier taler med profeten (2/2)",
+      "subtitle": "Chapter 3: John Ferrier Talks with the Prophet — Part 2 of 2",
+      "dur": "3:43",
+      "file": "unit-25.mp3"
+    },
+    {
+      "id": 26,
+      "uid": "26",
+      "part": 2,
+      "title": "Kapitel 4: En flugt for livet (1/3)",
+      "subtitle": "Chapter 4: A Flight for Life — Part 1 of 3",
+      "dur": "8:35",
+      "file": "unit-26.mp3"
+    },
+    {
+      "id": 27,
+      "uid": "27",
+      "part": 2,
+      "title": "Kapitel 4: En flugt for livet (2/3)",
+      "subtitle": "Chapter 4: A Flight for Life — Part 2 of 3",
+      "dur": "8:45",
+      "file": "unit-27.mp3"
+    },
+    {
+      "id": 28,
+      "uid": "28",
+      "part": 2,
+      "title": "Kapitel 4: En flugt for livet (3/3)",
+      "subtitle": "Chapter 4: A Flight for Life — Part 3 of 3",
+      "dur": "5:20",
+      "file": "unit-28.mp3"
+    },
+    {
+      "id": 29,
+      "uid": "29",
+      "part": 2,
+      "title": "Kapitel 5: Hævnens engle (1/3)",
+      "subtitle": "Chapter 5: The Avenging Angels — Part 1 of 3",
+      "dur": "7:40",
+      "file": "unit-29.mp3"
+    },
+    {
+      "id": 30,
+      "uid": "30",
+      "part": 2,
+      "title": "Kapitel 5: Hævnens engle (2/3)",
+      "subtitle": "Chapter 5: The Avenging Angels — Part 2 of 3",
+      "dur": "8:16",
+      "file": "unit-30.mp3"
+    },
+    {
+      "id": 31,
+      "uid": "31",
+      "part": 2,
+      "title": "Kapitel 5: Hævnens engle (3/3)",
+      "subtitle": "Chapter 5: The Avenging Angels — Part 3 of 3",
+      "dur": "6:21",
+      "file": "unit-31.mp3"
+    },
+    {
+      "id": 32,
+      "uid": "32",
+      "part": 2,
+      "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (1/4)",
+      "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 1 of 4",
+      "dur": "7:53",
+      "file": "unit-32.mp3"
+    },
+    {
+      "id": 33,
+      "uid": "33",
+      "part": 2,
+      "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (2/4)",
+      "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 2 of 4",
+      "dur": "7:23",
+      "file": "unit-33.mp3"
+    },
+    {
+      "id": 34,
+      "uid": "34",
+      "part": 2,
+      "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (3/4)",
+      "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 3 of 4",
+      "dur": "8:12",
+      "file": "unit-34.mp3"
+    },
+    {
+      "id": 35,
+      "uid": "35",
+      "part": 2,
+      "title": "Kapitel 6: Fortsættelse af dr. John Watsons erindringer (4/4)",
+      "subtitle": "Chapter 6: A Continuation of the Reminiscences of John Watson, M.D. — Part 4 of 4",
+      "dur": "4:20",
+      "file": "unit-35.mp3"
+    },
+    {
+      "id": 36,
+      "uid": "36",
+      "part": 2,
+      "title": "Kapitel 7: Slutningen (1/2)",
+      "subtitle": "Chapter 7: The Conclusion — Part 1 of 2",
+      "dur": "8:04",
+      "file": "unit-36.mp3"
+    },
+    {
+      "id": 37,
+      "uid": "37",
+      "part": 2,
+      "title": "Kapitel 7: Slutningen (2/2)",
+      "subtitle": "Chapter 7: The Conclusion — Part 2 of 2",
+      "dur": "5:16",
+      "file": "unit-37.mp3"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "det-forkerte-hjem",
+  "r2_prefix": "audio/det-forkerte-hjem",
+  "default_speed": 1.0,
+  "speeds": [
+    0.75,
+    0.85,
+    1.0,
+    1.15
+  ],
+  "unit_label": "Chapter",
+  "editions": [
+    {
+      "id": "full_story",
+      "title": "Full Story Edition (Uninterrupted)",
+      "subtitle": "All 10 chapters back-to-back in clear Danish — ideal for commuting & walking.",
+      "dur": "55:23",
+      "file": "det_forkerte_hjem_full_story.mp3",
+      "badge": "Story Only"
+    },
+    {
+      "id": "complete_edition",
+      "title": "Complete Study Edition (Story + Acoustic Zooming)",
+      "subtitle": "Every chapter paired with 3-step Acoustic Zooming drills (normal -> slow -> repeat pause).",
+      "dur": "1:19:32",
+      "file": "det_forkerte_hjem_complete_edition.mp3",
+      "badge": "Full Course"
+    }
+  ],
+  "tracks": [
+    {
+      "id": 1,
+      "part": 1,
+      "title": "Kapitel 1: Farvel til værelse 214",
+      "subtitle": "Freja prepares to leave Rigshospitalet with Lukas while hiding her growing doubts.",
+      "dur": "8:39",
+      "file": "chapter_01.mp3"
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "title": "Kapitel 2: Bilen gennem byen",
+      "subtitle": "A quiet drive through rain-swept Copenhagen toward an apartment she cannot remember.",
+      "dur": "8:17",
+      "file": "chapter_02.mp3"
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "title": "Kapitel 3: Den stille gade på Østerbro",
+      "subtitle": "Freja climbs the stairs to the third floor of an elegant Østerbro building.",
+      "dur": "8:37",
+      "file": "chapter_03.mp3"
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "title": "Kapitel 4: Stuen og køkkenet",
+      "subtitle": "The apartment feels warm and tidy, yet small details in the kitchen seem strangely off.",
+      "dur": "8:21",
+      "file": "chapter_04.mp3"
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "title": "Kapitel 5: Billederne på væggen",
+      "subtitle": "Framed photographs on the living room wall raise more questions than they answer.",
+      "dur": "7:50",
+      "file": "chapter_05.mp3"
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "title": "Kapitel 6: Et fremmed skab",
+      "subtitle": "Inside the bedroom closet, the clothes hang neatly — but none of them feel like hers.",
+      "dur": "7:39",
+      "file": "chapter_06.mp3"
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "title": "Kapitel 7: Naboen på trappen",
+      "subtitle": "An unexpected conversation with a neighbor on the stairs cracks Lukas's story wide open.",
+      "dur": "7:23",
+      "file": "chapter_07.mp3"
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "title": "Kapitel 8: Den låste skuffe",
+      "subtitle": "Alone in the apartment, Freja discovers a locked drawer beneath the desk.",
+      "dur": "6:58",
+      "file": "chapter_08.mp3"
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "title": "Kapitel 9: Det brændte pas",
+      "subtitle": "A half-burnt passport and a coded black notebook reveal a hidden trail in Copenhagen.",
+      "dur": "7:05",
+      "file": "chapter_09.mp3"
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "title": "Kapitel 10: En ny plan",
+      "subtitle": "As footsteps echo on the staircase, Freja hides the evidence and plans her next move.",
+      "dur": "8:14",
+      "file": "chapter_10.mp3"
+    }
+  ]
+}

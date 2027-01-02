@@ -1,0 +1,12 @@
+{
+  "name": "izaline-site",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/site.min.css --minify",
+    "build": "python3 scripts/build_site.py && python3 scripts/build_news_site.py --min-date 2026-11-27 --clean && python3 scripts/build_words_site.py && npm run build:css",
+    "test": "python3 -m unittest discover -s tests -v"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
