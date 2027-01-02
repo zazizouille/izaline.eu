@@ -340,8 +340,8 @@
         </button>
       </div>
 
-      <div class="flex items-center gap-2 sm:gap-3">
-        <div class="flex items-center gap-1 shrink-0">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+        <div class="flex items-center justify-center sm:justify-start gap-1.5 shrink-0">
           <button type="button" id="prev-track-btn" class="min-w-[40px] min-h-[44px] rounded-lg text-slate-300 hover:text-amber-400 hover:bg-nordic-800 flex items-center justify-center transition-colors" aria-label="Previous track" title="Previous">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
           </button>
@@ -360,9 +360,9 @@
           </button>
         </div>
 
-        <div class="flex-grow flex items-center gap-2 text-[11px] font-mono text-slate-400 min-w-0">
+        <div class="w-full sm:flex-grow flex items-center gap-2 text-[11px] font-mono text-slate-400 min-w-0">
           <span id="cur-time" class="shrink-0">0:00</span>
-          <input type="range" id="seek-bar" value="0" min="0" max="100" step="0.1" class="flex-grow py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Audio playback progress">
+          <input type="range" id="seek-bar" value="0" min="0" max="100" step="0.1" class="flex-grow min-w-0 w-full py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Audio playback progress">
           <span id="dur-time" class="shrink-0">0:00</span>
         </div>
       </div>

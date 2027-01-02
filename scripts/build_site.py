@@ -72,10 +72,10 @@ def render_book_card(book: dict[str, Any], media_base: str) -> str:
 
     return f"""        <article class="rounded-3xl bg-nordic-800/70 border border-slate-700/80 hover:border-amber-500/40 p-6 sm:p-8 transition-all shadow-xl flex flex-col sm:flex-row gap-6 items-start">
           <div class="w-40 sm:w-44 mx-auto sm:mx-0 shrink-0 space-y-2.5">
-            <a href="{esc(book['book_page_path'])}" class="block relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-700 shadow-2xl group">
-              {render_book_picture(book, "w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300", 480, 720, lazy=True)}
-              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider shadow {badge_cls}">{esc(book['badge'])}</span>
-            </a>
+          <a href="{esc(book['book_page_path'])}" class="block relative aspect-[2/3] rounded-2xl overflow-hidden border border-slate-700 shadow-2xl group">
+            {render_book_picture(book, "w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300", 480, 720, lazy=True)}
+            <span class="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider shadow {badge_cls}">{esc(book['badge'])}</span>
+          </a>
             <button type="button" data-preview-audio="{esc(preview_url)}" data-preview-book="{esc(book['slug'])}" data-preview-idle="45s Audio Preview" aria-pressed="false" class="w-full px-3 py-2 rounded-xl bg-nordic-950 hover:bg-nordic-900 border border-amber-500/35 text-amber-300 text-xs font-semibold inline-flex items-center justify-center gap-1.5 min-h-[40px] transition-colors">
               <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
               <span data-preview-text>45s Audio Preview</span>
@@ -168,11 +168,11 @@ def build_homepage(catalog: dict[str, Any]) -> str:
     for idx, b in enumerate(books):
         ring = "border-amber-500/60 scale-[1.03] z-10" if idx == 1 else "border-slate-700"
         pill = (
-            '<span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-500 text-slate-950 text-[10px] font-bold">New</span>'
+            '<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-emerald-500 text-slate-950 text-[10px] font-bold shadow">New</span>'
             if b.get("is_new") and b.get("accent") == "emerald"
-            else '<span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[10px] font-bold">New</span>'
+            else '<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-amber-500 text-slate-950 text-[10px] font-bold shadow">New</span>'
             if b.get("is_new")
-            else '<span class="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-nordic-950/90 text-amber-300 border border-amber-500/40 text-[10px] font-bold">A1</span>'
+            else '<span class="absolute bottom-2 right-2 px-2 py-0.5 rounded-full bg-nordic-950/90 text-amber-300 border border-amber-500/40 text-[10px] font-bold shadow">A1</span>'
         )
         hero_covers.append(f"""          <a href="{esc(b['book_page_path'])}" class="group relative aspect-[2/3] rounded-2xl overflow-hidden border {ring} shadow-2xl bg-nordic-950 block">
             {render_book_picture(b, "w-full h-full object-cover group-hover:scale-105 transition-transform duration-300", 480, 720, lazy=False)}
@@ -718,8 +718,8 @@ def build_audio_portal(book: dict[str, Any], catalog: dict[str, Any]) -> str:
         </button>
       </div>
 
-      <div class="flex items-center gap-2 sm:gap-3">
-        <div class="flex items-center gap-1 shrink-0">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+        <div class="flex items-center justify-center sm:justify-start gap-1.5 shrink-0">
           <button type="button" id="prev-track-btn" class="min-w-[40px] min-h-[44px] rounded-lg text-slate-300 hover:text-amber-400 hover:bg-nordic-800 flex items-center justify-center transition-colors" aria-label="Previous track" title="Previous">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
           </button>
@@ -738,9 +738,9 @@ def build_audio_portal(book: dict[str, Any], catalog: dict[str, Any]) -> str:
           </button>
         </div>
 
-        <div class="flex-grow flex items-center gap-2 text-[11px] font-mono text-slate-400 min-w-0">
+        <div class="w-full sm:flex-grow flex items-center gap-2 text-[11px] font-mono text-slate-400 min-w-0">
           <span id="cur-time" class="shrink-0">0:00</span>
-          <input type="range" id="seek-bar" value="0" min="0" max="100" step="0.1" class="flex-grow py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Audio playback progress">
+          <input type="range" id="seek-bar" value="0" min="0" max="100" step="0.1" class="flex-grow min-w-0 w-full py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Audio playback progress">
           <span id="dur-time" class="shrink-0">0:00</span>
         </div>
       </div>

@@ -128,6 +128,35 @@ class TestIzalineSiteBuild(unittest.TestCase):
         for proc in ["Formspree", "Umami Cloud", "Cloudflare", "GitHub Pages", "localStorage", "TikTok", "YouTube"]:
             self.assertIn(proc, priv, f"privacy.html missing disclosure for {proc}")
 
+    def test_all_inline_scripts_pass_node_syntax_check(self) -> None:
+        import subprocess
+        import tempfile
+
+        checked = 0
+        for p in [
+            SITE_ROOT / "index.html",
+            SITE_ROOT / "words" / "index.html",
+            SITE_ROOT / "news" / "index.html",
+            SITE_ROOT / "audio" / "vagn-op" / "index.html",
+            SITE_ROOT / "audio" / "a-study-in-scarlet" / "index.html",
+            SITE_ROOT / "books" / "en-studie-i-roedt" / "index.html",
+            *sorted((SITE_ROOT / "news").glob("2027-*/index.html")),
+        ]:
+            if not p.is_file():
+                continue
+            txt = p.read_text(encoding="utf-8")
+            for idx, m in enumerate(re.finditer(r"<script(?![^>]*(?:src=|application/(?:ld\+)?json))[^>]*>(.*?)</script>", txt, re.S)):
+                body = m.group(1).strip()
+                if not body:
+                    continue
+                with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8", delete=True) as tf:
+                    tf.write(body)
+                    tf.flush()
+                    res = subprocess.run(["node", "--check", tf.name], capture_output=True, text=True)
+                    self.assertEqual(res.returncode, 0, f"Inline JS syntax error in {p} script #{idx}: {res.stderr}")
+                    checked += 1
+        self.assertGreaterEqual(checked, 5)
+
 
 if __name__ == "__main__":
     unittest.main()

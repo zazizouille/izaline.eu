@@ -182,16 +182,18 @@
             </div>
           </div>
 
-          <div class="flex items-center gap-2 sm:gap-3">
-            <button type="button" id="story-play-btn" onclick="toggleStoryAudio()" class="w-11 h-11 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 flex items-center justify-center shrink-0 shadow-lg shadow-amber-500/20 transition-all" aria-label="Play or pause story audio" aria-pressed="false">
-              <svg id="story-play-icon" class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              <svg id="story-pause-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-            </button>
-            <button type="button" onclick="skipAudio(-5)" class="min-w-[40px] min-h-[40px] rounded-lg bg-nordic-900 border border-slate-700 text-xs font-mono text-slate-300 hover:text-white transition-colors" aria-label="Back 5 seconds" title="Back 5 seconds">-5s</button>
-            <button type="button" onclick="skipAudio(5)" class="min-w-[40px] min-h-[40px] rounded-lg bg-nordic-900 border border-slate-700 text-xs font-mono text-slate-300 hover:text-white transition-colors" aria-label="Forward 5 seconds" title="Forward 5 seconds">+5s</button>
-            <div class="flex-grow flex items-center gap-2 text-xs font-mono text-slate-400 min-w-0">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" id="story-play-btn" onclick="toggleStoryAudio()" class="w-11 h-11 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 flex items-center justify-center shrink-0 shadow-lg shadow-amber-500/20 transition-all" aria-label="Play or pause story audio" aria-pressed="false">
+                <svg id="story-play-icon" class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+                <svg id="story-pause-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              </button>
+              <button type="button" onclick="skipAudio(-5)" class="min-w-[42px] min-h-[40px] rounded-lg bg-nordic-900 border border-slate-700 text-xs font-mono text-slate-300 hover:text-white transition-colors" aria-label="Back 5 seconds" title="Back 5 seconds">-5s</button>
+              <button type="button" onclick="skipAudio(5)" class="min-w-[42px] min-h-[40px] rounded-lg bg-nordic-900 border border-slate-700 text-xs font-mono text-slate-300 hover:text-white transition-colors" aria-label="Forward 5 seconds" title="Forward 5 seconds">+5s</button>
+            </div>
+            <div class="w-full sm:flex-grow flex items-center gap-2 text-xs font-mono text-slate-400 min-w-0">
               <span id="story-cur-time" class="shrink-0">0:00</span>
-              <input type="range" id="story-seek" value="0" min="0" max="100" step="0.1" class="flex-grow py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Story audio progress">
+              <input type="range" id="story-seek" value="0" min="0" max="100" step="0.1" class="flex-grow min-w-0 w-full py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Story audio progress">
               <span id="story-dur-time" class="shrink-0">0:00</span>
             </div>
           </div>

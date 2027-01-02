@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://cloud.umami.is; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27;; img-src &#x27;self&#x27; data: https://izaline.eu https://media.izaline-studios.workers.dev https://media.izaline.eu; media-src &#x27;self&#x27; https://media.izaline-studios.workers.dev https://media.izaline.eu; font-src &#x27;self&#x27;; connect-src &#x27;self&#x27; https://cloud.umami.is https://*.umami.is https://*.umami.dev https://formspree.io https://media.izaline-studios.workers.dev https://media.izaline.eu; form-action &#x27;self&#x27; https://formspree.io; base-uri &#x27;self&#x27;; object-src &#x27;none&#x27;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>En studie i rødt — Free Danish Audio Companion | Izaline Book Collection</title>
-  <meta name="description" content="Stream the complete free Danish companion audiobook for En studie i rødt (A Study in Scarlet (Sherlock Holmes)): 14 unabridged chapters (37 reading units) • 37 reading units • 4h 33m full audiobook.">
+  <meta name="description" content="Stream the complete free Danish companion audiobook for En studie i rødt (A Study in Scarlet (Sherlock Holmes)): 14 unabridged chapters (37 reading units) • 4h 33m full audiobook.">
   <link rel="canonical" href="https://izaline.eu/audio/a-study-in-scarlet/">
   <link rel="alternate" type="application/rss+xml" title="Izaline Easy Danish News" href="https://izaline.eu/news/feed.xml">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -17,12 +17,12 @@
   <meta property="og:site_name" content="Izaline Book Collection">
   <meta property="og:type" content="website">
   <meta property="og:title" content="En studie i rødt — Free Danish Audio Companion | Izaline Book Collection">
-  <meta property="og:description" content="Stream the complete free Danish companion audiobook for En studie i rødt (A Study in Scarlet (Sherlock Holmes)): 14 unabridged chapters (37 reading units) • 37 reading units • 4h 33m full audiobook.">
+  <meta property="og:description" content="Stream the complete free Danish companion audiobook for En studie i rødt (A Study in Scarlet (Sherlock Holmes)): 14 unabridged chapters (37 reading units) • 4h 33m full audiobook.">
   <meta property="og:url" content="https://izaline.eu/audio/a-study-in-scarlet/">
   <meta property="og:image" content="https://izaline.eu/images/og-izaline-catalog.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="En studie i rødt — Free Danish Audio Companion | Izaline Book Collection">
-  <meta name="twitter:description" content="Stream the complete free Danish companion audiobook for En studie i rødt (A Study in Scarlet (Sherlock Holmes)): 14 unabridged chapters (37 reading units) • 37 reading units • 4h 33m full audiobook.">
+  <meta name="twitter:description" content="Stream the complete free Danish companion audiobook for En studie i rødt (A Study in Scarlet (Sherlock Holmes)): 14 unabridged chapters (37 reading units) • 4h 33m full audiobook.">
   <meta name="twitter:image" content="https://izaline.eu/images/og-izaline-catalog.jpg">
 
   <link rel="stylesheet" href="/css/site.min.css">
@@ -152,7 +152,7 @@
         </div>
 
         <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-          14 unabridged chapters (37 reading units) • 37 reading units • 4h 33m full audiobook. Full unabridged Danish narration organized across Part I (Units 1–18) and Part II (Units 19–37).
+          14 unabridged chapters (37 reading units) • 4h 33m full audiobook. Full unabridged Danish narration organized across Part I (Units 1–18) and Part II (Units 19–37).
         </p>
 
         <div class="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
@@ -320,8 +320,8 @@
         </button>
       </div>
 
-      <div class="flex items-center gap-2 sm:gap-3">
-        <div class="flex items-center gap-1 shrink-0">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3">
+        <div class="flex items-center justify-center sm:justify-start gap-1.5 shrink-0">
           <button type="button" id="prev-track-btn" class="min-w-[40px] min-h-[44px] rounded-lg text-slate-300 hover:text-amber-400 hover:bg-nordic-800 flex items-center justify-center transition-colors" aria-label="Previous track" title="Previous">
             <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
           </button>
@@ -340,9 +340,9 @@
           </button>
         </div>
 
-        <div class="flex-grow flex items-center gap-2 text-[11px] font-mono text-slate-400 min-w-0">
+        <div class="w-full sm:flex-grow flex items-center gap-2 text-[11px] font-mono text-slate-400 min-w-0">
           <span id="cur-time" class="shrink-0">0:00</span>
-          <input type="range" id="seek-bar" value="0" min="0" max="100" step="0.1" class="flex-grow py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Audio playback progress">
+          <input type="range" id="seek-bar" value="0" min="0" max="100" step="0.1" class="flex-grow min-w-0 w-full py-2 bg-transparent cursor-pointer accent-amber-500" aria-label="Audio playback progress">
           <span id="dur-time" class="shrink-0">0:00</span>
         </div>
       </div>
